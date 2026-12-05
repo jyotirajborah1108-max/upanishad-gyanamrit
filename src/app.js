@@ -531,7 +531,7 @@ function txBodyHTML(q){
     const v=txV1Paras(txDay);
     if(!v.length) return '<p>No pravachan paragraphs yet.</p>';
     const seen={}, PHM=(window.UG_DAY_PHOTOS||{})[txDay]||{}, PAM=(window.UG_DAY_PHOTO_ALT||{})[txDay]||{};
-    return '<div class="ug-tx-v1head">पठनीय संस्करण — the pravachan lightly formatted for reading: tidier paragraphs, stage directions removed, songs and verses in italics. Words unchanged from the YouTube auto-generated transcript.</div>'+v.map(o=>{ let im=''; const ph=PHM[o.src]; if(ph&&!seen[o.src]){ seen[o.src]=1; im='<figure class="ug-tx-fig"><img src="'+ph+'" alt="'+esc(PAM[o.src]||'चित्र')+'"></figure>'; } return im+'<p class="'+(o.verse?'v1-verse':'')+'">'+txHi(o.t,q)+'</p>'; }).join('');
+    return '<div class="ug-tx-v1head">पठनीय संस्करण — the pravachan lightly formatted for reading: tidier paragraphs, stage directions removed, songs and verses in italics. Words unchanged from the YouTube auto-generated transcript.</div>'+v.map(o=>{ let im=''; const ph=PHM[o.src]; if(ph&&!seen[o.src]){ seen[o.src]=1; const paths=Array.isArray(ph)?ph:[ph]; const aa=PAM[o.src]; const alts=Array.isArray(aa)?aa:[aa]; im=paths.map((pp,pi)=>'<figure class="ug-tx-fig"><img src="'+pp+'" alt="'+esc(alts[pi]||alts[0]||'चित्र')+'"></figure>').join(''); } return im+'<p class="'+(o.verse?'v1-verse':'')+'">'+txHi(o.t,q)+'</p>'; }).join('');
   }
   const all=txClassify(txDay).map((o,i)=>(o.i=i,o));
   const list=all.filter(o=>txFilter==='all'?true:o.kind===txFilter);
