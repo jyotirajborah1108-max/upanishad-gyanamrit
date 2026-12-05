@@ -10,6 +10,28 @@ const CONCEPTS = () => window.UG_CONCEPTS || [];
 const GLOSS_EXTRA = () => window.UG_GLOSS_EXTRA || [];
 const App = document.getElementById("ugApp");
 
+/* routing: clean History-API URLs when standalone (own hosting),
+   hash URLs inside Perchance (app lives in an iframe there) */
+const STANDALONE = !/(^|\.)perchance\.org$/.test(location.hostname);
+function getRoute(){
+  const h = location.hash||"";
+  if(h.startsWith("#/")) return h.slice(1)+"" === "" ? "/" : h.slice(1);
+  if(STANDALONE){
+    let p = location.pathname||"/";
+    p = p.replace(/\/(standalone|index)\.html$/,"/")||"/";
+    return p+location.search;
+  }
+  return "/";
+}
+function navTo(path){ // path like "/days/day-1" or "/search?q=x"
+  if(STANDALONE){ try{ history.pushState(null,"",path); render(); return; }catch(_){} }
+  location.hash = "#"+path;
+}
+function navReplace(path){
+  if(STANDALONE){ try{ history.replaceState(null,"",path); return; }catch(_){} }
+  history.replaceState(null,"","#"+path);
+}
+
 const UPA_META = [
 {id:"isha", name:"Isha", sa:"ईश", iast:"Īśa", veda:"Shukla Yajurveda", form:"18 mantras · one chapter", len:"18", q:"How to live in the world without being possessed by it", intro:"The shortest principal Upanishad and the tradition's first text. Vision and action held together: the world pervaded by the Lord, acts offered without clinging, prayer at the end."},
 {id:"kena", name:"Kena", sa:"केन", iast:"Kena", veda:"Samaveda", form:"4 khandas · 35 mantras", len:"35", q:"By whom are the senses empowered?", intro:"The question of the empowerer: the faculty of faculties, the gods humbled, Uma reveals. Philosophy then myth then method."},
@@ -586,14 +608,14 @@ function bindTxPage(){
 
 /* ---------- router ---------- */
 async function render(){
-  let h = location.hash||"#/";
-  if(h==="#edit"||h==="#"||h==="") h="#/";
-  if(h && !h.startsWith("#/")){
+  let h = getRoute();
+  if(h==="/"||h==="") h="/";
+  if(!STANDALONE && h && !h.startsWith("/")){
     const el = document.querySelector(h);
     if(el){ el.scrollIntoView({behavior:"smooth",block:"start"}); return; }
-    h="#/";
+    h="/";
   }
-  const parts = h.slice(2).split("?")[0].split("/").filter(Boolean);
+  const parts = h.split("?")[0].split("/").filter(Boolean);
   const query = {};
   if(h.includes("?")){ new URLSearchParams(h.split("?")[1]).forEach((v,k)=>query[k]=v); }
   App.innerHTML = '<div class="ug-loading"><span class="ug-spinner"></span><p>Loading…</p></div>';
@@ -610,7 +632,7 @@ async function render(){
     else if(parts[0]==="kripalu"&&parts[1]==="verse") html=await pKripaluVerse(parts[2],parts[3]);
     else if(parts[0]==="kripalu"&&parts[1]) html=pKripaluArticle(parts[1]);
     else if(parts[0]==="kripalu") html=pKripalu();
-    else if(parts[0]==="purpose"||parts[0]==="bhakti"){ history.replaceState(null,"","#/kripalu"); html=pKripalu(); }
+    else if(parts[0]==="purpose"||parts[0]==="bhakti"){ navReplace("/kripalu"); html=pKripalu(); }
     else if(parts[0]==="pathways") html=pPathways();
     else if(parts[0]==="pathway"&&parts[1]) html=pPathway(parts[1]);
     else if(parts[0]==="days"&&parts[1]==="transcripts") html=await pTxDay(parts[2]);
@@ -663,9 +685,26 @@ function bindPage(){
     App.querySelectorAll(".ug-deva").forEach(el=>{const s=parseFloat(getComputedStyle(el).fontSize)||21;el.style.fontSize=Math.min(30,Math.max(15,s+d*2))+"px";});
   }));
   const gq=document.getElementById("ugGlossQ");
-  if(gq){ gq.addEventListener("input",()=>{ const url="#/glossary?q="+encodeURIComponent(gq.value); history.replaceState(null,"",url); App.querySelectorAll(".ug-gloss dt,.ug-gloss dd").forEach(()=>{}); clearTimeout(window.__gq); window.__gq=setTimeout(()=>{ render(); const n=document.getElementById("ugGlossQ"); if(n){n.focus(); n.setSelectionRange(n.value.length,n.value.length);} },400); }); }
+  if(gq){ gq.addEventListener("input",()=>{ const url="/glossary?q="+encodeURIComponent(gq.value); navReplace(url); App.querySelectorAll(".ug-gloss dt,.ug-gloss dd").forEach(()=>{}); clearTimeout(window.__gq); window.__gq=setTimeout(()=>{ render(); const n=document.getElementById("ugGlossQ"); if(n){n.focus(); n.setSelectionRange(n.value.length,n.value.length);} },400); }); }
 }
-window.addEventListener("hashchange",()=>{ const h=location.hash||"#/"; if(h.startsWith("#/")||h==="#edit"||h==="#"||h==="") render(); else { const el=document.querySelector(h); if(el) el.scrollIntoView({behavior:"smooth"}); else render(); } });
+window.addEventListener("hashchange",()=>{
+  if(STANDALONE && (location.hash||"").startsWith("#/")){
+    const path=location.hash.slice(1);
+    try{ history.pushState(null,"",path); }catch(_){}
+  }
+  const h=location.hash||"#/";
+  if(h.startsWith("#/")||h==="#edit"||h==="#"||h==="") render();
+  else { const el=document.querySelector(h); if(el) el.scrollIntoView({behavior:"smooth"}); else render(); }
+});
+window.addEventListener("popstate",()=>render());
+/* standalone: clean URLs — intercept in-app #/ links into pushState navigation */
+document.addEventListener("click",e=>{
+  if(!STANDALONE) return;
+  const a=e.target&&e.target.closest?e.target.closest('a[href^="#/"]'):null;
+  if(!a||a.target==="_blank") return;
+  e.preventDefault();
+  navTo(a.getAttribute("href").slice(1));
+});
 
 /* header search */
 const si = document.getElementById("ugSearchInput");
@@ -686,7 +725,7 @@ function doSearch(q){
 }
 if(si){
   si.addEventListener("input",()=>{ clearTimeout(sT); sT=setTimeout(()=>doSearch(si.value),200); });
-  si.addEventListener("keydown",(e)=>{ if(e.key==="Enter"){ location.hash="#/search?q="+encodeURIComponent(si.value); sr.hidden=true; } if(e.key==="Escape"){ sr.hidden=true; } });
+  si.addEventListener("keydown",(e)=>{ if(e.key==="Enter"){ navTo("/search?q="+encodeURIComponent(si.value)); sr.hidden=true; } if(e.key==="Escape"){ sr.hidden=true; } });
   document.addEventListener("click",(e)=>{ if(!sr.contains(e.target)&&e.target!==si) sr.hidden=true; });
 }
 const menuBtn=document.getElementById("ugMenuBtn");
