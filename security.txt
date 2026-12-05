@@ -1,0 +1,12 @@
+Contact: hello@raseshwaridevi.example
+Expires: 2027-08-22T00:00:00.000Z
+Preferred-Languages: en, hi
+Canonical: https://upanishadgyanamrit.com/.well-known/security.txt
+
+# Security Policy
+# If you discover a security vulnerability, please contact us at:
+# Email: hello@raseshwaridevi.example
+# We take security seriously and will respond within 48 hours.
+
+# Acknowledgments
+# Thank you to all security researchers who help keep our users safe.

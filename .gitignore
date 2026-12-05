@@ -1,0 +1,71 @@
+# Screenshots and design files
+screenshots/
+
+# Environment variables (NEVER commit these!)
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+logs/
+
+# Dependency directories
+node_modules/
+jspm_packages/
+
+# Build outputs
+dist/
+build/
+.cache/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Temporary files
+*.tmp
+*.temp
+.tmp/
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# Security sensitive files
+*.pem
+*.key
+*.cert
+*.crt
+.ssh/
+
+# Database files (if using local DB for development)
+*.sqlite
+*.db
+
+# Test coverage
+coverage/
+.nyc_output/
+
+# Local development server
+server.js
+
+# Build backups and caches
+_build/orig/
+__pycache__/
+*.pyc
+
+# Archived working files
+old working stuff/
