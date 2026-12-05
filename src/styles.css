@@ -263,3 +263,11 @@ table.ug-table th,table.ug-table td{overflow-wrap:break-word;word-wrap:break-wor
   .ug-tx-pills{gap:6px}
   .ug-tx-pill{min-width:38px;padding:8px 10px;font-size:12px}
 }
+
+/* back-to-top floating button */
+.ug-top{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:70;width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:var(--ink);color:#fff;font-size:20px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(0,0,0,.25);opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .2s ease,transform .2s ease,visibility .2s}
+.ug-top.show{opacity:1;visibility:visible;transform:none}
+.ug-top:hover{filter:brightness(1.15)}
+.ug-top svg{width:22px;height:22px;display:block;flex:none}
+.ug-top:focus-visible{outline:2px solid var(--accent2);outline-offset:2px}
+@media(max-width:600px){.ug-top{right:14px;width:44px;height:44px}}

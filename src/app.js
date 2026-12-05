@@ -620,6 +620,19 @@ function bindTxPage(){
 /* sticky offsets follow the real header height (header wraps on mobile) */
 function setHeadH(){ try{ const h=document.querySelector(".ug-head"); document.documentElement.style.setProperty("--ug-headH",((h&&h.offsetHeight)||56)+"px"); }catch(_){} }
 window.addEventListener("resize",()=>{ clearTimeout(window.__ugHeadT); window.__ugHeadT=setTimeout(setHeadH,120); });
+/* back-to-top floating button (bottom-right) */
+(function(){
+  if(document.getElementById("ugTopBtn")) return;
+  const b=document.createElement("button");
+  b.id="ugTopBtn"; b.className="ug-top"; b.setAttribute("aria-label","Back to top"); b.title="Back to top";
+  b.innerHTML='<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"/><path d="M5 12l7-7 7 7"/></svg>';
+  b.style.color="#fff";
+  b.addEventListener("click",()=>{ const sm=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches; window.scrollTo({top:0,behavior:sm?"auto":"smooth"}); });
+  document.body.appendChild(b);
+  const onScroll=()=>{ b.classList.toggle("show",(window.scrollY||document.documentElement.scrollTop)>600); };
+  window.addEventListener("scroll",onScroll,{passive:true});
+  onScroll();
+})();
 async function render(){
   let h = getRoute();
   if(h==="/"||h==="") h="/";
