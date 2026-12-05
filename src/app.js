@@ -384,26 +384,36 @@ function pDays(){
   +'<div class="ug-answer"><p class="ug-answer-label">Series arc in one line</p><p>Days 1–3 lay the foundation (why the Upanishads, why this birth, what the aim is) → Days 4–8 dismantle intellectual pride and map the inner enemies → Days 9–10 establish the Guru and surrender → Days 11–14 crown the journey with Karma Yoga, devotion over intellect, and selfless love of Shri Krishna.</p></div>'
   +'<div class="ug-answer"><p class="ug-answer-label">A note on sources</p><p>Day conclusions were distilled by AI from the YouTube auto-transcripts (Hindi) of each discourse, following the speaker\u2019s own order of thought — for study; they cannot replace the full satsang. Please verify quotations against the original videos. Discourses: Pujaniya Raseshwari Devi Ji · Full series: <a href="https://www.youtube.com/playlist?list=PLOMeJjDCo8" target="_blank" rel="noopener">Upanishad Gyanamrit, Janjgir</a>.</p></div>';
 }
-function pDay(n){
+async function pDay(n){
   setNav("days");
   n=Math.min(14,Math.max(1,parseInt(n,10)||1));
   const d=DAYS14()[n-1];
   if(!d) return crumbs([["Home","#/"],["14 Days","#/days"]])+'<h1>Not found</h1><p><a href="#/days">All 14 days</a></p>';
   const dg=(window.UG_DIAGRAMS||{})[d.day];
+  const rail=DAYS14().map(x=>'<a class="ug-rail-link'+(x.day===d.day?' on':'')+'" href="#/days/day-'+x.day+'" title="Day '+x.day+' — '+esc(x.title)+'">'+x.day+'. '+esc(x.title)+'</a>').join("");
+  txDay=d.day; txFilter='pravachan_v1';
+  let full='';
+  try{ const ok=await ensureTranscripts(); if(ok&&UG_TX&&UG_TX[String(d.day)]) full=txBodyHTML(''); }catch(_){}
+  if(!full) full='<p><a class="ug-btn ghost" href="#/days/transcripts/'+d.day+'">Read full text →</a></p>';
+  else full='<div class="ug-tx-body" lang="hi">'+full+'</div>';
   return crumbs([["Home","#/"],["14 Days","#/days"],["Day "+d.day,"#/days/day-"+d.day]])
   +'<div class="ug-eyebrow">Day '+d.day+' · '+esc(d.date)+'</div><h1>'+esc(d.title)+'</h1>'
+  +'<button class="ug-rail-toggle" data-rail-toggle="">☰ Days · 14</button>'
+  +'<div class="ug-reader"><aside class="ug-verse-rail" aria-label="14 days navigation"><div class="ug-rail-h">14 Days</div>'+rail+'</aside>'
+  +'<div class="ug-reader-main">'
+  +'<div class="ug-video"><iframe src="https://www.youtube.com/embed/'+d.yt+'" title="Day '+d.day+' — '+esc(d.title)+'" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>'
   +'<p class="ug-theme">'+esc(d.theme)+'</p>'
-  +'<div class="ug-video"><iframe src="https://www.youtube.com/embed/'+d.yt+'" title="Day '+d.day+' — '+esc(d.title)+'" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>'
   +(dg?'<figure class="ug-diagram">'+dg.svg+'<figcaption>'+esc(dg.cap)+'</figcaption></figure>':"")
   +'<h2>Key teachings</h2><ul class="ug-points">'+d.points.map(p=>'<li>'+p+'</li>').join("")+'</ul>'
   +'<div class="ug-saar"><b>Saar — essence</b>'+d.saar+'</div>'
+  +'<h2 id="ug-day-full">Full text</h2>'+full
   +'<div class="ug-day-nav">'
   +(n>1?'<a class="ug-btn ghost" href="#/days/day-'+(n-1)+'">← Day '+(n-1)+'</a>':"")
   +'<span class="spacer"></span>'
-  +'<a class="ug-btn ghost" href="#/days/transcripts/'+d.day+'">Full text →</a>'
+  +'<a class="ug-btn ghost" href="#/days/transcripts/'+d.day+'">Search this text →</a>'
   +'<a class="ug-btn" href="https://www.youtube.com/watch?v='+d.yt+'" target="_blank" rel="noopener">Watch on YouTube</a>'
   +(n<14?'<a class="ug-btn ghost" href="#/days/day-'+(n+1)+'">Day '+(n+1)+' →</a>':"")
-  +'</div>';
+  +'</div></div></div>';
 }
 /* transcripts: verbatim Hindi, lazy-loaded (2 MB, fetched only on demand) */
 let UG_TX=null, UG_TXINFO=null, __txLoaded=false, __txLoading=null;
@@ -636,7 +646,7 @@ async function render(){
     else if(parts[0]==="pathways") html=pPathways();
     else if(parts[0]==="pathway"&&parts[1]) html=pPathway(parts[1]);
     else if(parts[0]==="days"&&parts[1]==="transcripts") html=await pTxDay(parts[2]);
-    else if(parts[0]==="days"&&parts[1]&&parts[1].startsWith("day-")) html=pDay(parts[1].slice(4));
+    else if(parts[0]==="days"&&parts[1]&&parts[1].startsWith("day-")) html=await pDay(parts[1].slice(4));
     else if(parts[0]==="days") html=pDays();
     else if(parts[0]==="mahavakyas") html=pMahavakyas();
     else if(parts[0]==="glossary") html=pGlossary(query.q||"");
