@@ -15,7 +15,7 @@ Study platform for the thirteen principal Upanishads (see `scratch/CURRENT_TASK.
 - `src/content-days.js` — 14 Days at Janjgir: DAYS (day/date/yt/title/theme/points/saar), DIAGRAMS (per-day SVG), DAY_PHOTOS/ALT (V1 reader photo maps). Ported verbatim from the 14-days-upanishads generator.
 - `src/transcripts-14days.js` — full Hindi transcripts (~150k words, 2 MB), lazy-loaded by script injection only on `#/days/transcripts/*` routes; shown as the V1 reading version with photos (no section tabs).
 - `src/images/days/thumb-N.jpg` — local day thumbnails (fetched from YouTube hqdefault); `src/images/day1..4/` — 39 discourse illustrations for the V1 reader.
-- Days routes: `#/days`, `#/days/day-N`, `#/days/transcripts/N`. NOTE: do NOT use `loading="lazy"` on images — lazy never fires inside the Perchance preview iframe (verified); use eager.
+- Days routes: `#/days`, `#/days/day-N`, `#/days/transcripts/N` (hash inside Perchance; clean History-API paths `/days/...` when standalone — hostname detection, hash fallback, `.htaccess` rewrite to `standalone.html` with `<base href="/">`). NOTE: do NOT use `loading="lazy"` on images — lazy never fires inside the Perchance preview iframe (verified); use eager.
 - 14-days content is discourse material by Raseshwari Devi Ji: kept as its own clearly-attributed section (AI-distillation disclaimer preserved on `#/days`); verse translations stay free of devotional layers per editorial rules.
 
 ## Editorial rules (enforced in UI)
@@ -23,3 +23,4 @@ Shruti / Transliteration / Translation / Explanation / Traditional readings / De
 
 ## Test
 After edits: `page_refresh`, then exercise `#/`, `#/upanishad/isha`, `#/concept/atman`, `#/purpose`, `#/days`, `#/days/day-1`, `#/days/transcripts/1` (V1 tab, search राधे), search "bliss", phone + desktop viewports.
+Responsive (2026-12-05): sticky offsets (`--ug-headH`, set from JS) track the wrapped mobile header; tablet 821–1100px gets 2-col grids + verse-rail drawer; phones get 16px inputs (no iOS zoom), left-aligned tx text, 44px-ish coarse-pointer targets, `overflow-x:clip` + word-wrapping guards. Verified zero horizontal overflow on phone/tablet/desktop across 8 routes.

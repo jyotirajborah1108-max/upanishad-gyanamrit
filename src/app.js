@@ -617,6 +617,9 @@ function bindTxPage(){
 }
 
 /* ---------- router ---------- */
+/* sticky offsets follow the real header height (header wraps on mobile) */
+function setHeadH(){ try{ const h=document.querySelector(".ug-head"); document.documentElement.style.setProperty("--ug-headH",((h&&h.offsetHeight)||56)+"px"); }catch(_){} }
+window.addEventListener("resize",()=>{ clearTimeout(window.__ugHeadT); window.__ugHeadT=setTimeout(setHeadH,120); });
 async function render(){
   let h = getRoute();
   if(h==="/"||h==="") h="/";
@@ -657,6 +660,7 @@ async function render(){
     App.innerHTML=html;
     bindPage();
     bindTxPage();
+    setHeadH();
   }catch(e){ App.innerHTML="<h1>Something broke loading this page</h1><p>"+esc(e.message)+"</p>"; console.error(e); }
 }
 function bindPage(){
