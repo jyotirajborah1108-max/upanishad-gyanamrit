@@ -6,3 +6,6 @@ window.UG_DAYS = UG_DAYS;
 window.UG_DIAGRAMS = UG_DIAGRAMS;
 window.UG_DAY_PHOTOS = UG_DAY_PHOTOS;
 window.UG_DAY_PHOTO_ALT = UG_DAY_PHOTO_ALT;
+
+UG_DAY_PHOTOS[5]={19:'src/images/day5/DAY5_IMG_01_Buddhi-Cannot-Measure-God.webp',11:'src/images/day5/DAY5_IMG_02_Guru-Parampara_Brahma-to-Seeker.webp',15:'src/images/day5/DAY5_IMG_03_Akrit-vs-Krit-Granth.webp',22:'src/images/day5/DAY5_IMG_05_Tulsidas-Transformation.webp',46:'src/images/day5/DAY5_IMG_06_Samdarshi-God_Grace-to-Turned-Soul.webp',48:'src/images/day5/DAY5_IMG_07_Puppet-Karta-Debate.webp',26:'src/images/day5/DAY5_IMG_08_Surrender_I-Want-to-Know-You.webp',23:'src/images/day5/DAY5_IMG_09_Much-Hearing-vs-One-Open-Heart.webp',42:'src/images/day5/DAY5_IMG_10_Guru-Leads-Sharnagat-to-God.webp'};
+UG_DAY_PHOTO_ALT[5]={19:'DAY5_IMG_01_Buddhi-Cannot-Measure-God.png',11:'DAY5_IMG_02_Guru-Parampara_Brahma-to-Seeker.png',15:'DAY5_IMG_03_Akrit-vs-Krit-Granth.png',22:'DAY5_IMG_05_Tulsidas-Transformation.png',46:'DAY5_IMG_06_Samdarshi-God_Grace-to-Turned-Soul.png',48:'DAY5_IMG_07_Puppet-Karta-Debate.png',26:'DAY5_IMG_08_Surrender_I-Want-to-Know-You.png',23:'DAY5_IMG_09_Much-Hearing-vs-One-Open-Heart.png',42:'DAY5_IMG_10_Guru-Leads-Sharnagat-to-God.png'};
