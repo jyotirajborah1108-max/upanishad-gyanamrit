@@ -1,0 +1,25 @@
+# Upanishad Gyanamrit — Perchance build
+
+Study platform for the thirteen principal Upanishads (see `scratch/CURRENT_TASK.md` for audit + roadmap).
+
+## Layout
+- `main.pjs` — `$meta` only (title, description, tags).
+- `index.html` — SPA shell: header/nav (Home Library Basics Concepts Pathways **14 Days** Kripalu Glossary About)/search, `#ugApp`, footer.
+- `src/app.js` — hash router, verse renderer, search, glossary filter, reading tools. **Kripalu tab (`#/kripalu`, `#/kripalu/<article>`, `#/kripalu/verse/<upa>/<vid>`) holds ALL Kripalu-Ji/Devi-Ji–specific material; `#/purpose` and `#/bhakti` redirect there. Study pages (verses, concepts) link out to it — zero inline devotional layers.** Verse pages use a sticky side panel (desktop) / slide-in drawer (mobile) grouped by chapter — Khanda/Valli/Adhyaya/Prapathaka/Praśna with verse counts, first group open, rest expandable — with click-highlight and scroll-spy (IO + scroll fallback) that auto-opens the active group (buttons, not href="#" — the engine hijacks bare-hash anchor clicks; smooth-scroll with auto fallback).
+- `src/styles.css` — theme.
+- `src/app.js` — hash router (`#/...`), verse renderer, search, glossary filter, reading tools. Imports content files as side-effect modules.
+- `src/data/*.json` — preserved Sanskrit + IAST for all 13 texts (~1,500 verses), extracted verbatim from the audited site repo.
+- `src/content-trans1/2/3.js` — English study renderings + explanations: Isha 18, Mandukya 12, Kena 35, Mundaka sel 16, key verses for Katha/Taittiriya/Aitareya/Chandogya/Brihad/Shvetashvatara; summaries for every text.
+- `src/content-concepts.js` — 16 concept hubs + glossary extras.
+- `src/content-guides.js` — 9 basics, 7 purpose, 7 bhakti, 8 pathways, 4 Mahavakyas, about/teacher/method.
+- `src/content-days.js` — 14 Days at Janjgir: DAYS (day/date/yt/title/theme/points/saar), DIAGRAMS (per-day SVG), DAY_PHOTOS/ALT (V1 reader photo maps). Ported verbatim from the 14-days-upanishads generator.
+- `src/transcripts-14days.js` — full Hindi transcripts (~150k words, 2 MB), lazy-loaded by script injection only on `#/days/transcripts/*` routes; shown as the V1 reading version with photos (no section tabs).
+- `src/images/days/thumb-N.jpg` — local day thumbnails (fetched from YouTube hqdefault); `src/images/day1..4/` — 39 discourse illustrations for the V1 reader.
+- Days routes: `#/days`, `#/days/day-N`, `#/days/transcripts/N`. NOTE: do NOT use `loading="lazy"` on images — lazy never fires inside the Perchance preview iframe (verified); use eager.
+- 14-days content is discourse material by Raseshwari Devi Ji: kept as its own clearly-attributed section (AI-distillation disclaimer preserved on `#/days`); verse translations stay free of devotional layers per editorial rules.
+
+## Editorial rules (enforced in UI)
+Shruti / Transliteration / Translation / Explanation / Traditional readings / Devotional reflection (Kripalu tradition) are separate labelled layers. Kripalu material is paraphrase with verification notices — never quotation, never merged into translation. Missing translations labelled "in progress", never machine-filled.
+
+## Test
+After edits: `page_refresh`, then exercise `#/`, `#/upanishad/isha`, `#/concept/atman`, `#/purpose`, `#/days`, `#/days/day-1`, `#/days/transcripts/1` (V1 tab, search राधे), search "bliss", phone + desktop viewports.

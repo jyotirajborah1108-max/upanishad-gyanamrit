@@ -1,0 +1,409 @@
+{
+ "id": "prashna",
+ "title": "Praśna Upanishad six questions, six answers",
+ "lead": "The Praśna is one of the thirteen principal Upanishads. It belongs to the Atharvaveda and runs to 6 praśnas.",
+ "verses": [
+  {
+   "id": "mantra-1.1",
+   "no": "Verse 1.1",
+   "deva": "ॐ सुकेशा च भारद्वाजः शैब्यश्च सत्यकामः सौर्यायणी च गार्ग्यः कौसल्यश्चाश्वलायनो भार्गवो वैदर्भिः कबन्धी कात्यायनस्ते हैते ब्रह्मपरा ब्रह्मनिष्ठाः परं ब्रह्मान्वेषमाणा एष ह वै तत्सर्वं वक्ष्यतीति ते ह समित्पाणयो भगवन्तं पिप्पलादमुपसन्नाः ॥",
+   "iast": "oṃ sukeśā ca bhāradvājaḥ śaibyaśca satyakāmaḥ sauryāyaṇī ca gārgyaḥ kausalyaścāśvalāyano bhārgavo vaidarbhiḥ kabandhī kātyāyanaste haite brahmaparā brahmaniṣṭhāḥ paraṃ brahmānveṣamāṇā eṣa ha vai tatsarvaṃ vakṣyatīti te ha samitpāṇayo bhagavantaṃ pippalādamupasannāḥ ||"
+  },
+  {
+   "id": "mantra-1.2",
+   "no": "Verse 1.2",
+   "deva": "तान्ह स ऋषिरुवाच भूय एव तपसा ब्रह्मचर्येण श्रद्धया संवत्सरं संवत्स्यथ यथाकामं प्रश्नान् पृच्छत यदि विज्ञास्यामः सर्वं ह वो वक्ष्याम इति ॥",
+   "iast": "tānha sa ṛṣiruvāca bhūya eva tapasā brahmacaryeṇa śraddhayā saṃvatsaraṃ saṃvatsyatha yathākāmaṃ praśnān pṛcchata yadi vijñāsyāmaḥ sarvaṃ ha vo vakṣyāma iti ||"
+  },
+  {
+   "id": "mantra-1.3",
+   "no": "Verse 1.3",
+   "deva": "अथ कबन्धी कात्यायन उपेत्य पप्रच्छ । भगवन् कुते ह वा इमाः प्रजाः प्रजायन्त इति ॥",
+   "iast": "atha kabandhī kātyāyana upetya papraccha | bhagavan kuta ha vā imāḥ prajāḥ prajāyanta iti ||"
+  },
+  {
+   "id": "mantra-1.4",
+   "no": "Verse 1.4",
+   "deva": "तस्मै स होवाच प्रजाकामो वै प्रजापतिः स तपोऽतप्यत स तपस्तप्त्वा स मिथुनमुत्पादयते । रयिं च प्राणं चेत्येतौ मे बहुधा प्रजाः करिष्यत इति ॥",
+   "iast": "tasmai sa hovāca prajākāmo vai prajāpatiḥ sa tapo'tapyata sa tapastaptvā sa mithunamutpādayate | rayiṃ ca prāṇaṃ cetyetau me bahudhā prajāḥ kariṣyata iti ||"
+  },
+  {
+   "id": "mantra-1.5",
+   "no": "Verse 1.5",
+   "deva": "आदित्यो ह वै प्राणो रयिरेव चन्द्रमा रयिर्वा एतत् सर्वं यन्मूर्तं चामूर्तं च तस्मान्मूर्तिरेव रयिः ॥",
+   "iast": "ādityo ha vai prāṇo rayireva candramā rayirvā etat sarvaṃ yanmūrtaṃ cāmūrtaṃ ca tasmānmūrtireva rayiḥ ||"
+  },
+  {
+   "id": "mantra-1.6",
+   "no": "Verse 1.6",
+   "deva": "अथादित्य उदयन्यत्प्राचीं दिशं प्रविशति तेन प्राच्यान् प्राणान् रश्मिषु सन्निधत्ते । यद्दक्षिणां यत् प्रतीचीं यदुदीचीं यदधो यदूर्ध्वं यदन्तरा दिशो यत् सर्वं प्रकाशयति तेन सर्वान् प्राणान् रश्मिषु सन्निधत्ते ॥",
+   "iast": "athāditya udayanyatprācīṃ diśaṃ praviśati tena prācyān prāṇān raśmiṣu saṃnidhatte | yaddakṣiṇāṃ yat pratīcīṃ yadudīcīṃ yadadho yadūrdhvaṃ yadantarā diśo yat sarvaṃ prakāśayati tena sarvān prāṇān raśmiṣu saṃnidhatte ||"
+  },
+  {
+   "id": "mantra-1.7",
+   "no": "Verse 1.7",
+   "deva": "स एष वैश्वानरो विश्वरूपः प्राणोऽग्निरुदयते । तदेतदृचाऽभ्युक्तम् ॥",
+   "iast": "sa eṣa vaiśvānaro viśvarūpaḥ prāṇo'gnirudayate | tadetadṛcā'bhyuktam ||"
+  },
+  {
+   "id": "mantra-1.8",
+   "no": "Verse 1.8",
+   "deva": "विश्वरूपं हरिणं जातवेदसं परायणं ज्योतिरेकं तपन्तम् । सहस्ररश्मिः शतधा वर्तमानः प्राणः प्रजानामुदयत्येष सूर्यः ॥",
+   "iast": "viśvarūpaṃ hariṇaṃ jātavedasaṃ parāyaṇaṃ jyotirekaṃ tapantam | sahasraraśmiḥ śatadhā vartamānaḥ prāṇaḥ prajānāmudayatyeṣa sūryaḥ ||"
+  },
+  {
+   "id": "mantra-1.9",
+   "no": "Verse 1.9",
+   "deva": "संवत्सरो वै प्रजापतिस्तस्यायने दक्षिणं चोत्तरं च । तद्ये ह वै तदिष्टापूर्ते कृतमित्युपासते ते चान्द्रमसमेव लोकमभिजयन्ते । त एव पुनरावर्तन्ते तस्मादेत ऋषयः प्रजाकामा दक्षिणं प्रतिपद्यन्ते । एष ह वै रयिर्यः पितृयाणः ॥",
+   "iast": "saṃvatsaro vai prajāpatistasyāyane dakṣiṇaṃ cottaraṃ ca | tadye ha vai tadiṣṭāpūrte kṛtamityupāsate te cāndramasameva lokamabhijayante | ta eva punarāvartante tasmādeta ṛṣayaḥ prajākāmā dakṣiṇaṃ pratipadyante | eṣa ha vai rayiryaḥ pitṛyāṇaḥ ||"
+  },
+  {
+   "id": "mantra-1.10",
+   "no": "Verse 1.10",
+   "deva": "अथोत्तरेण तपसा ब्रह्मचर्येण श्रद्धया विद्ययाऽऽत्मानमन्विष्यादित्यमभिजयन्ते । एतद्वै प्राणानामायतनमेतदमृतमभयमेतत् परायणमेतस्मान्न पुनरावर्तन्त इत्येष निरोधस्तदेष श्लोकः ॥",
+   "iast": "athottareṇa tapasā brahmacaryeṇa śraddhayā vidyayātmānam anviṣyādityam abhijayante | etadvai prāṇānām āyatanam etadamṛtam abhayam etat parāyaṇam etasmān na punarāvartanta ityeṣa nirodhas tadeṣa ślokaḥ ||"
+  },
+  {
+   "id": "mantra-1.11",
+   "no": "Verse 1.11",
+   "deva": "पञ्चपादं पितरं द्वादशाकृतिं दिव आहुः परे अर्धे पुरीषिणम् । अथेमे अन्य उ परे विचक्षणं सप्तचक्रे षडर आहुरर्पितमिति ॥",
+   "iast": "pañcapādaṃ pitaraṃ dvādaśākṛtiṃ diva āhuḥ pare ardhe purīṣiṇam | atheme anya u pare vicakṣaṇaṃ saptacakre ṣaḍara āhurarpitamiti ||"
+  },
+  {
+   "id": "mantra-1.12",
+   "no": "Verse 1.12",
+   "deva": "मासो वै प्रजापतिस्तस्य कृष्णपक्ष एव रयिः शुक्लः प्राणस्तस्मादेत ऋषयः शुक्ल इष्टं कुर्वन्तीतर इतरस्मिन् ॥",
+   "iast": "māso vai prajāpatistasya kṛṣṇapakṣa eva rayiḥ śuklaḥ prāṇastasmādeta ṛṣayaḥ śukla iṣṭaṃ kurvantītara itarasmin ||"
+  },
+  {
+   "id": "mantra-1.13",
+   "no": "Verse 1.13",
+   "deva": "अहोरात्रो वै प्रजापतिस्तस्याहरेव प्राणो रात्रिरेव रयिः प्राणं वा एते प्रस्कन्दन्ति ये दिवा रत्या संयुज्यन्ते ब्रह्मचर्यमेव तद्यद्रात्रौ रत्या संयुज्यन्ते ॥",
+   "iast": "ahorātro vai prajāpatistasyāhareva prāṇo rātrireva rayiḥ prāṇaṃ vā ete praskandanti ye divā ratyā saṃyujyante brahmacaryameva tadyadrātrau ratyā saṃyujyante ||"
+  },
+  {
+   "id": "mantra-1.14",
+   "no": "Verse 1.14",
+   "deva": "अन्नं वै प्रजापतिस्ततो ह वै तद्रेतस्तस्मादिमाः प्रजाः प्रजायन्त इति ॥",
+   "iast": "annaṃ vai prajāpatistato ha vai tadretastasmādimāḥ prajāḥ prajāyanta iti ||"
+  },
+  {
+   "id": "mantra-1.15",
+   "no": "Verse 1.15",
+   "deva": "तद्ये ह वै तत् प्रजापतिव्रतं चरन्ति ते मिथुनमुत्पादयन्ते । तेषामेवैष ब्रह्मलोको येषां तपो ब्रह्मचर्यं येषु सत्यं प्रतिष्ठितम् ॥",
+   "iast": "tadye ha vai tat prajāpativrataṃ caranti te mithunamutpādayante | teṣāmevaiṣa brahmaloko yeṣāṃ tapo brahmacaryaṃ yeṣu satyaṃ pratiṣṭhitam ||"
+  },
+  {
+   "id": "mantra-1.16",
+   "no": "Verse 1.16",
+   "deva": "तेषामसौ विरजो ब्रह्मलोको न येषु जिह्ममनृतं न माया चेति ॥",
+   "iast": "teṣāmasau virajo brahmaloko na yeṣu jihmamanṛtaṃ na māyā ceti ||"
+  },
+  {
+   "id": "mantra-2.1",
+   "no": "Verse 2.1",
+   "deva": "अथ हैनं भार्गवो वैदर्भिः पप्रच्छ । भगवन् कत्येव देवाः प्रजां विधारयन्ते कतर एतत् प्रकाशयन्ते कः पुनरेषां वरिष्ठ इति ॥",
+   "iast": "atha hainaṃ bhārgavo vaidarbhiḥ papraccha | bhagavan katyeva devāḥ prajāṃ vidhārayante katara etat prakāśayante kaḥ punareṣāṃ variṣṭha iti ||"
+  },
+  {
+   "id": "mantra-2.2",
+   "no": "Verse 2.2",
+   "deva": "तस्मै स होवाचाकाशो ह वा एष देवो वायुरग्निरापः पृथिवी वाङ्मनश्चक्षुः श्रोत्रं च । ते प्रकाश्याभिवदन्ति वयमेतद्बाणमवष्टभ्य विधारयामः ॥",
+   "iast": "tasmai sa hovācākāśo ha vā eṣa devo vāyuragnirāpaḥ pṛthivī vāṅmanaścakṣuḥ śrotraṃ ca | te prakāśyābhivadanti vayametadbāṇamavaṣṭabhya vidhārayāmaḥ ||"
+  },
+  {
+   "id": "mantra-2.3",
+   "no": "Verse 2.3",
+   "deva": "तान् वरिष्ठः प्राण उवाच । मा मोहमापद्यथ अहमेवैतत् पञ्चधाऽऽत्मानं प्रविभज्यैतद्बाणमवष्टभ्य विधारयामीति तेऽश्रद्दधाना बभूवुः ॥",
+   "iast": "tān variṣṭhaḥ prāṇa uvāca | mā mohamāpadyatha ahamevaitat pañcadhātmānaṃ pravibhajyaitadbāṇamavaṣṭabhya vidhārayāmīti te'śraddadhānā babhūvuḥ ||"
+  },
+  {
+   "id": "mantra-2.4",
+   "no": "Verse 2.4",
+   "deva": "सोऽभिमानादूर्ध्वमुत्क्रामत इव तस्मिन्नुत्क्रामत्यथेतरे सर्व एवोत्क्रामन्ते तस्मिंश्च प्रतिष्ठमाने सर्व एव प्रतिष्ठन्ते । तद्यथा मक्षिका मधुकरराजानमुत्क्रामन्तं सर्व एवोत्क्रमन्ते तस्मिंष्च प्रतिष्ठमाने सर्व एव प्रातिष्टन्त एवं वाङ्मनश्चक्षुः श्रोत्रं च ते प्रीताः प्राणं स्तुन्वन्ति ॥",
+   "iast": "so'bhimānādūrdhvamutkrāmata iva tasminnutkrāmatyathetare sarva evotkrāmante tasmiṃśca pratiṣṭhamāne sarva eva pratiṣṭhante | tadyathā makṣikā madhukararājānamutkrāmantaṃ sarva evotkrāmante tasmiṃśca pratiṣṭhamāne sarva eva prātiṣṭhanta evaṃ vāṅmanaścakṣuḥ śrotraṃ ca te prītāḥ prāṇaṃ stunvanti ||"
+  },
+  {
+   "id": "mantra-2.5",
+   "no": "Verse 2.5",
+   "deva": "एषोऽग्निस्तपत्येष सूर्य एष पर्जन्यो मघवानेष वायुः । एष पृथिवी रयिर्देवः सदसच्चामृतं च यत् ॥",
+   "iast": "eṣo'gnistapatyeṣa sūrya eṣa parjanyo maghavāneṣa vāyuḥ | eṣa pṛthivī rayirdevaḥ sadasaccāmṛtaṃ ca yat ||"
+  },
+  {
+   "id": "mantra-2.6",
+   "no": "Verse 2.6",
+   "deva": "अरा इव रथनाभौ प्राणे सर्वं प्रतिष्ठितम् । ऋचो यजूँषि सामानि यज्ञः क्षत्रं ब्रह्म च ॥",
+   "iast": "arā iva rathanābhau prāṇe sarvaṃ pratiṣṭhitam | ṛco yajūṃṣi sāmāni yajñaḥ kṣatraṃ brahma ca ||"
+  },
+  {
+   "id": "mantra-2.7",
+   "no": "Verse 2.7",
+   "deva": "प्रजापतिश्चरसि गर्भे त्वमेव प्रतिजायसे । तुभ्यं प्राण प्रजास्त्विमा बलिं हरन्ति यः प्राणैः प्रतितिष्ठसि ॥",
+   "iast": "prajāpatiścarasi garbhe tvameva pratijāyase | tubhyaṃ prāṇa prajāstvimā baliṃ haranti yaḥ prāṇaiḥ pratitiṣṭhasi ||"
+  },
+  {
+   "id": "mantra-2.8",
+   "no": "Verse 2.8",
+   "deva": "देवानामसि वह्नितमः पितॄणां प्रथमा स्वधा । ऋषीणां चरितं सत्यमथर्वाङ्गिरसामसि ॥",
+   "iast": "devānāmasi vahnitamaḥ pitṝṇāṃ prathamā svadhā | ṛṣīṇāṃ caritaṃ satyamatharvāṅgirāsamasi ||"
+  },
+  {
+   "id": "mantra-2.9",
+   "no": "Verse 2.9",
+   "deva": "इन्द्रस्त्वं प्राण तेजसा रुद्रोऽसि परिरक्षिता । त्वमन्तरिक्षे चरसि सूर्यस्त्वं ज्योतिषां पतिः ॥",
+   "iast": "indrastvaṃ prāṇa tejasā rudro'si parirakṣitā | tvamantarikṣe carasi sūryastvaṃ jyotiṣāṃ patiḥ ||"
+  },
+  {
+   "id": "mantra-2.10",
+   "no": "Verse 2.10",
+   "deva": "यदा त्वमभिवर्षस्यथेमाः प्राण ते प्रजाः । आनन्दरूपास्तिष्ठन्ति कामायान्नं भविष्यतीति ॥",
+   "iast": "yadā tvamabhivarṣasyathemāḥ prāṇa te prajāḥ | ānandarūpāstiṣṭhanti kāmāyānnaṃ bhaviṣyatīti ||"
+  },
+  {
+   "id": "mantra-2.11",
+   "no": "Verse 2.11",
+   "deva": "व्रात्यस्त्वं प्राणैकर्षरत्ता विश्वस्य सत्पतिः । वयमाद्यस्य दातारः पिता त्वं मातरिश्व नः ॥",
+   "iast": "vrātyastvaṃ prāṇaikarṣarattā viśvasya satpatiḥ | vayamādyasya dātāraḥ pitā tvaṃ mātariśva naḥ ||"
+  },
+  {
+   "id": "mantra-2.12",
+   "no": "Verse 2.12",
+   "deva": "या ते तनूर्वाचि प्रतिष्ठिता या श्रोत्रे या च चक्षुषि । या च मनसि सन्तता शिवां तां कुरु मोत्क्रमीः ॥",
+   "iast": "yā te tanūrvāci pratiṣṭhitā yā śrotre yā ca cakṣuṣi | yā ca manasi santatā śivāṃ tāṃ kuru motkramīḥ ||"
+  },
+  {
+   "id": "mantra-2.13",
+   "no": "Verse 2.13",
+   "deva": "प्राणस्येदं वशे सर्वं त्रिदिवे यत् प्रतिष्ठितम् । मातेव पुत्रान् रक्षस्व श्रीश्च प्रज्ञां च विधेहि न इति ॥",
+   "iast": "prāṇasyedaṃ vaśe sarvaṃ tridive yat pratiṣṭhitam | māteva putrān rakṣasva śrīśca prajñāṃ ca vidhehi na iti ||"
+  },
+  {
+   "id": "mantra-3.1",
+   "no": "Verse 3.1",
+   "deva": "अथ हैनं कौशल्यश्चाश्वलायनः पप्रच्छ । भगवन् कुत एष प्राणो जायते कथमायात्यस्मिञ्शरीर आत्मानं वा प्रविभज्य कथं प्रतिष्ठते केनोत्क्रमते कथं बाह्यमभिधत्ते कथमध्यात्ममिति ॥",
+   "iast": "atha hainaṃ kauśalyaścāśvalāyanaḥ papraccha | bhagavan kuta eṣa prāṇo jāyate kathamāyātyasmiñśarīra ātmānaṃ vā pravibhajya kathaṃ pratiṣṭhate kenotkramate kathaṃ bāhyamabhidhatte kathāmadhyātmamiti ||"
+  },
+  {
+   "id": "mantra-3.2",
+   "no": "Verse 3.2",
+   "deva": "तस्मै स होवाचातिप्रश्नान् पृच्छसि ब्रह्मिष्ठोऽसीति तस्मात्तेऽहं ब्रवीमि ॥",
+   "iast": "tasmai sa hovācātipraśnān pṛcchasi brahmiṣṭho'sīti tasmātte'haṃ bravīmi ||"
+  },
+  {
+   "id": "mantra-3.3",
+   "no": "Verse 3.3",
+   "deva": "आत्मन एष प्राणो जायते । यथैषा पुरुषे छायैतस्मिन्नेतदाततं मनोकृतेनायात्यस्मिञ्शरीरे ॥",
+   "iast": "ātmana eṣa prāṇo jāyate | yathaiṣā puruṣe chāyaitasminnetadātataṃ manokṛtenāyātyasmiñśarīre ||"
+  },
+  {
+   "id": "mantra-3.4",
+   "no": "Verse 3.4",
+   "deva": "यथा सम्रादेवाधिकृतान् विनियुङ्क्ते । एतन् ग्रामानोतान् ग्रामानधितिष्ठस्वेत्येवमेवैष प्राण इतरान् प्राणान् पृथक् पृथगेव सन्निधत्ते ॥",
+   "iast": "yathā samrādevādhikṛtān viniyuṅkte | etan grāmānotān grāmānadhitiṣṭhasvety evamevaiṣa prāṇa itarān prāṇān pṛthak pṛthageva saṃnidhatte ||"
+  },
+  {
+   "id": "mantra-3.5",
+   "no": "Verse 3.5",
+   "deva": "पायूपस्थेऽपानं चक्षुःश्रोत्रे मुखनासिकाभ्यां प्राणः स्वयं प्रातिष्ठते मध्ये तु समानः । एष ह्येतद्धुतमन्नं समं नयति तस्मादेताः सप्तार्चिषो भवन्ति ॥",
+   "iast": "pāyūpasthe'pānaṃ cakṣuḥśrotre mukhanāsikābhyāṃ prāṇaḥ svayaṃ prātiṣṭhate madhye tu samānaḥ | eṣa hyetaddhutamannaṃ samaṃ nayati tasmādetāḥ saptārciṣo bhavanti ||"
+  },
+  {
+   "id": "mantra-3.6",
+   "no": "Verse 3.6",
+   "deva": "हृदि ह्येष आत्मा । अत्रैतदेकशतं नाडीनां तासां शतं शतमेकैकस्या द्वासप्ततिर्द्वासप्ततिः प्रतिशाखानाडीसहस्राणि भवन्त्यासु व्यानश्चरति ॥",
+   "iast": "hṛdi hyeṣa ātmā | atraitadekaśataṃ nāḍīnāṃ tāsāṃ śataṃ śatamek ekasyā dvāsaptatirdvāsaptatiḥ pratiśākhānāḍīsahasrāṇi bhavantyāsu vyānaścarati ||"
+  },
+  {
+   "id": "mantra-3.7",
+   "no": "Verse 3.7",
+   "deva": "अथैकयोर्ध्व उदानः पुण्येन पुण्यं लोकं नयति पापेन पापमुभाभ्यामेव मनुष्यलोकम् ॥",
+   "iast": "athaikayordhva udānaḥ puṇyena puṇyaṃ lokaṃ nayati pāpena pāpamubhābhyāmeva manuṣyalokam ||"
+  },
+  {
+   "id": "mantra-3.8",
+   "no": "Verse 3.8",
+   "deva": "आदित्यो ह वै बाह्यः प्राण उदयत्येष ह्येनं चाक्षुषं प्राणमनुगृह्णानः । पृथिव्यां या देवता सैषा पुरुषस्य अपानमवष्टभ्यान्तरा यदाकाशः स समानो वायुर्व्यानः ॥",
+   "iast": "ādityo ha vai bāhyaḥ prāṇa udayatyeṣa hyenaṃ cākṣuṣaṃ prāṇamanugṛhṇānaḥ | pṛthivyāṃ yā devatā saiṣā puruṣasya apānamavaṣṭabhyāntarā yadākāśaḥ sa samāno vāyurvyānaḥ ||"
+  },
+  {
+   "id": "mantra-3.9",
+   "no": "Verse 3.9",
+   "deva": "तेजो ह वा उदानस्तस्मादुपशान्ततेजाः । पुनर्भवमिन्द्रियैर्मनसि सम्पद्यमानैः ॥",
+   "iast": "tejo ha vā udānastasmādupaśāntatejāḥ | punarbhavamindriyairmanasi sampadyamānaiḥ ||"
+  },
+  {
+   "id": "mantra-3.10",
+   "no": "Verse 3.10",
+   "deva": "यच्चित्तस्तेनैष प्राणमायाति । प्राणस्तेजसा युक्तः सहात्मना तथासङ्कल्पितं लोकं नयति ॥",
+   "iast": "yaccittastena eṣa prāṇamāyāti | prāṇastejasā yuktaḥ sahātmanā tathāsaṅkalpitaṃ lokaṃ nayati ||"
+  },
+  {
+   "id": "mantra-3.11",
+   "no": "Verse 3.11",
+   "deva": "य एवं विद्वान् प्राणं वेद न हास्य प्रजा हीयतेऽमृतो भवति तदेषः श्लोकः ॥",
+   "iast": "ya evaṃ vidvān prāṇaṃ veda na hāsya prajā hīyate'mṛto bhavati tadeṣaḥ ślokaḥ ||"
+  },
+  {
+   "id": "mantra-3.12",
+   "no": "Verse 3.12",
+   "deva": "उत्पत्तिमायतिं स्थानं विभुत्वं चैव पञ्चधा । अध्यात्मं चैव प्राणस्य विज्ञायामृतमश्नुते विज्ञायामृतमश्नुत इति ॥",
+   "iast": "utpattimāyatiṃ sthānaṃ vibhutvaṃ caiva pañcadhā | adhyātmaṃ caiva prāṇasya vijñāyāmṛtamaśnute vijñāyāmṛtamaśnuta iti ||"
+  },
+  {
+   "id": "mantra-4.1",
+   "no": "Verse 4.1",
+   "deva": "अथ हैनं सौर्यायणि गार्ग्यः पप्रच्छ । भगवन्नेतस्मिन् पुरुषे कानि स्वपन्ति कान्यस्मिञ्जाग्रति कतर एष देवः स्वप्नान् पश्यति कस्यैतत् सुखं भवति कस्मिन्नु सर्वे सम्प्रतिष्ठिता भवन्तीति ॥",
+   "iast": "atha hainaṃ sauryāyaṇi gārgyaḥ papraccha | bhagavannetasmin puruṣe kāni svapanti kānyasmiñjāgṛti katara eṣa devaḥ svapnān paśyati kasyaitat sukhaṃ bhavati kasminnu sarve sampratiṣṭhitā bhavantīti ||"
+  },
+  {
+   "id": "mantra-4.2",
+   "no": "Verse 4.2",
+   "deva": "तस्मै स होवाच यथा गार्ग्य मरीचयोऽर्कस्यास्तं गच्छतः सर्वा एतस्मिंस्तेजोमण्डल एकीभवन्ति ताः पुनः पुनरुदयतः प्रचरन्त्येवं ह वै तत् सर्वं परे देवे मनस्येकीभवति तेन तर्ह्येष पुरुषो न श‍ृणोति न पश्यति न जिघ्रति न रसयते न स्पृशते नाभिवदते नादत्ते नानन्दयते न विसृजते नेयायते स्वपितीत्याचक्षते ॥",
+   "iast": "tasmai sa hovāca yathā gārgya marīcayo'rkasyāstaṃ gacchataḥ sarvā etasmiṃstejomaṇḍala ekībhavanti tāḥ punaḥ punarudayataḥ pracarantyevaṃ ha vai tat sarvaṃ pare deve manasyekībhavati tena tarhyeṣa puruṣo na śṛṇoti na paśyati na jighrati na rasayate na spṛśate nābhivadate nādatte nānandayate na visṛjate neyāyate svapitītyācakṣate ||"
+  },
+  {
+   "id": "mantra-4.3",
+   "no": "Verse 4.3",
+   "deva": "प्राणाग्नय एवैतस्मिन् पुरे जाग्रति । गार्हपत्यो ह वा एषोऽपानो व्यानोऽन्वाहार्यपचनो यद्गार्हपत्यात् प्रणीयते प्रणयनादाहवनीयः प्राणः ॥",
+   "iast": "prāṇāgnaya evaitasmin pure jāgṛti | gārhapatyo ha vā eṣo'pāno vyāno'nvāhāryapacano yadgārhapatyāt praṇīyate praṇayanād āhavanīyaḥ prāṇaḥ ||"
+  },
+  {
+   "id": "mantra-4.4",
+   "no": "Verse 4.4",
+   "deva": "यदुच्छ्वासनिःश्वासावेतावाहुती समं नयतीति स समानः । मनो ह वाव यजमानः । इष्टफलमेवोदानः । स एनं यजमानमहरहर्ब्रह्म गमयति ॥",
+   "iast": "yaducchvāsaniḥśvāsāv etāv āhutī samaṃ nayatīti sa samānaḥ | mano ha vāva yajamānaḥ | iṣṭaphalamevodānaḥ | sa enaṃ yajamānam aharahar brahma gamayati ||"
+  },
+  {
+   "id": "mantra-4.5",
+   "no": "Verse 4.5",
+   "deva": "अत्रैष देवः स्वप्ने महिमानमनुभवति । यद्दृष्टं दृष्टमनुपश्यति श्रुतं श्रुतमेवार्थमनुश‍ृणोति देशदिगन्तरैश्च प्रत्यनुभूतं पुनः पुनः प्रत्यनुभवति दृष्टं चादृष्टं च श्रुतं चाश्रुतं चानुभूतं चाननुभूतं च सच्चासच्च सर्वं पश्यति सर्वः पश्यति ॥",
+   "iast": "atraiṣa devaḥ svapne mahimānam anubhavati | yaddṛṣṭaṃ dṛṣṭam anupaśyati śrutaṃ śrutam evārtham anuśṛṇoti deśadigantaraiśca pratyanubhūtaṃ punaḥ punaḥ pratyanubhavati dṛṣṭaṃ cādṛṣṭaṃ ca śrutaṃ cāśrutaṃ cānubhūtaṃ cānanubhūtaṃ ca saccāsacca sarvaṃ paśyati sarvaḥ paśyati ||"
+  },
+  {
+   "id": "mantra-4.6",
+   "no": "Verse 4.6",
+   "deva": "स यदा तेजसाऽभिभूतो भवति । अत्रैष देवः स्वप्नान्न पश्यत्यथ यदैतस्मिञ्शरीर एतत्सुखं भवति ॥",
+   "iast": "sa yadā tejasā'bhibhūto bhavati | atraiṣa devaḥ svapnān na paśyaty atha yadaitasmiñśarīra etatsukhaṃ bhavati ||"
+  },
+  {
+   "id": "mantra-4.7",
+   "no": "Verse 4.7",
+   "deva": "स यथा सोम्य वयांसि वसोवृक्षं सम्प्रतिष्ठन्ते । एवं ह वै तत् सर्वं पर आत्मनि सम्प्रतिष्ठते ॥",
+   "iast": "sa yathā somya vayāṃsi vasovṛkṣaṃ sampratiṣṭhante | evaṃ ha vai tat sarvaṃ para ātmani sampratiṣṭhate ||"
+  },
+  {
+   "id": "mantra-4.8",
+   "no": "Verse 4.8",
+   "deva": "पृथिवी च पृथिवीमात्रा चापश्चापोमात्रा च तेजश्च तेजोमात्रा च वायुश्च वायुमात्रा चाकाशश्चाकाशमात्रा च चक्षुश्च द्रष्टव्यं च श्रोत्रं च श्रोतव्यं च घ्राणं च घ्रातव्यं च रसश्च रसयितव्यं च त्वक्च स्पर्शयितव्यं च वाक्च वक्तव्यं च हस्तौ चादातव्यं चोपस्थश्चानन्दयितव्यं च पायुश्च विसर्जयितव्यं च यादौ च गन्तव्यं च मनश्च मन्तव्यं च बुद्धिश्च बोद्धव्यं चाहङ्कारश्चाहङ्कर्तव्यं च चित्तं च चेतयितव्यं च तेजश्च विद्योतयितव्यं च प्राणश्च विधारयितव्यं च ॥",
+   "iast": "pṛthivī ca pṛthivīmātrā cāpaścāpomātrā ca tejaśca tejomātrā ca vāyuśca vāyumātrā cākāśaścākāśamātrā ca cakṣuśca draṣṭavyaṃ ca śrotraṃ ca śrotavyaṃ ca ghrāṇaṃ ca ghrātavyaṃ ca rasaśca rasayitavyaṃ ca tvakca sparśayitavyaṃ ca vākca vaktavyaṃ ca hastau cādātavyaṃ copasthaścānandayitavyaṃ ca pāyuśca visarjayitavyaṃ ca yādau ca gantavyaṃ ca manaśca mantavyaṃ ca buddhiśca boddhavyaṃ cāhaṅkāraścāhaṅkartavyaṃ ca cittaṃ ca cetayitavyaṃ ca tejaśca vidyotayitavyaṃ ca prāṇaśca vidhārayitavyaṃ ca ||"
+  },
+  {
+   "id": "mantra-4.9",
+   "no": "Verse 4.9",
+   "deva": "एष हि द्रष्टा स्प्रष्टा श्रोता घ्राता रसयिता मन्ता बोद्धा कर्ता विज्ञानात्मा पुरुषः । स परेऽक्षर आत्मनि सम्प्रतिष्ठते ॥",
+   "iast": "eṣa hi draṣṭā spraṣṭā śrotā ghrātā rasayitā mantā boddhā kartā vijñānātmā puruṣaḥ | sa pare'kṣara ātmani sampratiṣṭhate ||"
+  },
+  {
+   "id": "mantra-4.10",
+   "no": "Verse 4.10",
+   "deva": "परमेवाक्षरं प्रतिपद्यते स यो ह वै तदच्छायमशरीरमलोहितं शुभ्रमक्षरं वेदयते यस्तु सोम्य । स सर्वज्ञः सर्वो भवति । तदेष श्लोकः ॥",
+   "iast": "paramevākṣaraṃ pratipadyate sa yo ha vai tadacchāyam aśarīram alohitaṃ śubhram akṣaraṃ vedayate yastu somya | sa sarvajñaḥ sarvo bhavati | tadeṣa ślokaḥ ||"
+  },
+  {
+   "id": "mantra-4.11",
+   "no": "Verse 4.11",
+   "deva": "विज्ञानात्मा सह देवैश्च सर्वैः प्राणा भूतानि सम्प्रतिष्ठन्ति यत्र तदक्षरं वेदयते यस्तु सोम्य स सर्वज्ञः सर्वमेवाविवेशेति ॥",
+   "iast": "vijñānātmā saha devaiśca sarvaiḥ prāṇā bhūtāni sampratiṣṭhanti yatra tadakṣaraṃ vedayate yastu somya sa sarvajñaḥ sarvamevāviveśeti ||"
+  },
+  {
+   "id": "mantra-5.1",
+   "no": "Verse 5.1",
+   "deva": "अथ हैनं शैब्यः सत्यकामः पप्रच्छ । स यो ह वै तद्भगवन्मनुष्येषु प्रायणान्तमोङ्कारमभिध्यायीत । कतमं वाव स तेन लोकं जयतीति । तस्मै स होवाच ॥",
+   "iast": "atha hainaṃ śaibyaḥ satyakāmaḥ papraccha | sa yo ha vai tad bhagavan manuṣyeṣu prāyaṇāntam oṃkāram abhidhyāyīta | katamaṃ vāva sa tena lokaṃ jayatīti | tasmai sa hovāca ||"
+  },
+  {
+   "id": "mantra-5.2",
+   "no": "Verse 5.2",
+   "deva": "एतद्वै सत्यकाम परं चापरं च ब्रह्म यदोङ्कारः । तस्माद्विद्वानेतेनैवायतनेनैकतरमन्वेति ॥",
+   "iast": "etadvai satyakāma paraṃ cāparaṃ ca brahma yadoṃkāraḥ | tasmād vidvān etenaivāyatanenaikataram anv eti ||"
+  },
+  {
+   "id": "mantra-5.3",
+   "no": "Verse 5.3",
+   "deva": "स यद्येकमात्रमभिध्यायीत स तेनैव संवेदितस्तूर्णमेव जगत्यामभिसम्पद्यते । तमृचो मनुष्यलोकमुपनयन्ते स तत्र तपसा ब्रह्मचर्येण श्रद्धया सम्पन्नो महिमानमनुभवति ॥",
+   "iast": "sa yadyekamātram abhidhyāyīta sa tenaiva saṃveditas tūrṇameva jagatyām abhisampadyate | tam ṛco manuṣyalokam upanayante sa tatra tapasā brahmacaryeṇa śraddhayā sampanno mahimānam anubhavati ||"
+  },
+  {
+   "id": "mantra-5.4",
+   "no": "Verse 5.4",
+   "deva": "अथ यदि द्विमात्रेण मनसि सम्पद्यते सोऽन्तरिक्षं यजुर्भिरुन्नीयते सोमलोकम् । स सोमलोके विभुतिमनुभूय पुनरावर्तते ॥",
+   "iast": "atha yadi dvimātreṇa manasi sampadyate so'ntarikṣaṃ yajurbhir unnīyate somalokam | sa somaloke vibhūtim anubhūya punarāvartate ||"
+  },
+  {
+   "id": "mantra-5.5",
+   "no": "Verse 5.5",
+   "deva": "यः पुनरेतं त्रिमात्रेणोमित्येतेनैवाक्षरेण परं पुरुषमभिध्यायीत स तेजसि सूर्ये सम्पन्नः । यथा पादोदरस्त्वचा विनिर्मुच्यत एवं ह वै स पाप्मना विनिर्मुक्तः स सामभिरुन्नीयते ब्रह्मलोकं स एतस्माज्जीवघनात् परात्परं पुरिशयं पुरुषमीक्षते । तदेतौ श्लोकौ भवतः ॥",
+   "iast": "yaḥ punar etaṃ trimātreṇomityetenaivākṣareṇa paraṃ puruṣam abhidhyāyīta sa tejasi sūrye sampannaḥ | yathā pādodaras tvacā vinirmucyata evaṃ ha vai sa pāpmanā vinirmuktaḥ sa sāmabhir unnīyate brahmalokaṃ sa etasmāj jīvaghanāt parātparaṃ puriśayaṃ puruṣam īkṣate | tad etau ślokau bhavataḥ ||"
+  },
+  {
+   "id": "mantra-5.6",
+   "no": "Verse 5.6",
+   "deva": "तिस्रो मात्रा मृत्युमत्यः प्रयुक्ता अन्योन्यसक्ता अनविप्रयुक्ताः । क्रियासु बाह्याभ्यन्तरमध्यमासु सम्यक् प्रयुक्तासु न कम्पते ज्ञः ॥",
+   "iast": "tisro mātrā mṛtyumatyaḥ prayuktā anyonyasaktā anaviprayuktāḥ | kriyāsu bāhyābhyantaramadhyamāsu samyak prayuktāsu na kampate jñaḥ ||"
+  },
+  {
+   "id": "mantra-5.7",
+   "no": "Verse 5.7",
+   "deva": "ऋग्भिरेतं यजुर्भिरन्तरिक्षं सामभिर्यत् तत् कवयो वेदयन्ते । तमोङ्कारेणैवायतनेनान्वेति विद्वान् यत्तच्छान्तमजरममृतमभयं परं चेति ॥",
+   "iast": "ṛgbhir etaṃ yajurbhir antarikṣaṃ sāmabhir yat tat kavayo vedayante | tam oṃkāreṇaivāyatanenānveti vidvān yat tac chāntam ajaram amṛtam abhayaṃ paraṃ ceti ||"
+  },
+  {
+   "id": "mantra-6.1",
+   "no": "Verse 6.1",
+   "deva": "अथ हैनं सुकेशा भारद्वाजः पप्रच्छ । भगवन् हिरण्यनाभः कौसल्यो राजपुत्रो मामुपेत्यैतं प्रश्नमपृच्छत । षोडशकलं भारद्वाज पुरुषं वेत्थ । तमहं कुमारमब्रुवं नाहमिमं वेद । यद्यहमिममवेदिषं कथं ते नावक्ष्यमिति । समूलो वा एष परिशुष्यति योऽनृतमभिवदति तस्मान्नार्हम्यनृतं वक्तुम् । स तूष्णीं रथमारुह्य प्रवव्राज । तं त्वा पृच्छामि क्वासौ पुरुष इति ॥",
+   "iast": "atha hainaṃ sukeśā bhāradvājaḥ papraccha | bhagavan hiraṇyanābhaḥ kausalyo rājaputro mām upetyaitaṃ praśnam apṛcchat | ṣoḍaśakalaṃ bhāradvāja puruṣaṃ vettha | tam ahaṃ kumāram abruvaṃ nāham imaṃ veda | yady aham imam avediṣaṃ kathaṃ te nāvakṣyam iti | samūlo vā eṣa pariśuṣyati yo'nṛtam abhivadati tasmān nārhām anṛtaṃ vaktum | sa tūṣṇīṃ ratham āruhya pravavrāja | taṃ tvā pṛcchāmi kvāsau puruṣa iti ||"
+  },
+  {
+   "id": "mantra-6.2",
+   "no": "Verse 6.2",
+   "deva": "तस्मै स होवाचेहैवान्तःशरीरे सोम्य स पुरुषो यस्मिन्नताः षोडशकलाः प्रभवन्तीति ॥",
+   "iast": "tasmai sa hovācehaivāntaḥśarīre somya sa puruṣo yasminn ataḥ ṣoḍaśakalāḥ prabhavantīti ||"
+  },
+  {
+   "id": "mantra-6.3",
+   "no": "Verse 6.3",
+   "deva": "स ईक्षाचक्रे । कस्मिन्नहमुत्क्रान्त उत्क्रान्तो भविष्यामि कस्मिन् वा प्रतिष्ठिते प्रतिष्ठास्यामीति ॥",
+   "iast": "sa īkṣācakre | kasminn aham utkrānta utkrānto bhaviṣyāmi kasmin vā pratiṣṭhite pratiṣṭhāsyāmīti ||"
+  },
+  {
+   "id": "mantra-6.4",
+   "no": "Verse 6.4",
+   "deva": "स प्राणमसृजत प्राणाच्छ्रद्धां खं वायुर्ज्योतिरापः पृथिवीन्द्रियं मनः । अन्नमन्नाद्वीर्यं तपो मन्त्राः कर्म लोका लोकेषु च नाम च ॥",
+   "iast": "sa prāṇam asṛjata prāṇāc chraddhāṃ khaṃ vāyur jyotir āpaḥ pṛthivīndriyaṃ manaḥ | annam annād vīryaṃ tapo mantrāḥ karma lokā lokeṣu ca nāma ca ||"
+  },
+  {
+   "id": "mantra-6.5",
+   "no": "Verse 6.5",
+   "deva": "स यथेमा नद्यः स्यन्दमानाः समुद्रायणाः समुद्रं प्राप्यास्तं गच्छन्ति भिद्येते तासां नामरूपे समुद्र इत्येवं प्रोच्यते । एवमेवास्य परिद्रष्टुरिमाः षोडशकलाः पुरुषायणाः पुरुषं प्राप्यास्तं गच्छन्ति भिद्येते चासां नामरूपे पुरुष इत्येवं प्रोच्यते स एषोऽकलोऽमृतो भवति तदेष श्लोकः ॥",
+   "iast": "sa yathemā nadyaḥ syandamānāḥ samudrāyaṇāḥ samudraṃ prāpyāstaṃ gacchanti bhidyete tāsāṃ nāmarūpe samudra ityevaṃ procyate | evamevāsya paridraṣṭur imāḥ ṣoḍaśakalāḥ puruṣāyaṇāḥ puruṣaṃ prāpyāstaṃ gacchanti bhidyante cāsāṃ nāmarūpe puruṣa ityevaṃ procyate sa eṣo'kalo'mṛto bhavati tadeṣa ślokaḥ ||"
+  },
+  {
+   "id": "mantra-6.6",
+   "no": "Verse 6.6",
+   "deva": "अरा इव रथनाभौ कला यस्मिन् प्रतिष्ठिताः । तं वेद्यं पुरुषं वेद यथा मा वो मृत्युः परिव्यथा इति ॥",
+   "iast": "arā iva rathanābhau kalā yasmin pratiṣṭhitāḥ | taṃ vedyaṃ puruṣaṃ veda yathā mā vo mṛtyuḥ parivyathā iti ||"
+  },
+  {
+   "id": "mantra-6.7",
+   "no": "Verse 6.7",
+   "deva": "तान् होवाचैतावदेवाहमेतत् परं ब्रह्म वेद । नातः परमस्तीति ॥",
+   "iast": "tān hovācaitāvadev āham etat paraṃ brahma veda | nātaḥ paramastīti ||"
+  },
+  {
+   "id": "mantra-6.8",
+   "no": "Verse 6.8",
+   "deva": "ते तमर्चयन्तस्त्वं हि नः पिता योऽस्माकमविद्यायाः परं पारं तारयसीति । नमः परमऋषिभ्यो नमः परमऋषिभ्यः ॥",
+   "iast": "te tam arcayantas tvaṃ hi naḥ pitā yo'smākam avidyāyāḥ paraṃ pāraṃ tārayasīti | namaḥ paramarṣibhyo namaḥ paramarṣibhyaḥ ||"
+  }
+ ]
+}

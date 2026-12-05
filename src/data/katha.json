@@ -1,0 +1,721 @@
+{
+ "id": "katha",
+ "title": "Kaṭha Upanishad death as a teacher",
+ "lead": "The Kaṭha is one of the thirteen principal Upanishads. It belongs to the Kṛṣṇa Yajurveda and runs to 2 adhyāyas.",
+ "verses": [
+  {
+   "id": "mantra-1.1.1",
+   "no": "Verse 1.1.1",
+   "deva": "ॐ उशन् ह वै वाजश्रवसः सर्ववेदसं ददौ ।\n\n            तस्य ह नचिकेता नाम पुत्र आस ॥",
+   "iast": "oṃ uśan ha vai vājaśravasaḥ sarvavedasaṃ dadau |\n\n            tasya ha naciketā nāma putra āsa ||"
+  },
+  {
+   "id": "mantra-1.1.2",
+   "no": "Verse 1.1.2",
+   "deva": "तँ ह कुमारँ सन्तं दक्षिणासु नीयमानासु श्रद्धा विवेश सोऽमन्यत ॥",
+   "iast": "taṃ ha kumāraṃ santaṃ dakṣiṇāsu nīyamānāsu śraddhā viveśa so'manyata ||"
+  },
+  {
+   "id": "mantra-1.1.3",
+   "no": "Verse 1.1.3",
+   "deva": "पीतोदका जग्धतृणा दुग्धदोहा निरिन्द्रियाः ।\n\n            अनन्दा नाम ते लोकास्तान् स गच्छति ता ददत् ॥",
+   "iast": "pītodakā jagdhatṛṇā dugdhadohā nirindriyāḥ |\n\n            anandā nāma te lokās tān sa gacchati tā dadat ||"
+  },
+  {
+   "id": "mantra-1.1.4",
+   "no": "Verse 1.1.4",
+   "deva": "स होवाच पितरं तत कस्मै मां दास्यसीति ।\n\n            द्वितीयं तृतीयं तँ होवाच मृत्यवे त्वा ददामीति ॥",
+   "iast": "sa hovāca pitaraṃ tata kasmai māṃ dāsyasīti |\n\n            dvitīyaṃ tṛtīyaṃ taṃ hovāca mṛtyave tvā dadāmīti ||"
+  },
+  {
+   "id": "mantra-1.1.5",
+   "no": "Verse 1.1.5",
+   "deva": "बहूनामेमि प्रथमो बहूनामेमि मध्यमः ।\n\n            किं स्विद्यमस्य कर्तव्यं यन्मयाऽद्य करिष्यति ॥",
+   "iast": "bahūnām emi prathamo bahūnām emi madhyamaḥ |\n\n            kiṃ svid yamasya kartavyaṃ yan mayā'dya kariṣyati ||"
+  },
+  {
+   "id": "mantra-1.1.6",
+   "no": "Verse 1.1.6",
+   "deva": "अनुपश्य यथा पूर्वे प्रतिपश्य तथाऽपरे ।\n\n            सस्यमिव मर्त्यः पच्यते सस्यमिवाजायते पुनः ॥",
+   "iast": "anupaśya yathā pūrve pratipaśya tathā'pare |\n\n            sasyam iva martyaḥ pacyate sasyam ivājāyate punaḥ ||"
+  },
+  {
+   "id": "mantra-1.1.7",
+   "no": "Verse 1.1.7",
+   "deva": "वैश्वानरः प्रविशत्यतिथिर्ब्राह्मणो गृहान् ।\n\n            तस्यैतां शान्तिं कुर्वन्ति हर वैवस्वतोदकम् ॥",
+   "iast": "vaiśvānaraḥ praviśaty atithir brāhmaṇo gṛhān |\n\n            tasyaitāṃ śāntiṃ kurvanti hara vaivasvatodakam ||"
+  },
+  {
+   "id": "mantra-1.1.8",
+   "no": "Verse 1.1.8",
+   "deva": "आशाप्रतीक्षे संगतं सूनृतां चेष्टापूर्ते पुत्रपशूंश्च सर्वान् ।\n\n            एतद्वृङ्क्ते पुरुषस्याल्पमेधसो यस्यानश्नन् वसति ब्राह्मणो गृहे ॥",
+   "iast": "āśāpratīkṣe saṃgataṃ sūnṛtāṃ ceṣṭāpūrte putrapaśūṃś ca sarvān |\n\n            etad vṛṅkte puruṣasyālpamedhaso yasyānaśnan vasati brāhmaṇo gṛhe ||"
+  },
+  {
+   "id": "mantra-1.1.9",
+   "no": "Verse 1.1.9",
+   "deva": "तिस्रो रात्रीर्यदवात्सीर्गृहे मेऽनश्नन् ब्रह्मन्नतिथिर्नमस्यः ।\n\n            नमस्तेऽस्तु ब्रह्मन् स्वस्ति मेऽस्तु तस्मात्प्रति त्रीन्वरान्वृणीष्व ॥",
+   "iast": "tisro rātrīr yad avātsīr gṛhe me'naśnan brahmann atithir namasyaḥ |\n\n            namas te'stu brahman svasti me'stu tasmāt prati trīn varān vṛṇīṣva ||"
+  },
+  {
+   "id": "mantra-1.1.10",
+   "no": "Verse 1.1.10",
+   "deva": "शान्तसंकल्पः सुमना यथा स्याद् वीतमन्युर्गौतमो माऽभि मृत्यो ।\n\n            त्वत्प्रसृष्टं माऽभिवदेत्प्रतीत एतत् त्रयाणां प्रथमं वरं वृणे ॥",
+   "iast": "śāntasaṅkalpaḥ sumanā yathā syād vītamanyur gautamo mā'bhi mṛtyo |\n\n            tvatprasṛṣṭaṃ mābhivadet pratīta etat trayāṇāṃ prathamaṃ varaṃ vṛṇe ||"
+  },
+  {
+   "id": "mantra-1.1.11",
+   "no": "Verse 1.1.11",
+   "deva": "यथा पुरस्ताद् भविता प्रतीत औद्दालकिरारुणिर्मत्प्रसृष्टः ।\n\n            सुखं रात्रीः शयिता वीतमन्युः त्वां ददृशिवान्मृत्युमुखात् प्रमुक्तम् ॥",
+   "iast": "yathā purastād bhavitā pratīta auddālakir āruṇir matprasṛṣṭaḥ |\n\n            sukhaṃ rātrīḥ śayitā vītamanyuḥ tvāṃ dadṛśivān mṛtyumukhāt pramuktam ||"
+  },
+  {
+   "id": "mantra-1.1.12",
+   "no": "Verse 1.1.12",
+   "deva": "स्वर्गे लोके न भयं किंचनास्ति न तत्र त्वं न जरया बिभेति ।\n\n            उभे तीर्त्वाऽशनायापिपासे शोकातिगो मोदते स्वर्गलोके ॥",
+   "iast": "svarge loke na bhayaṃ kiñcanāsti na tatra tvaṃ na jarayā bibheti |\n\n            ubhe tīrtvā'śanāyāpipāse śokātigo modate svargaloke ||"
+  },
+  {
+   "id": "mantra-1.1.13",
+   "no": "Verse 1.1.13",
+   "deva": "स त्वमग्निं स्वर्ग्यमध्येषि मृत्यो प्रब्रूहि त्वं श्रद्धधानाय मह्यम् ।\n\n            स्वर्गलोका अमृतत्वं भजन्त एतद् द्वितीयेन वृणे वरेण ॥",
+   "iast": "sa tvam agniṃ svargyam adhyeṣi mṛtyo prabrūhi tvaṃ śraddadhānāya mahyam |\n\n            svargalokā amṛtatvaṃ bhajanta etad dvitīyena vṛṇe vareṇa ||"
+  },
+  {
+   "id": "mantra-1.1.14",
+   "no": "Verse 1.1.14",
+   "deva": "प्र ते ब्रवीमि तदु मे निबोध स्वर्ग्यमग्निं नचिकेतः प्रजानन् ।\n\n            अनन्तलोकाप्तिमथो प्रतिष्ठां विद्धि त्वमेतं निहितं गुहायाम् ॥",
+   "iast": "pra te bravīmi tad u me nibodha svargyam agniṃ naciketaḥ prajānan |\n\n            anantalokāptim atho pratiṣṭhāṃ viddhi tvam etaṃ nihitaṃ guhāyām ||"
+  },
+  {
+   "id": "mantra-1.1.15",
+   "no": "Verse 1.1.15",
+   "deva": "लोकादिमग्निं तमुवाच तस्मै या इष्टका यावतीर्वा यथा वा ।\n\n            स चापि तत्प्रत्यवदद्यथोक्तमथास्य मृत्युः पुनरेवाह तुष्टः ॥",
+   "iast": "lokādim agniṃ tam uvāca tasmai yā iṣṭakā yāvatīr vā yathā vā |\n\n            sa cāpi tat pratyavadad yathoktam athāsya mṛtyuḥ punar evāha tuṣṭaḥ ||"
+  },
+  {
+   "id": "mantra-1.1.16",
+   "no": "Verse 1.1.16",
+   "deva": "तमब्रवीत् प्रीयमाणो महात्मा वरं तवेहाद्य ददामि भूयः ।\n\n            तवैव नाम्ना भविताऽयमग्निः सृङ्कां चेमामनेकरूपां गृहाण ॥",
+   "iast": "tam abravīt prīyamāṇo mahātmā varaṃ tavaihādya dadāmi bhūyaḥ |\n\n            tavaiva nāmnā bhavitā'yam agniḥ sṛṅkāṃ cemām anekarūpāṃ gṛhāṇa ||"
+  },
+  {
+   "id": "mantra-1.1.17",
+   "no": "Verse 1.1.17",
+   "deva": "त्रिणाचिकेतस्त्रिभिरेत्य सन्धिं त्रिकर्मकृत्तरति जन्ममृत्यू ।\n\n            ब्रह्मजज्ञं देवमीड्यं विदित्वा निचाय्येमां शान्तिमत्यन्तमेति ॥",
+   "iast": "triṇāciketas tribhir etya sandhiṃ trikarmakṛt tarati janmamṛtyū |\n\n            brahmajajñaṃ devam īḍyaṃ viditvā nicāyyemāṃ śāntim atyantam eti ||"
+  },
+  {
+   "id": "mantra-1.1.18",
+   "no": "Verse 1.1.18",
+   "deva": "त्रिणाचिकेतस्त्रयमेतद्विदित्वा य एवं विद्वांश्चिनुते नाचिकेतम् ।\n\n            स मृत्युपाशान् पुरतः प्रणोद्य शोकातिगो मोदते स्वर्गलोके ॥",
+   "iast": "triṇāciketas trayam etad viditvā ya evaṃ vidvāṃś cinute nāciketam |\n\n            sa mṛtyupāśān purataḥ praṇodya śokātigo modate svargaloke ||"
+  },
+  {
+   "id": "mantra-1.1.19",
+   "no": "Verse 1.1.19",
+   "deva": "एष तेऽग्निर्नचिकेतः स्वर्ग्यो यमवृणीथा द्वितीयेन वरेण ।\n\n            एतमग्निं तवैव प्रवक्ष्यन्ति जनासस्तृतीयं वरं नचिकेतो वृणीष्व ॥",
+   "iast": "eṣa te'gniḥ naciketaḥ svargyo yam avṛṇīthā dvitīyena vareṇa |\n\n            etam agniṃ tavaiva pravakṣyanti janāsaḥ tṛtīyaṃ varaṃ naciketo vṛṇīṣva ||"
+  },
+  {
+   "id": "mantra-1.1.20",
+   "no": "Verse 1.1.20",
+   "deva": "येयं प्रेते विचिकित्सा मनुष्येऽस्तीत्येके नायमस्तीति चैके ।\n\n            एतद्विद्यामनुशिष्टस्त्वयाऽहं वराणामेष वरस्तृतीयः ॥",
+   "iast": "yeyaṃ prete vicikitsā manuṣye'stīty eke nāyam astīti caike |\n\n            etad vidyām anuśiṣṭas tvayā'haṃ varāṇām eṣa varas tṛtīyaḥ ||"
+  },
+  {
+   "id": "mantra-1.1.21",
+   "no": "Verse 1.1.21",
+   "deva": "देवैरत्रापि विचिकित्सितं पुरा न हि सुविज्ञेयमणुरेष धर्मः ।\n\n            अन्यं वरं नचिकेतो वृणीष्व मा मोपरोत्सीरति मा सृजैनम् ॥",
+   "iast": "devair atrāpi vicikitsitaṃ purā na hi suvijñeyam aṇur eṣa dharmaḥ |\n\n            anyaṃ varaṃ naciketo vṛṇīṣva mā moparotsīr ati mā sṛjainam ||"
+  },
+  {
+   "id": "mantra-1.1.22",
+   "no": "Verse 1.1.22",
+   "deva": "देवैरत्रापि विचिकित्सितं किल त्वं च मृत्यो यन्न सुज्ञेयमात्थ ।\n\n            वक्ता चास्य त्वादृगन्यो न लभ्यो नान्यो वरस्तुल्य एतस्य कश्चित् ॥",
+   "iast": "devair atrāpi vicikitsitaṃ kila tvaṃ ca mṛtyo yan na sujñeyam āttha |\n\n            vaktā cāsya tvādṛg anyo na labhyo nānyo varas tulya etasya kaścit ||"
+  },
+  {
+   "id": "mantra-1.1.23",
+   "no": "Verse 1.1.23",
+   "deva": "शतायुषः पुत्रपौत्रान्वृणीष्व बहून्पशून् हस्तिहिरण्यमश्वान् ।\n\n            भूमेर्महदायतनं वृणीष्व स्वयं च जीव शरदो यावदिच्छसि ॥",
+   "iast": "śatāyuṣaḥ putrapautrān vṛṇīṣva bahūn paśūn hastihiraṇyam aśvān |\n\n            bhūmer mahad āyatanaṃ vṛṇīṣva svayaṃ ca jīva śarado yāvad icchasi ||"
+  },
+  {
+   "id": "mantra-1.1.24",
+   "no": "Verse 1.1.24",
+   "deva": "एतत्तुल्यं यदि मन्यसे वरं वृणीष्व वित्तं चिरजीविकां च ।\n\n            महाभूमौ नचिकेतस्त्वमेधि कामानां त्वा कामभाजं करोमि ॥",
+   "iast": "etat tulyaṃ yadi manyase varaṃ vṛṇīṣva vittaṃ cirajīvikāṃ ca |\n\n            mahābhūmau naciketas tvam edhi kāmānāṃ tvā kāmabhājaṃ karomi ||"
+  },
+  {
+   "id": "mantra-1.1.25",
+   "no": "Verse 1.1.25",
+   "deva": "ये ये कामा दुर्लभा मर्त्यलोके सर्वान् कामांश्छन्दतः प्रार्थयस्व ।\n\n            इमा रामाः सरथाः सतूर्या न हीदृशा लम्भनीया मनुष्यैः ।\n\n            आभिर्मत्प्रत्ताभिः परिचारयस्व नचिकेतो मरणं माऽनुप्राक्षीः ॥",
+   "iast": "ye ye kāmā durlabhā martyaloke sarvān kāmāṃś chandataḥ prārthayasva |\n\n            imā rāmāḥ sarathāḥ satūryā na hīdṛśā lambhanīyā manuṣyaiḥ |\n\n            ābhir matprattābhiḥ paricārayasva naciketo maraṇaṃ mā'nuprākṣīḥ ||"
+  },
+  {
+   "id": "mantra-1.1.26",
+   "no": "Verse 1.1.26",
+   "deva": "श्वोभावा मर्त्यस्य यदन्तकैतत्सर्वेन्द्रियाणां जरयन्ति तेजः ।\n\n            अपि सर्वं जीवितमल्पमेव तवैव वाहास्तव नृत्यगीते ॥",
+   "iast": "śvobhāvā martyasya yad antakaitat sarvendriyāṇāṃ jarayanti tejaḥ |\n\n            api sarvaṃ jīvitam alpam eva tavaiva vāhās tava nṛtyagīte ||"
+  },
+  {
+   "id": "mantra-1.1.27",
+   "no": "Verse 1.1.27",
+   "deva": "न वित्तेन तर्पणीयो मनुष्यो लप्स्यामहे वित्तमद्राक्ष्म चेत्त्वा ।\n\n            जीविष्यामो यावदीशिष्यसि त्वं वरस्तु मे वरणीयः स एव ॥",
+   "iast": "na vittena tarpaṇīyo manuṣyo lapsyāmahe vittam adrākṣma cet tvā |\n\n            jīviṣyāmo yāvad īśiṣyasi tvaṃ varas tu me varaṇīyaḥ sa eva ||"
+  },
+  {
+   "id": "mantra-1.1.28",
+   "no": "Verse 1.1.28",
+   "deva": "अजीर्यताममृतानामुपेत्य जीर्यन्मर्त्यः क्वधःस्थः प्रजानन् ।\n\n            अभिध्यायन् वर्णरतिप्रमोदान् अतिदीर्घे जीविते को रमेत ॥",
+   "iast": "ajīryatām amṛtānām upetya jīryan martyaḥ kvadhaḥsthaḥ prajānan |\n\n            abhidhyāyan varṇaratipramodān atidīrghe jīvite ko rameta ||"
+  },
+  {
+   "id": "mantra-1.1.29",
+   "no": "Verse 1.1.29",
+   "deva": "यस्मिन्निदं विचिकित्सन्ति मृत्यो यत्साम्पराये महति ब्रूहि नस्तत् ।\n\n            योऽयं वरो गूढमनुप्रविष्टो नान्यं तस्मान्नचिकेता वृणीते ॥",
+   "iast": "yasminn idaṃ vicikitsanti mṛtyo yat sāmparāye mahati brūhi nas tat |\n\n            yo'yaṃ varo gūḍham anupraviṣṭo nānyaṃ tasmān naciketā vṛṇīte ||"
+  },
+  {
+   "id": "mantra-1.2.1",
+   "no": "Verse 1.2.1",
+   "deva": "अन्यच्छ्रेयोऽन्यदुतैव प्रेयस्ते उभे नानार्थे पुरुषं सिनीतः ।\n\n            तयोः श्रेय आददानस्य साधु भवति हीयतेऽर्थाद्य उ प्रेयो वृणीते ॥",
+   "iast": "anyac chreyo'nyad utaiva preyas te ubhe nānārthe puruṣaṃ sinītaḥ |\n\n            tayoḥ śreya ādadānasya sādhu bhavati hīyate'rthād ya u preyo vṛṇīte ||"
+  },
+  {
+   "id": "mantra-1.2.2",
+   "no": "Verse 1.2.2",
+   "deva": "श्रेयश्च प्रेयश्च मनुष्यमेतस्तौ सम्परीत्य विविनक्ति धीरः ।\n\n            श्रेयो हि धीरोऽभि प्रेयसो वृणीते प्रेयो मन्दो योगक्षेमाद्वृणीते ॥",
+   "iast": "śreyaś ca preyaś ca manuṣyam etaḥ tau samparītya vivinakti dhīraḥ |\n\n            śreyo hi dhīro'bhi preyaso vṛṇīte preyo mando yogakṣemād vṛṇīte ||"
+  },
+  {
+   "id": "mantra-1.2.3",
+   "no": "Verse 1.2.3",
+   "deva": "स त्वं प्रियान्प्रियरूपांश्च कामानभिध्यायन्नचिकेतोऽत्यस्राक्षीः ।\n\n            नैतां सृङ्कां वित्तमयीमवाप्तो यस्यां मज्जन्ति बहवो मनुष्याः ॥",
+   "iast": "sa tvaṃ priyān priyarūpāṃś ca kāmān abhidhyāyann aciketo'tyasrākṣīḥ |\n\n            naitāṃ sṛṅkāṃ vittamayīm avāpto yasyāṃ majjanti bahavo manuṣyāḥ ||"
+  },
+  {
+   "id": "mantra-1.2.4",
+   "no": "Verse 1.2.4",
+   "deva": "दूरमेते विपरीते विषूची अविद्या या च विद्येति ज्ञाता ।\n\n            विद्याभीप्सिनं नचिकेतसं मन्ये न त्वा कामा बहवोऽलोलुपन्त ॥",
+   "iast": "dūram ete viparīte viṣūcī avidyā yā ca vidyeti jñātā |\n\n            vidyābhīpsinaṃ naciketasaṃ manye na tvā kāmā bahavo'lalupanta ||"
+  },
+  {
+   "id": "mantra-1.2.5",
+   "no": "Verse 1.2.5",
+   "deva": "अविद्यायामन्तरे वर्तमानाः स्वयं धीराः पण्डितंमन्यमानाः ।\n\n            दन्द्रम्यमाणाः परियन्ति मूढा अन्धेनैव नीयमाना यथान्धाः ॥",
+   "iast": "avidyāyām antare vartamānāḥ svayaṃ dhīrāḥ paṇḍitaṃmanyamānāḥ |\n\n            dandramyamāṇāḥ pariyanti mūḍhā andhenaiva nīyamānā yathāndhāḥ ||"
+  },
+  {
+   "id": "mantra-1.2.6",
+   "no": "Verse 1.2.6",
+   "deva": "न साम्परायः प्रतिभाति बालं प्रमाद्यन्तं वित्तमोहेन मूढम् ।\n\n            अयं लोको नास्ति पर इति मानी पुनः पुनर्वशमापद्यते मे ॥",
+   "iast": "na sāmparāyaḥ pratibhāti bālaṃ pramādyantaṃ vittamohena mūḍham |\n\n            ayaṃ loko nāsti para iti mānī punaḥ punar vaśam āpadyate me ||"
+  },
+  {
+   "id": "mantra-1.2.7",
+   "no": "Verse 1.2.7",
+   "deva": "श्रवणायापि बहुभिर्यो न लभ्यः शृण्वन्तोऽपि बहवो यं न विद्युः ।\n\n            आश्चर्यो वक्ता कुशलोऽस्य लब्धा आश्चर्यो ज्ञाता कुशलानुशिष्टः ॥",
+   "iast": "śravaṇāyāpi bahubhir yo na labhyaḥ śṛṇvanto'pi bahavo yaṃ na vidyuḥ |\n\n            āścaryo vaktā kuśalo'sya labdhā āścaryo jñātā kuśalānuśiṣṭaḥ ||"
+  },
+  {
+   "id": "mantra-1.2.8",
+   "no": "Verse 1.2.8",
+   "deva": "न नरेणावरेण प्रोक्त एष सुविज्ञेयो बहुधा चिन्त्यमानः ।\n\n            अनन्यप्रोक्ते गतिरत्र नास्ति अणीयान् ह्यतर्क्यमणुप्रमाणात् ॥",
+   "iast": "na nareṇāvareṇa prokta eṣa suvijñeyo bahudhā cintyamānaḥ |\n\n            ananyaprokte gatir atra nāsti aṇīyān hy atarkyam aṇupramāṇāt ||"
+  },
+  {
+   "id": "mantra-1.2.9",
+   "no": "Verse 1.2.9",
+   "deva": "नैषा तर्केण मतिरापनेया प्रोक्तान्येनैव सुज्ञानाय प्रेष्ठ ।\n\n            यां त्वमापः सत्यधृतिर्बतासि त्वादृङ्नो भूयान्नचिकेतः प्रष्टा ॥",
+   "iast": "naiṣā tarkeṇa matir āpaneyā proktānyenaiva sujñānāya preṣṭha |\n\n            yāṃ tvam āpaḥ satyadhṛtir batāsi tvādṛṅ no bhūyān naciketaḥ praṣṭā ||"
+  },
+  {
+   "id": "mantra-1.2.10",
+   "no": "Verse 1.2.10",
+   "deva": "जानाम्यहं शेवधिरित्यनित्यं न ह्यध्रुवैः प्राप्यते हि ध्रुवं तत् ।\n\n            ततो मया नाचिकेतश्चितोऽग्निरनित्यैर्द्रव्यैः प्राप्तवानस्मि नित्यम् ॥",
+   "iast": "jānāmy ahaṃ śevadhir ity anityaṃ na hy adhruvaiḥ prāpyate hi dhruvaṃ tat |\n\n            tato mayā nāciketaś cito'gniḥ anityair dravyaiḥ prāptavān asmi nityam ||"
+  },
+  {
+   "id": "mantra-1.2.11",
+   "no": "Verse 1.2.11",
+   "deva": "कामस्याप्तिं जगतः प्रतिष्ठां क्रतोरानन्त्यमभयस्य पारम् ।\n\n            स्तोममहदुरुगायं प्रतिष्ठां दृष्ट्वा धृत्या धीरो नचिकेतोऽत्यस्राक्षीः ॥",
+   "iast": "kāmasyāptiṃ jagataḥ pratiṣṭhāṃ krator ānantyam abhayaṃsya pāram |\n\n            stomamahad urugāyaṃ pratiṣṭhāṃ dṛṣṭvā dhṛtyā dhīro naciketo'tyasrākṣīḥ ||"
+  },
+  {
+   "id": "mantra-1.2.12",
+   "no": "Verse 1.2.12",
+   "deva": "तं दुर्दर्शं गूढमनुप्रविष्टं गुहाहितं गह्वरेष्ठं पुराणम् ।\n\n            अध्यात्मयोगाधिगमेन देवं मत्वा धीरो हर्षशोकौ जहाति ॥",
+   "iast": "taṃ durdarśaṃ gūḍham anupraviṣṭaṃ guhāhitaṃ gahvareṣṭhaṃ purāṇam |\n\n            adhyātmayogādhigamena devaṃ matvā dhīro harṣaśokau jahāti ||"
+  },
+  {
+   "id": "mantra-1.2.13",
+   "no": "Verse 1.2.13",
+   "deva": "एतच्छ्रुत्वा सम्परिगृह्य मर्त्यः प्रवृह्य धर्म्यमणुमेतमाप्य ।\n\n            स मोदते मोदनीयं हि लब्ध्वा विवृतं सद्म नचिकेतसं मन्ये ॥",
+   "iast": "etac chrutvā samparigṛhya martyaḥ pravṛhya dharmyam aṇum etam āpya |\n\n            sa modate modanīyaṃ hi labdhvā vivṛtaṃ sadma naciketasaṃ manye ||"
+  },
+  {
+   "id": "mantra-1.2.14",
+   "no": "Verse 1.2.14",
+   "deva": "अन्यत्र धर्मादन्यत्राधर्मादन्यत्रास्मात्कृताकृतात् ।\n\n            अन्यत्र भूताच्च भव्याच्च यत्तत्पश्यसि तद्वद ॥",
+   "iast": "anyatra dharmād anyatrādharmād anyatrāsmāt kṛtākṛtāt |\n\n            anyatra bhūtāc ca bhavyāc ca yat tat paśyasi tad vada ||"
+  },
+  {
+   "id": "mantra-1.2.15",
+   "no": "Verse 1.2.15",
+   "deva": "सर्वे वेदा यत्पदमामनन्ति तपांसि सर्वाणि च यद्वदन्ति ।\n\n            यदिच्छन्तो ब्रह्मचर्यं चरन्ति तत्ते पदं सङ्ग्रहेण ब्रवीम्योमित्येतत् ॥",
+   "iast": "sarve vedā yat padam āmananti tapāṃsi sarvāṇi ca yad vadanti |\n\n            yad icchanto brahmacaryaṃ caranti tat te padaṃ saṅgraheṇa bravīmy om ity etat ||"
+  },
+  {
+   "id": "mantra-1.2.16",
+   "no": "Verse 1.2.16",
+   "deva": "एतद्ध्येवाक्षरं ब्रह्म एतद्ध्येवाक्षरं परम् ।\n\n            एतद्ध्येवाक्षरं ज्ञात्वा यो यदिच्छति तस्य तत् ॥",
+   "iast": "etad dhy evākṣaraṃ brahma etad dhy evākṣaraṃ param |\n\n            etad dhy evākṣaraṃ jñātvā yo yad icchati tasya tat ||"
+  },
+  {
+   "id": "mantra-1.2.17",
+   "no": "Verse 1.2.17",
+   "deva": "एतदालम्बनं श्रेष्ठमेतदालम्बनं परम् ।\n\n            एतदालम्बनं ज्ञात्वा ब्रह्मलोके महीयते ॥",
+   "iast": "etad ālambanaṃ śreṣṭham etad ālambanaṃ param |\n\n            etad ālambanaṃ jñātvā brahmaloke mahīyate ||"
+  },
+  {
+   "id": "mantra-1.2.18",
+   "no": "Verse 1.2.18",
+   "deva": "न जायते म्रियते वा विपश्चिन्नायं कुतश्चिन्न बभूव कश्चित् ।\n\n            अजो नित्यः शाश्वतोऽयं पुराणो न हन्यते हन्यमाने शरीरे ॥",
+   "iast": "na jāyate mriyate vā vipaścin nāyaṃ kutaścin na babhūva kaścit |\n\n            ajo nityaḥ śāśvato'yaṃ purāṇo na hanyate hanyamāne śarīre ||"
+  },
+  {
+   "id": "mantra-1.2.19",
+   "no": "Verse 1.2.19",
+   "deva": "हन्ता चेन्मन्यते हन्तुं हतश्चेन्मन्यते हतम् ।\n\n            उभौ तौ न विजानीतो नायं हन्ति न हन्यते ॥",
+   "iast": "hantā cen manyate hantuṃ hataś cen manyate hatam |\n\n            ubhau tau na vijānīto nāyaṃ hanti na hanyate ||"
+  },
+  {
+   "id": "mantra-1.2.20",
+   "no": "Verse 1.2.20",
+   "deva": "अणोरणीयान्महतो महीयानात्माऽस्य जन्तोर्निहितो गुहायाम् ।\n\n            तमक्रतुः पश्यति वीतशोको धातुप्रसादान्महिमानमात्मनः ॥",
+   "iast": "aṇor aṇīyān mahato mahīyān ātmā'sya jantor nihito guhāyām |\n\n            tam akratuḥ paśyati vītaśoko dhātuprasādān mahimānam ātmanaḥ ||"
+  },
+  {
+   "id": "mantra-1.2.21",
+   "no": "Verse 1.2.21",
+   "deva": "आसीनो दूरं व्रजति शयानो याति सर्वतः ।\n\n            कस्तं मदामदं देवं मदन्यो ज्ञातुमर्हति ॥",
+   "iast": "āsīno dūraṃ vrajati śayāno yāti sarvataḥ |\n\n            kas taṃ madāmadaṃ devaṃ mad anyo jñātum arhati ||"
+  },
+  {
+   "id": "mantra-1.2.22",
+   "no": "Verse 1.2.22",
+   "deva": "अशरीरं शरीरेष्वनवस्थेष्ववस्थितम् ।\n\n            महान्तं विभुमात्मानं मत्वा धीरो न शोचति ॥",
+   "iast": "aśarīraṃ śarīreṣv anavastheṣv avasthitam |\n\n            mahāntaṃ vibhum ātmānaṃ matvā dhīro na śocati ||"
+  },
+  {
+   "id": "mantra-1.2.23",
+   "no": "Verse 1.2.23",
+   "deva": "नायमात्मा प्रवचनेन लभ्यो न मेधया न बहुना श्रुतेन ।\n\n            यमेवैष वृणुते तेन लभ्यस्तस्यैष आत्मा विवृणुते तनूं स्वाम् ॥",
+   "iast": "nāyam ātmā pravacanena labhyo na medhayā na bahunā śrutena |\n\n            yam evaiṣa vṛṇute tena labhyas tasya eṣa ātmā vivṛṇute tanūṃ svām ||"
+  },
+  {
+   "id": "mantra-1.2.24",
+   "no": "Verse 1.2.24",
+   "deva": "नाविरतो दुश्चरितान्नाशान्तो नासमाहितः ।\n\n            नाशान्तमानसो वाऽपि प्रज्ञानेनैनमाप्नुयात् ॥",
+   "iast": "nāvirato duścaritān nāśānto nāsamāhitaḥ |\n\n            nāśāntamānaso vā'pi prajñānenainam āpnuyāt ||"
+  },
+  {
+   "id": "mantra-1.2.25",
+   "no": "Verse 1.2.25",
+   "deva": "यस्य ब्रह्म च क्षत्रं च उभे भवत ओदनः ।\n\n            मृत्युर्यस्योपसेचनं क इत्था वेद यत्र सः ॥",
+   "iast": "yasya brahma ca kṣatraṃ ca ubhe bhavata odanaḥ |\n\n            mṛtyur yasyopasecanaṃ ka itthā veda yatra saḥ ||"
+  },
+  {
+   "id": "mantra-1.3.1",
+   "no": "Verse 1.3.1",
+   "deva": "ऋतं पिबन्तौ सुकृतस्य लोके गुहां प्रविष्टौ परमे परार्धे ।\n\n            छायातपौ ब्रह्मविदो वदन्ति पञ्चाग्नयो ये च त्रिणाचिकेताः ॥",
+   "iast": "ṛtaṃ pibantau sukṛtasya loke guhāṃ praviṣṭau parame parārdhe |\n\n            chāyātapau brahmavido vadanti pañcāgnayo ye ca triṇāciketāḥ ||"
+  },
+  {
+   "id": "mantra-1.3.2",
+   "no": "Verse 1.3.2",
+   "deva": "यः सेतुरीजानानामक्षरं ब्रह्म यत् परम् ।\n\n            अभयं तितीर्षतां पारं नाचिकेतं शकेमहि ॥",
+   "iast": "yaḥ setur ījānānām akṣaraṃ brahma yat param |\n\n            abhayaṃ titīrṣatāṃ pāraṃ nāciketaṃ śakemahi ||"
+  },
+  {
+   "id": "mantra-1.3.3",
+   "no": "Verse 1.3.3",
+   "deva": "आत्मानं रथिनं विद्धि शरीरं रथमेव तु ।\n\n            बुद्धिं तु सारथिं विद्धि मनः प्रग्रहमेव च ॥",
+   "iast": "ātmānaṃ rathinaṃ viddhi śarīraṃ ratham eva tu |\n\n            buddhiṃ tu sārathiṃ viddhi manaḥ pragraham eva ca ||"
+  },
+  {
+   "id": "mantra-1.3.4",
+   "no": "Verse 1.3.4",
+   "deva": "इन्द्रियाणि हयानाहुर्विषयांस्तेषु गोचरान् ।\n\n            आत्मेन्द्रियमनोयुक्तं भोक्तेत्याहुर्मनीषिणः ॥",
+   "iast": "indriyāṇi hayān āhur viṣayāṃs teṣu gocarān |\n\n            ātmendriyamanoyuktaṃ bhoktety āhur manīṣiṇaḥ ||"
+  },
+  {
+   "id": "mantra-1.3.5",
+   "no": "Verse 1.3.5",
+   "deva": "यस्त्वविज्ञानवान्भवत्ययुक्तेन मनसा सदा ।\n\n            तस्येन्द्रियाण्यवश्यानि दुष्टाश्वा इव सारथेः ॥",
+   "iast": "yas tv avijñānavān bhavaty ayuktena manasā sadā |\n\n            tasyendriyāṇy avaśyāni duṣṭāśvā iva sārtheḥ ||"
+  },
+  {
+   "id": "mantra-1.3.6",
+   "no": "Verse 1.3.6",
+   "deva": "यस्तु विज्ञानवान्भवति युक्तेन मनसा सदा ।\n\n            तस्येन्द्रियाणि वश्यानि सदश्वा इव सारथेः ॥",
+   "iast": "yas tu vijñānavān bhavati yuktena manasā sadā |\n\n            tasyendriyāṇi vaśyāni sadaśvā iva sārtheḥ ||"
+  },
+  {
+   "id": "mantra-1.3.7",
+   "no": "Verse 1.3.7",
+   "deva": "यस्त्वविज्ञानवान्भवत्यनस्कः सदाऽशुचिः ।\n\n            न स तत्पदमाप्नोति संसारं चाधिगच्छति ॥",
+   "iast": "yas tv avijñānavān bhavaty amanaskaḥ sadā'śuciḥ |\n\n            na sa tat padam āpnoti saṃsāraṃ cādhigacchati ||"
+  },
+  {
+   "id": "mantra-1.3.8",
+   "no": "Verse 1.3.8",
+   "deva": "यस्तु विज्ञानवान्भवति समनस्कः सदा शुचिः ।\n\n            स तु तत्पदमाप्नोति यस्माद्भूयो न जायते ॥",
+   "iast": "yas tu vijñānavān bhavati samanaskaḥ sadā śuciḥ |\n\n            sa tu tat padam āpnoti yasmād bhūyo na jāyate ||"
+  },
+  {
+   "id": "mantra-1.3.9",
+   "no": "Verse 1.3.9",
+   "deva": "विज्ञानसारथिर्यस्तु मनःप्रग्रहवान्नरः ।\n\n            सोऽध्वनः पारमाप्नोति तद्विष्णोः परमं पदम् ॥",
+   "iast": "vijñānasārathir yas tu manaḥpragrahavān naraḥ |\n\n            so'dhvanaḥ pāram āpnoti tad viṣṇoḥ paramaṃ padam ||"
+  },
+  {
+   "id": "mantra-1.3.10",
+   "no": "Verse 1.3.10",
+   "deva": "इन्द्रियेभ्यः परा ह्यर्था अर्थेभ्यश्च परं मनः ।\n\n            मनसस्तु परा बुद्धिर्बुद्धेरात्मा महान्परः ॥",
+   "iast": "indriyebhyaḥ parā hy arthā arthebhyaś ca paraṃ manaḥ |\n\n            manasas tu parā buddhir buddher ātmā mahān paraḥ ||"
+  },
+  {
+   "id": "mantra-1.3.11",
+   "no": "Verse 1.3.11",
+   "deva": "महतः परमव्यक्तमव्यक्तात्पुरुषः परः ।\n\n            पुरुषान्न परं किंचित्सा काष्ठा सा परा गतिः ॥",
+   "iast": "mahataḥ param avyaktam avyaktāt puruṣaḥ paraḥ |\n\n            puruṣān na paraṃ kiṃcit sā kāṣṭhā sā parā gatiḥ ||"
+  },
+  {
+   "id": "mantra-1.3.12",
+   "no": "Verse 1.3.12",
+   "deva": "एष सर्वेषु भूतेषु गूढोऽऽत्मा न प्रकाशते ।\n\n            दृश्यते त्वग्र्यया बुद्ध्या सूक्ष्मया सूक्ष्मदर्शिभिः ॥",
+   "iast": "eṣa sarveṣu bhūteṣu gūḍho'tmā na prakāśate |\n\n            dṛśyate tv agryayā buddhyā sūkṣmayā sūkṣmadarśibhiḥ ||"
+  },
+  {
+   "id": "mantra-1.3.13",
+   "no": "Verse 1.3.13",
+   "deva": "यच्छेद्वाङ्मनसी प्राज्ञस्तद्यच्छेज्ज्ञान आत्मनि ।\n\n            ज्ञानमात्मनि महति नियच्छेत्तद्यच्छेच्छान्त आत्मनि ॥",
+   "iast": "yacched vāṅ manasī prājñas tad yacchej jñāna ātmani |\n\n            jñānam ātmani mahati niyacchet tad yacchec chānta ātmani ||"
+  },
+  {
+   "id": "mantra-1.3.14",
+   "no": "Verse 1.3.14",
+   "deva": "उत्तिष्ठत जाग्रत प्राप्य वरान्निबोधत ।\n\n            क्षुरस्य धारा निशिता दुरत्यया दुर्गं पथस्तत्कवयो वदन्ति ॥",
+   "iast": "uttiṣṭhata jāgrata prāpya varān nibodhata |\n\n            kṣurasya dhārā niśitā duratyayā durgaṃ pathas tat kavayo vadanti ||"
+  },
+  {
+   "id": "mantra-1.3.15",
+   "no": "Verse 1.3.15",
+   "deva": "अशब्दमस्पर्शमरूपमव्ययं तथाऽरसं नित्यमगन्धवच्च यत् ।\n\n            अनाद्यनन्तं महतः परं ध्रुवं निचाय्य तन्मृत्युमुखात्प्रमुच्यते ॥",
+   "iast": "aśabdam asparśam arūpam avyayaṃ tathā'rasaṃ nityam agandhavac ca yat |\n\n            anādy anantaṃ mahataḥ paraṃ dhruvaṃ nicāyya tan mṛtyumukhāt pramucyate ||"
+  },
+  {
+   "id": "mantra-1.3.16",
+   "no": "Verse 1.3.16",
+   "deva": "नाचिकेतमुपाख्यानं मृत्युप्रोक्तं सनातनम् ।\n\n            उक्त्वा श्रुत्वा च मेधावी ब्रह्मलोके महीयते ॥",
+   "iast": "nāciketam upākhyānaṃ mṛtyuproktam sanātanam |\n\n            uktvā śrutvā ca medhāvī brahmaloke mahīyate ||"
+  },
+  {
+   "id": "mantra-1.3.17",
+   "no": "Verse 1.3.17",
+   "deva": "य इमं परमं गुह्यं श्रावयेद् ब्रह्मसंसदि ।\n\n            प्रयतः श्राद्धकाले वा तदानन्त्याय कल्पते ।\n\n            तदानन्त्याय कल्पत इति ॥",
+   "iast": "ya imaṃ paramaṃ guhyaṃ śrāvayed brahmasaṃsadi |\n\n            prayataḥ śrāddhakāle vā tad ānantyāya kalpate |\n\n            tad ānantyāya kalpata iti ||"
+  },
+  {
+   "id": "mantra-2.1.1",
+   "no": "Verse 2.1.1",
+   "deva": "पराञ्चि खानि व्यतृणत् स्वयम्भूस्तस्मात्पराङ्पश्यति नान्तरात्मन् ।\n\n            कश्चिद्धीरः प्रत्यगात्मानमैक्षदावृत्तचक्षुरमृतत्वमिच्छन् ॥",
+   "iast": "parāñci khāni vyatṛṇat svayambhūs tasmāt parāṅ paśyati nāntarātman |\n\n            kaścid dhīraḥ pratyagātmānam aikṣad āvṛttacakṣur amṛtatvam icchan ||"
+  },
+  {
+   "id": "mantra-2.1.2",
+   "no": "Verse 2.1.2",
+   "deva": "पराचः कामाननुयन्ति बालास्ते मृत्योर्यन्ति विततस्य पाशम् ।\n\n            अथ धीरा अमृतत्वं विदित्वा ध्रुवमध्रुवेष्विह न प्रार्थयन्ते ॥",
+   "iast": "parācaḥ kāmān anuyanti bālās te mṛtyor yanti vitatasya pāśam |\n\n            atha dhīrā amṛtatvaṃ viditvā dhruvam adhruveṣv iha na prārthayante ||"
+  },
+  {
+   "id": "mantra-2.1.3",
+   "no": "Verse 2.1.3",
+   "deva": "येन रूपं रसं गन्धं शब्दान् स्पर्शांश्च मैथुनान् ।\n\n            एतेनैव विजानाति किमत्र परिशिष्यते । एतद्वै तत् ॥",
+   "iast": "yena rūpaṃ rasaṃ gandhaṃ śabdān sparśāṃś ca maithunān |\n\n            etenaiva vijānāti kim atra pariśiṣyate | etad vai tat ||"
+  },
+  {
+   "id": "mantra-2.1.4",
+   "no": "Verse 2.1.4",
+   "deva": "स्वप्नान्तं जागरितान्तं चोभौ येनानुपश्यति ।\n\n            महान्तं विभुमात्मानं मत्वा धीरो न शोचति ॥",
+   "iast": "svapnāntaṃ jāgaritāntaṃ cobhau yenānupaśyati |\n\n            mahāntaṃ vibhum ātmānaṃ matvā dhīro na śocati ||"
+  },
+  {
+   "id": "mantra-2.1.5",
+   "no": "Verse 2.1.5",
+   "deva": "य इमं मध्वदं वेद आत्मानं जीवमन्तिकात् ।\n\n            ईशानं भूतभव्यस्य न ततो विजुगुप्सते । एतद्वै तत् ॥",
+   "iast": "ya imaṃ madhvadaṃ veda ātmānaṃ jīvam antikāt |\n\n            īśānaṃ bhūtabhavyasya na tato vijugupsate | etad vai tat ||"
+  },
+  {
+   "id": "mantra-2.1.6",
+   "no": "Verse 2.1.6",
+   "deva": "यः पूर्वं तपसो जातमद्भ्यः पूर्वमजायत ।\n\n            गुहां प्रविश्य तिष्ठन्तं यो भूतेभिर्व्यपश्यत । एतद्वै तत् ॥",
+   "iast": "yaḥ pūrvaṃ tapaso jātam adbhyaḥ pūrvam ajāyata |\n\n            guhāṃ praviśya tiṣṭhantaṃ yo bhūtebhir vyapaśyata | etad vai tat ||"
+  },
+  {
+   "id": "mantra-2.1.7",
+   "no": "Verse 2.1.7",
+   "deva": "या प्राणेन संभवत्यदितिर्देवतामयी ।\n\n            गुहां प्रविश्य तिष्ठन्तीं या भूतेभिर्व्यजायत । एतद्वै तत् ॥",
+   "iast": "yā prāṇena saṃbhavaty aditir devatāmayī |\n\n            guhāṃ praviśya tiṣṭhantīṃ yā bhūtebhir vyajāyata | etad vai tat ||"
+  },
+  {
+   "id": "mantra-2.1.8",
+   "no": "Verse 2.1.8",
+   "deva": "अरण्योर्निहितो जातवेदा गर्भ इव सुभृतो गर्भिणीभिः ।\n\n            दिवे दिवे ईड्यो जागृवद्भिर्हविष्मद्भिर्मनुष्येभिरग्निः । एतद्वै तत् ॥",
+   "iast": "araṇyor nihito jātavedā garbha iva subhṛto garbhiṇībhiḥ |\n\n            dive dive īḍyo jāgṛvadbhir haviṣmadbhir manuṣyebhir agniḥ | etad vai tat ||"
+  },
+  {
+   "id": "mantra-2.1.9",
+   "no": "Verse 2.1.9",
+   "deva": "यतश्चोदेति सूर्योऽस्तं यत्र च गच्छति ।\n\n            तं देवाः सर्वेऽर्पितास्तदु नात्येति कश्चन । एतद्वै तत् ॥",
+   "iast": "yataś codeti sūryo'staṃ yatra ca gacchati |\n\n            taṃ devāḥ sarve'rpitās tad u nātyeti kaścana | etad vai tat ||"
+  },
+  {
+   "id": "mantra-2.1.10",
+   "no": "Verse 2.1.10",
+   "deva": "यदेवेह तदमुत्र यदमुत्र तदन्विह ।\n\n            मृत्योः स मृत्युमाप्नोति य इह नानेव पश्यति ॥",
+   "iast": "yad eveha tad amutra yad amutra tad anv iha |\n\n            mṛtyoḥ sa mṛtyum āpnoti ya iha nāneva paśyati ||"
+  },
+  {
+   "id": "mantra-2.1.11",
+   "no": "Verse 2.1.11",
+   "deva": "मनसैवेदमाप्तव्यं नेह नानाऽस्ति किंचन ।\n\n            मृत्योः स मृत्युं गच्छति य इह नानेव पश्यति ॥",
+   "iast": "manasaivedam āptavyaṃ neha nānāsti kiṃcana |\n\n            mṛtyoḥ sa mṛtyuṃ gacchati ya iha nāneva paśyati ||"
+  },
+  {
+   "id": "mantra-2.1.12",
+   "no": "Verse 2.1.12",
+   "deva": "अङ्गुष्ठमात्रः पुरुषो मध्य आत्मनि तिष्ठति ।\n\n            ईशानं भूतभव्यस्य न ततो विजुगुप्सते । एतद्वै तत् ॥",
+   "iast": "aṅguṣṭhamātraḥ puruṣo madhya ātmani tiṣṭhati |\n\n            īśānaṃ bhūtabhavyasya na tato vijugupsate | etad vai tat ||"
+  },
+  {
+   "id": "mantra-2.1.13",
+   "no": "Verse 2.1.13",
+   "deva": "अङ्गुष्ठमात्रः पुरुषो ज्योतिरिवाधूमकः ।\n\n            ईशानो भूतभव्यस्य स एवाद्य स उ श्वः । एतद्वै तत् ॥",
+   "iast": "aṅguṣṭhamātraḥ puruṣo jyotir ivādhūmakaḥ |\n\n            īśāno bhūtabhavyasya sa evādya sa u śvaḥ | etad vai tat ||"
+  },
+  {
+   "id": "mantra-2.1.14",
+   "no": "Verse 2.1.14",
+   "deva": "यथोदकं दुर्गे वृष्टं पर्वतेषु विधावति ।\n\n            एवं धर्मान् पृथक् पश्यंस्तानेवानुविधावति ॥",
+   "iast": "yathodakaṃ durge vṛṣṭaṃ parvateṣu vidhāvati |\n\n            evaṃ dharmān pṛthak paśyaṃs tān evānuvidhāvati ||"
+  },
+  {
+   "id": "mantra-2.1.15",
+   "no": "Verse 2.1.15",
+   "deva": "यथोदकं शुद्धे शुद्धमासिक्तं तादृगेव भवति ।\n\n            एवं मुनेर्विजानत आत्मा भवति गौतम ॥",
+   "iast": "yathodakaṃ śuddhe śuddham āsiktaṃ tādṛg eva bhavati |\n\n            evaṃ muner vijānata ātmā bhavati gautama ||"
+  },
+  {
+   "id": "mantra-2.2.1",
+   "no": "Verse 2.2.1",
+   "deva": "पुरमेकादशद्वारमजस्यावक्रचेतसः ।\n\n            अनुष्ठाय न शोचति विमुक्तश्च विमुच्यते । एतद्वै तत् ॥",
+   "iast": "puram ekādaśadvāram ajasyāvakracetasaḥ |\n\n            anuṣṭhāya na śocati vimuktaś ca vimucyate | etad vai tat ||"
+  },
+  {
+   "id": "mantra-2.2.2",
+   "no": "Verse 2.2.2",
+   "deva": "हंसः शुचिषद्वसुरन्तरिक्षसद् होता वेदिषदतिथिर्दुरोणसत् ।\n\n            नृषद्वरसदृतसद्व्योमसद् अब्जा गोजा ऋतजा अद्रिजा ऋतं बृहत् ॥",
+   "iast": "haṃsaḥ śuciṣad vasur antarikṣasad hotā vediṣad atithir duroṇasat |\n\n            nṛṣad varasad ṛtasad vyomasad abjā gojā ṛtajā adrijā ṛtaṃ bṛhat ||"
+  },
+  {
+   "id": "mantra-2.2.3",
+   "no": "Verse 2.2.3",
+   "deva": "ऊर्ध्वं प्राणमुन्नयत्यपानं प्रत्यगस्यति ।\n\n            मध्ये वामनमासीनं विश्वे देवा उपासते ॥",
+   "iast": "ūrdhvaṃ prāṇam unnayaty apānaṃ pratyag asyati |\n\n            madhye vāmanam āsīnaṃ viśve devā upāsate ||"
+  },
+  {
+   "id": "mantra-2.2.4",
+   "no": "Verse 2.2.4",
+   "deva": "अस्य विस्रंसमानस्य शरीरस्थस्य देहिनः ।\n\n            देहाद्विमुच्यमानस्य किमत्र परिशिष्यते । एतद्वै तत् ॥",
+   "iast": "asya visraṃsamānasya śarīrasthasya dehinaḥ |\n\n            dehād vimucyamānasya kim atra pariśiṣyate | etad vai tat ||"
+  },
+  {
+   "id": "mantra-2.2.5",
+   "no": "Verse 2.2.5",
+   "deva": "न प्राणेन नापानेन मर्त्यो जीवति कश्चन ।\n\n            इतरेण तु जीवन्ति यस्मिन्नेतावुपाश्रितौ ॥",
+   "iast": "na prāṇena nāpānena martyo jīvati kaścana |\n\n            itareṇa tu jīvanti yasminn etāv upāśritau ||"
+  },
+  {
+   "id": "mantra-2.2.6",
+   "no": "Verse 2.2.6",
+   "deva": "हन्त त इदं प्रवक्ष्यामि गुह्यं ब्रह्म सनातनम् ।\n\n            यथा च मरणं प्राप्य आत्मा भवति गौतम ॥",
+   "iast": "hanta ta idaṃ pravakṣyāmi guhyaṃ brahma sanātanam |\n\n            yathā ca maraṇaṃ prāpya ātmā bhavati gautama ||"
+  },
+  {
+   "id": "mantra-2.2.7",
+   "no": "Verse 2.2.7",
+   "deva": "योनिमन्ये प्रपद्यन्ते शरीरत्वाय देहिनः ।\n\n            स्थाणुमन्येऽनुसंयन्ति यथाकर्म यथाश्रुतम् ॥",
+   "iast": "yonim anye prapadyante śarīratvāya dehinaḥ |\n\n            sthāṇum anye'nusaṃyanti yathākarma yathāśrutam ||"
+  },
+  {
+   "id": "mantra-2.2.8",
+   "no": "Verse 2.2.8",
+   "deva": "य एष सुप्तेषु जागर्ति कामं कामं पुरुषो निर्मिमाणः ।\n\n            तदेव शुक्रं तद्ब्रह्म तदेवामृतमुच्यते ।\n\n            तस्मिँल्लोकाः श्रिताः सर्वे तदु नात्येति कश्चन । एतद्वै तत् ॥",
+   "iast": "ya eṣa supteṣu jāgarti kāmaṃ kāmaṃ puruṣo nirmimāṇaḥ |\n\n            tad eva śukraṃ tad brahma tad evāmṛtam ucyate |\n\n            tasmiṃl lokāḥ śritāḥ sarve tad u nātyeti kaścana | etad vai tat ||"
+  },
+  {
+   "id": "mantra-2.2.9",
+   "no": "Verse 2.2.9",
+   "deva": "अग्निर्यथैको भुवनं प्रविष्टो रूपं रूपं प्रतिरूपो बभूव ।\n\n            एकस्तथा सर्वभूतान्तरात्मा रूपं रूपं प्रतिरूपो बहिश्च ॥",
+   "iast": "agnir yathaiko bhuvanaṃ praviṣṭo rūpaṃ rūpaṃ pratirūpo babhūva |\n\n            ekas tathā sarvabhūtāntarātmā rūpaṃ rūpaṃ pratirūpo bahiś ca ||"
+  },
+  {
+   "id": "mantra-2.2.10",
+   "no": "Verse 2.2.10",
+   "deva": "वायुर्यथैको भुवनं प्रविष्टो रूपं रूपं प्रतिरूपो बभूव ।\n\n            एकस्तथा सर्वभूतान्तरात्मा रूपं रूपं प्रतिरूपो बहिश्च ॥",
+   "iast": "vāyur yathaiko bhuvanaṃ praviṣṭo rūpaṃ rūpaṃ pratirūpo babhūva |\n\n            ekas tathā sarvabhūtāntarātmā rūpaṃ rūpaṃ pratirūpo bahiś ca ||"
+  },
+  {
+   "id": "mantra-2.2.11",
+   "no": "Verse 2.2.11",
+   "deva": "सूर्यो यथा सर्वलोकस्य चक्षुर्न लिप्यते चाक्षुषैर्बाह्यदोषैः ।\n\n            एकस्तथा सर्वभूतान्तरात्मा न लिप्यते लोकदुःखेन बाह्यः ॥",
+   "iast": "sūryo yathā sarvalokasya cakṣur na lipyate cākṣuṣair bāhyadoṣaiḥ |\n\n            ekas tathā sarvabhūtāntarātmā na lipyate lokaduḥkhena bāhyaḥ ||"
+  },
+  {
+   "id": "mantra-2.2.12",
+   "no": "Verse 2.2.12",
+   "deva": "एको वशी सर्वभूतान्तरात्मा एकं रूपं बहुधा यः करोति ।\n\n            तमात्मस्थं येऽनुपश्यन्ति धीरास्तेषां सुखं शाश्वतं नेतरेषाम् ॥",
+   "iast": "eko vaśī sarvabhūtāntarātmā ekaṃ rūpaṃ bahudhā yaḥ karoti |\n\n            tam ātmasthaṃ ye'nupaśyanti dhīrās teṣāṃ sukhaṃ śāśvataṃ netareṣām ||"
+  },
+  {
+   "id": "mantra-2.2.13",
+   "no": "Verse 2.2.13",
+   "deva": "नित्योऽनित्यानां चेतनश्चेतनानामेको बहूनां यो विदधाति कामान् ।\n\n            तमात्मस्थं येऽनुपश्यन्ति धीरास्तेषां शान्तिः शाश्वती नेतरेषाम् ॥",
+   "iast": "nityo'nityānāṃ cetanaś cetanānām eko bahūnāṃ yo vidadhāti kāmān |\n\n            tam ātmasthaṃ ye'nupaśyanti dhīrās teṣāṃ śāntiḥ śāśvatī netareṣām ||"
+  },
+  {
+   "id": "mantra-2.2.14",
+   "no": "Verse 2.2.14",
+   "deva": "तदेतदिति मन्यन्तेऽनिर्देश्यं परमं सुखम् ।\n\n            कथं नु तद्विजानीयां किमु भाति विभाति वा ॥",
+   "iast": "tad etad iti manyante'nirdeśyaṃ paramaṃ sukham |\n\n            kathaṃ nu tad vijānīyāṃ kim u bhāti vibhāti vā ||"
+  },
+  {
+   "id": "mantra-2.2.15",
+   "no": "Verse 2.2.15",
+   "deva": "न तत्र सूर्यो भाति न चन्द्रतारकं नेमा विद्युतो भान्ति कुतोऽयमग्निः ।\n\n            तमेव भान्तमनुभाति सर्वं तस्य भासा सर्वमिदं विभाति ॥",
+   "iast": "na tatra sūryo bhāti na candratārakaṃ nemā vidyuto bhānti kuto'yam agniḥ |\n\n            tam eva bhāntam anubhāti sarvaṃ tasya bhāsā sarvam idaṃ vibhāti ||"
+  },
+  {
+   "id": "mantra-2.3.1",
+   "no": "Verse 2.3.1",
+   "deva": "ऊर्ध्वमूलोऽवाक्शाख एषोऽश्वत्थः सनातनः ।\n\n            तदेव शुक्रं तद्ब्रह्म तदेवामृतमुच्यते ।\n\n            तस्मिँल्लोकाः श्रिताः सर्वे तदु नात्येति कश्चन । एतद्वै तत् ॥",
+   "iast": "ūrdhvamūlo'vākśākha eṣo'śvatthaḥ sanātanaḥ |\n\n            tad eva śukraṃ tad brahma tad evāmṛtam ucyate |\n\n            tasmiṃl lokāḥ śritāḥ sarve tad u nātyeti kaścana | etad vai tat ||"
+  },
+  {
+   "id": "mantra-2.3.2",
+   "no": "Verse 2.3.2",
+   "deva": "यदिदं किं च जगत्सर्वं प्राण एजति निःसृतम् ।\n\n            महद्भयं वज्रमुद्यतं य एतद्विदुरमृतास्ते भवन्ति ॥",
+   "iast": "yad idaṃ kiṃ ca jagat sarvaṃ prāṇa ejati niḥsṛtam |\n\n            mahad bhayaṃ vajram udyataṃ ya etad vidur amṛtās te bhavanti ||"
+  },
+  {
+   "id": "mantra-2.3.3",
+   "no": "Verse 2.3.3",
+   "deva": "भयादस्याग्निस्तपति भयात्तपति सूर्यः ।\n\n            भयादिन्द्रश्च वायुश्च मृत्युर्धावति पञ्चमः ॥",
+   "iast": "bhayād asyāgnis tapati bhayāt tapati sūryaḥ |\n\n            bhayād indraś ca vāyuś ca mṛtyur dhāvati pañcamaḥ ||"
+  },
+  {
+   "id": "mantra-2.3.4",
+   "no": "Verse 2.3.4",
+   "deva": "इह चेदशकद्बोद्धुं प्राक्षरीरस्य विस्रसः ।\n\n            ततः सर्गेषु लोकेषु शरीरत्वाय कल्पते ॥",
+   "iast": "iha ced aśakad boddhuṃ prāk śarīrasya visrasaḥ |\n\n            tataḥ sargeṣu lokeṣu śarīratvāya kalpate ||"
+  },
+  {
+   "id": "mantra-2.3.5",
+   "no": "Verse 2.3.5",
+   "deva": "यथाऽऽदर्शे तथाऽऽत्मनि यथा स्वप्ने तथा पितृलोके ।\n\n            यथाऽप्सु परीव ददृशे तथा गन्धर्वलोके छायातपयोरिव ब्रह्मलोके ॥",
+   "iast": "yathādarśe tathātmani yathā svapne tathā pitṛloke |\n\n            yathāpsu parīva dadṛśe tathā gandharvaloke chāyātapayor iva brahmaloke ||"
+  },
+  {
+   "id": "mantra-2.3.6",
+   "no": "Verse 2.3.6",
+   "deva": "इन्द्रियाणां पृथग्भावमुदयास्तमयौ च यत् ।\n\n            पृथगुत्पद्यमानानां मत्वा धीरो न शोचति ॥",
+   "iast": "indriyāṇāṃ pṛthagbhāvam udayāstamayau ca yat |\n\n            pṛthag utpadyamānānāṃ matvā dhīro na śocati ||"
+  },
+  {
+   "id": "mantra-2.3.7",
+   "no": "Verse 2.3.7",
+   "deva": "इन्द्रियेभ्यः परं मनो मनसः सत्त्वमुत्तमम् ।\n\n            सत्त्वादधि महानात्मा महतोऽव्यक्तमुत्तमम् ॥",
+   "iast": "indriyebhyaḥ paraṃ mano manasaḥ sattvam uttamam |\n\n            sattvād adhi mahān ātmā mahato'vyaktam uttamam ||"
+  },
+  {
+   "id": "mantra-2.3.8",
+   "no": "Verse 2.3.8",
+   "deva": "अव्यक्तात्तु परः पुरुषो व्यापकोऽलिङ्ग एव च ।\n\n            यं ज्ञात्वा मुच्यते जन्तुरमृतत्वं च गच्छति ॥",
+   "iast": "avyaktāt tu paraḥ puruṣo vyāpako'liṅga eva ca |\n\n            yaṃ jñātvā mucyate jantur amṛtatvaṃ ca gacchati ||"
+  },
+  {
+   "id": "mantra-2.3.9",
+   "no": "Verse 2.3.9",
+   "deva": "न संदृशे तिष्ठति रूपमस्य न चक्षुषा पश्यति कश्चनैनम् ।\n\n            हृदा मनीषा मनसाऽभिक्लृप्तो य एतद्विदुरमृतास्ते भवन्ति ॥",
+   "iast": "na saṃdṛśe tiṣṭhati rūpam asya na cakṣuṣā paśyati kaś canainam |\n\n            hṛdā manīṣā manasā'bhiklṛpto ya etad vidur amṛtās te bhavanti ||"
+  },
+  {
+   "id": "mantra-2.3.10",
+   "no": "Verse 2.3.10",
+   "deva": "यदा पञ्चावतिष्ठन्ते ज्ञानानि मनसा सह ।\n\n            बुद्धिश्च न विचेष्टते तामाहुः परमां गतिम् ॥",
+   "iast": "yadā pañcāvatiṣṭhante jñānāni manasā saha |\n\n            buddhiś ca na viceṣṭate tām āhuḥ paramāṃ gatim ||"
+  },
+  {
+   "id": "mantra-2.3.11",
+   "no": "Verse 2.3.11",
+   "deva": "तां योगमिति मन्यन्ते स्थिरामिन्द्रियधारणाम् ।\n\n            अप्रमत्तस्तदा भवति योगो हि प्रभवाप्ययौ ॥",
+   "iast": "tāṃ yogam iti manyante sthirām indriyadhāraṇām |\n\n            apramattas tadā bhavati yogo hi prabhavāpyayau ||"
+  },
+  {
+   "id": "mantra-2.3.12",
+   "no": "Verse 2.3.12",
+   "deva": "नैव वाचा न मनसा प्राप्तुं शक्यो न चक्षुषा ।\n\n            अस्तीति ब्रुवतोऽन्यत्र कथं तदुपलभ्यते ॥",
+   "iast": "naiva vācā na manasā prāptuṃ śakyo na cakṣuṣā |\n\n            astīti bruvato'nyatra kathaṃ tad upalabhyate ||"
+  },
+  {
+   "id": "mantra-2.3.13",
+   "no": "Verse 2.3.13",
+   "deva": "अस्तीत्येवोपलब्धव्यस्तत्त्वभावेन चोभयोः ।\n\n            अस्तीत्येवोपलब्धस्य तत्त्वभावः प्रसीदति ॥",
+   "iast": "astīty evopalabdhavyas tattvabhāvena cobhayoḥ |\n\n            astīty evopalabdhasya tattvabhāvaḥ prasīdati ||"
+  },
+  {
+   "id": "mantra-2.3.14",
+   "no": "Verse 2.3.14",
+   "deva": "यदा सर्वे प्रमुच्यन्ते कामा येऽस्य हृदि श्रिताः ।\n\n            अथ मर्त्योऽमृतो भवत्यत्र ब्रह्म समश्नुते ॥",
+   "iast": "yadā sarve pramucyante kāmā ye'sya hṛdi śritāḥ |\n\n            atha martyo'mṛto bhavaty atra brahma samaśnute ||"
+  },
+  {
+   "id": "mantra-2.3.15",
+   "no": "Verse 2.3.15",
+   "deva": "यदा सर्वे प्रभिद्यन्ते हृदयस्येह ग्रन्थयः ।\n\n            अथ मर्त्योऽमृतो भवत्येतावद्ध्यनुशासनम् ॥",
+   "iast": "yadā sarve prabhidyante hṛdayasyeha granthayaḥ |\n\n            atha martyo'mṛto bhavaty etāvad dhy anuśāsanam ||"
+  },
+  {
+   "id": "mantra-2.3.16",
+   "no": "Verse 2.3.16",
+   "deva": "शतं चैका च हृदयस्य नाड्यस्तासां मूर्धानमभिनिःसृतैका ।\n\n            तयोर्ध्वमायन्नमृतत्वमेति विष्वङ्ङन्या उत्क्रमणे भवन्ति ॥",
+   "iast": "śataṃ caikā ca hṛdayasya nāḍyas tāsāṃ mūrdhānam abhiniḥsṛtaikā |\n\n            tayordhvam āyann amṛtatvam eti viṣvaṅṅ anyā utkramaṇe bhavanti ||"
+  },
+  {
+   "id": "mantra-2.3.17",
+   "no": "Verse 2.3.17",
+   "deva": "अङ्गुष्ठमात्रः पुरुषोऽन्तरात्मा सदा जनानां हृदये संनिविष्टः ।\n\n            तं स्वाच्छरीरात्प्रवृहेन्मुञ्जादिवेषीकां धैर्येण ।\n\n            तं विद्याच्छुक्रममृतं तं विद्याच्छुक्रममृतमिति ॥",
+   "iast": "aṅguṣṭhamātraḥ puruṣo'ntarātmā sadā janānāṃ hṛdaye saṃniviṣṭaḥ |\n\n            taṃ svāc charīrāt pravṛhen muñjād iveṣīkāṃ dhairyeṇa |\n\n            taṃ vidyāc chukram amṛtaṃ taṃ vidyāc chukram amṛtam iti ||"
+  },
+  {
+   "id": "mantra-2.3.18",
+   "no": "Verse 2.3.18",
+   "deva": "मृत्युप्रोक्तां नचिकेतोऽथ लब्ध्वा विद्यामेतां योगविधिं च कृत्स्नम् ।\n\n            ब्रह्मप्राप्तो विरजोऽभूद्विमृत्युरन्योऽप्येवं यो विदध्यात्ममेव ॥",
+   "iast": "mṛtyuproktāṃ naciketo'tha labdhvā vidyām etāṃ yogavidhiṃ ca kṛtsnam |\n\n            brahmaprāpto virajo'bhūd vimṛtyur anyo'py evaṃ yo vidadhy ātmam eva ||"
+  }
+ ]
+}

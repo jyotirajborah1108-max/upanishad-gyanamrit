@@ -1,0 +1,193 @@
+{
+ "id": "taittiriya",
+ "title": "Taittirīya Upanishad the sheaths of the self",
+ "lead": "The Taittirīya is one of the thirteen principal Upanishads. It belongs to the Kṛṣṇa Yajurveda and runs to 3 vallīs.",
+ "verses": [
+  {
+   "id": "mantra-1.1",
+   "no": "Verse 1.1",
+   "deva": "ॐ शं नो मित्रः शं वरुणः ।\n\nशं नो भवत्वर्यमा ।\n\nशं न इन्द्रो बृहस्पतिः ।\n\nशं नो विष्णुरुरुक्रमः ।\n\nनमो ब्रह्मणे ।\n\nनमस्ते वायो ।\n\nत्वमेव प्रत्यक्षं ब्रह्मासि ।\n\nत्वामेव प्रत्यक्षं ब्रह्म वदिष्यामि ।\n\nऋतं वदिष्यामि ।\n\nसत्यं वदिष्यामि ।\n\nतन्मामवतु ।\n\nतद्वक्तारमवतु ।\n\nअवतु माम् ।\n\nअवतु वक्तारम् ।\n\nॐ शान्तिः शान्तिः शान्तिः",
+   "iast": "oṃ śaṃ no mitraḥ śaṃ varuṇaḥ |\n\nśaṃ no bhavatvaryamā |\n\nśaṃ na indro bṛhaspatiḥ |\n\nśaṃ no viṣṇururukramaḥ |\n\nnamo brahmaṇe |\n\nnamaste vāyo |\n\ntvameva pratyakṣaṃ brahmāsi |\n\ntvāmeva pratyakṣaṃ brahma vadiṣyāmi |\n\nṛtaṃ vadiṣyāmi |\n\nsatyaṃ vadiṣyāmi |\n\ntanmāmavatu |\n\ntadvaktāramavatu |\n\navatu mām |\n\navatu vaktāram |\n\noṃ śāntiḥ śāntiḥ śāntiḥ"
+  },
+  {
+   "id": "mantra-1.2",
+   "no": "Verse 1.2",
+   "deva": "ॐ शीक्षां व्याख्यास्यामः ।\n\nवर्णः स्वरः ।\n\nमात्रा बलम् ।\n\nसाम सन्तानः ।\n\nइत्युक्तः शीक्षाध्यायः",
+   "iast": "oṃ śīkṣāṃ vyākhyāsyāmaḥ |\n\nvarṇaḥ svaraḥ |\n\nmātrā balam |\n\nsāma santānaḥ |\n\nityuktaḥ śīkṣādhyāyaḥ"
+  },
+  {
+   "id": "mantra-1.3",
+   "no": "Verse 1.3",
+   "deva": "सह नौ यशः ।\n\nसह नौ ब्रह्मवर्चसम् ।\n\nअथातः संहिताया उपनिषदम् व्याख्यास्यामः ।\n\nपञ्चस्वधिकरणेषु ।\n\nअधिलोकमधिज्यौतिषमधिविद्यमधिप्रजमध्यात्मम् ।\n\nता महासंहिता इत्याचक्षते ।\n\nअथाधिलोकम् ।\n\nपृथिवी पूर्वरूपम् ।\n\nद्यौरुत्तररूपम् ।\n\nआकाशः सन्धिः ।\n\nवायुः सन्धानम् ।\n\nइत्यधिलोकम् ।\n\nअथाधिज्यौतिषम् ।\n\nअग्निः पूर्वरूपम् ।\n\nआदित्य उत्तररूपम् ।\n\nआपः सन्धिः ।\n\nवैद्युतः सन्धानम् ।\n\nइत्यधिज्यौतिषम् ।\n\nअथाधिविद्यम् ।\n\nआचार्यः पूर्वरूपम् ।\n\nअन्तेवास्युत्तररूपम् ।\n\nविद्या सन्धिः ।\n\nप्रवचनंसन्धानम् ।\n\nइत्यधिविद्यम् ।\n\nअथाधिप्रजम् ।\n\nमाता पूर्वरूपम् ।\n\nपितोत्तररूपम् ।\n\nप्रजा सन्धिः ।\n\nप्रजननंसन्धानम् ।\n\nइत्यधिप्रजम् ।\n\nअथाध्यात्मम् ।\n\nअधराहनुः पूर्वरूपम् ।\n\nउत्तराहनूत्तररूपम् ।\n\nवाक्सन्धिः ।\n\nजिह्वासन्धानम् ।\n\nइत्यध्यात्मम् ।\n\nइतीमामहासंहिताः ।\n\nय एवमेता महासंहिता व्याख्याता वेद ।\n\nसन्धीयते प्रजया पशुभिः ।\n\nब्रह्मवर्चसेनान्नाद्येन सुवर्ग्येण लोकेन",
+   "iast": "saha nau yaśaḥ |\n\nsaha nau brahmavarcasam |\n\nathātaḥ saṃhitāyā upaniṣadam vyākhyāsyāmaḥ |\n\npañcasvadhikaraṇeṣu |\n\nadhilokamadhijyautiṣamadhividyamadhiprajamadhyātmam |\n\ntā mahāsaṃhitā ityācakṣate |\n\nathādhilokam |\n\npṛthivī pūrvarūpam |\n\ndyauruttararūpam |\n\nākāśaḥ sandhiḥ |\n\nvāyuḥ sandhānam |\n\nityadhilokam |\n\nathādhijyautiṣam |\n\nagniḥ pūrvarūpam |\n\nāditya uttararūpam |\n\nāpaḥ sandhiḥ |\n\nvaidyutaḥ sandhānam |\n\nityadhijyautiṣam |\n\nathādhividyam |\n\nācāryaḥ pūrvarūpam |\n\nantevāsyuttararūpam |\n\nvidyā sandhiḥ |\n\npravacanaṃsandhānam |\n\nityadhividyam |\n\nathādhiprajam |\n\nmātā pūrvarūpam |\n\npitottararūpam |\n\nprajā sandhiḥ |\n\nprajananaṃsandhānam |\n\nityadhiprajam |\n\nathādhyātmam |\n\nadharāhanuḥ pūrvarūpam |\n\nuttarāhanūttararūpam |\n\nvāksandhiḥ |\n\njihvāsandhānam |\n\nityadhyātmam |\n\nitīmāmahāsaṃhitāḥ |\n\nya evametā mahāsaṃhitā vyākhyātā veda |\n\nsandhīyate prajayā paśubhiḥ |\n\nbrahmavarcasenānnādyena suvargyeṇa lokena"
+  },
+  {
+   "id": "mantra-1.4",
+   "no": "Verse 1.4",
+   "deva": "यश्छन्दसामृषभो विश्वरूपः ।\n\nछन्दोभ्योऽध्यमृतात्सम्बभूव ।\n\nस मेन्द्रो मेधया स्पृणोतु ।\n\nअमृतस्य देव धारणो भूयासम् ।\n\nशरीरं मे विचर्षणम् ।\n\nजिह्वा मे मधुमत्तमा ।\n\nकर्णाभ्यां भूरिविश्रुवम् ।\n\nब्रह्मणः कोशोऽसि मेधया पिहितः ।\n\nश्रुतं मे गोपाय ।\n\nआवहन्ती वितन्वाना कुर्वाणाऽचीरमात्मनः ।\n\nवासांसि मम गावश्च ।\n\nअन्नपाने च सर्वदा ।\n\nततो मे श्रियमावह ।\n\nलोमशां पशुभिः सह स्वाहा ।\n\nआमायन्तु ब्रह्मचारिणः स्वाहा ।\n\nविमाऽऽयन्तु ब्रह्मचारिणः स्वाहा ।\n\nप्रमाऽऽयन्तु ब्रह्मचारिणः स्वाहा ।\n\nदमायन्तु ब्रह्मचारिणः स्वाहा ।\n\nशमायन्तु ब्रह्मचारिणः स्वाहा ।\n\nयशो जनेऽसानि स्वाहा ।\n\nश्रेयान् वस्यसोऽसानि स्वाहा ।\n\nतं त्वा भग प्रविशानि स्वाहा ।\n\nस मा भग प्रविश स्वाहा ।\n\nतस्मिन् सहस्रशाखे ।\n\nनिभगाऽहं त्वयि मृजे स्वाहा ।\n\nयथाऽऽपः प्रवताऽऽयन्ति ।\n\nयथा मासा अहर्जरम् ।\n\nएवं मां ब्रह्मचारिणः ।\n\nधातरायन्तु सर्वतः स्वाहा ।\n\nप्रतिवेशोऽसि प्रमाभाहि प्रमापद्यस्व",
+   "iast": "yaśchandasāmṛṣabho viśvarūpaḥ |\n\nchandobhyo'dhyamṛtātsambabhūva |\n\nsa mendro medhayā spṛṇotu |\n\namṛtasya deva dhāraṇo bhūyāsam |\n\nśarīraṃ me vicarṣaṇam |\n\njihvā me madhumattamā |\n\nkarṇābhyāṃ bhūriviśruvam |\n\nbrahmaṇaḥ kośo'si medhayā pihitaḥ |\n\nśrutaṃ me gopāya |\n\nāvahantī vitanvānā kurvāṇā'cīramātmanaḥ |\n\nvāsāṃsi mama gāvaśca |\n\nannapāne ca sarvadā |\n\ntato me śriyamāvaha |\n\nlomaśāṃ paśubhiḥ saha svāhā |\n\nāmāyantu brahmacāriṇaḥ svāhā |\n\nvimā''yantu brahmacāriṇaḥ svāhā |\n\npramā''yantu brahmacāriṇaḥ svāhā |\n\ndamāyantu brahmacāriṇaḥ svāhā |\n\nśamāyantu brahmacāriṇaḥ svāhā |\n\nyaśo jane'sāni svāhā |\n\nśreyān vasyaso'sāni svāhā |\n\ntaṃ tvā bhaga praviśāni svāhā |\n\nsa mā bhaga praviśa svāhā |\n\ntasmin sahasraśākhe |\n\nnibhagā'haṃ tvayi mṛje svāhā |\n\nyathā''paḥ pravatā''yanti |\n\nyathā māsā aharjaram |\n\nevaṃ māṃ brahmacāriṇaḥ |\n\ndhātarāyantu sarvataḥ svāhā |\n\nprativeśo'si pramābhāhi pramāpadyasva"
+  },
+  {
+   "id": "mantra-1.5",
+   "no": "Verse 1.5",
+   "deva": "भूर्भुवः सुवरिति वा एतास्तिस्रो व्याहृतयः ।\n\nतासामुहस्मै तां चतुर्थीम् ।\n\nमाहाचमस्यः प्रवेदयते ।\n\nमह इति ।\n\nतद्ब्रह्म ।\n\nस आत्मा ।\n\nअङ्गान्यन्या देवताः ।\n\nभूरिति वा अयं लोकः ।\n\nभुव इत्यन्तरिक्षम् ।\n\nसुवरित्यसौ लोकः ।\n\nमह इत्यादित्यः ।\n\nआदित्येन वाव सर्वेलोक महीयन्ते ।\n\nभूरिति वा अग्निः ।\n\nभुव इति वायुः ।\n\nसुवरित्यादित्यः ।\n\nमह इति चन्द्रमाः ।\n\nचन्द्रमसा वाव सर्वाणि ज्योतींषि महीयन्ते ।\n\nभूरिति वा ऋचः ।\n\nभुव इति सामानि ।\n\nसुवरिति यजूंषि ।\n\nमह इति ब्रह्म ।\n\nब्रह्मणा वाव सर्वेवेदा महीयन्ते ।\n\nभूरिति वै प्राणः ।\n\nभुव इत्यपानः ।\n\nसुवरिति व्यानः ।\n\nमह इत्यन्नम् ।\n\nअन्नेन वाव सर्वे प्राण महीयन्ते ।\n\nता वा एताश्चतस्रश्चतुर्धा ।\n\nचतस्रश्चतस्रो व्याहृतयः ।\n\nता यो वेद ।\n\nस वेद ब्रह्म ।\n\nसर्वेऽस्मैदेवा बलिमावहन्ति",
+   "iast": "bhūrbhuvaḥ suvariti vā etāstisro vyāhṛtayaḥ |\n\ntāsāmuhasmai tāṃ caturthīm |\n\nmāhācamasyaḥ pravedayate |\n\nmaha iti |\n\ntadbrahma |\n\nsa ātmā |\n\naṅgānyanyā devatāḥ |\n\nbhūriti vā ayaṃ lokaḥ |\n\nbhuva ityantarikṣam |\n\nsuvarityasau lokaḥ |\n\nmaha ityādityaḥ |\n\nādityena vāva sarveloka mahīyante |\n\nbhūriti vā agniḥ |\n\nbhuva iti vāyuḥ |\n\nsuvarityādityaḥ |\n\nmaha iti candramāḥ |\n\ncandramasā vāva sarvāṇi jyotīṃṣi mahīyante |\n\nbhūriti vā ṛcaḥ |\n\nbhuva iti sāmāni |\n\nsuvariti yajūṃṣi |\n\nmaha iti brahma |\n\nbrahmaṇā vāva sarvevedā mahīyante |\n\nbhūriti vai prāṇaḥ |\n\nbhuva ityapānaḥ |\n\nsuvariti vyānaḥ |\n\nmaha ityannam |\n\nannena vāva sarve prāṇa mahīyante |\n\ntā vā etāścatasraścaturdhā |\n\ncatasraścatasro vyāhṛtayaḥ |\n\ntā yo veda |\n\nsa veda brahma |\n\nsarve'smaidevā balimāvahanti"
+  },
+  {
+   "id": "mantra-1.6",
+   "no": "Verse 1.6",
+   "deva": "स य एषोऽन्तहृदय आकाशः ।\n\nतस्मिन्नयं पुरुषो मनोमयः ।\n\nअमृतो हिरण्मयः ।\n\nअन्तरेण तालुके ।\n\nय एषस्तन इवावलम्बते ।\n\nसेन्द्रयोनिः ।\n\nयत्रासौ केशान्तो विवर्तते ।\n\nव्यपोह्य शीर्षकपाले ।\n\nभूरित्यग्नौ प्रतितिष्ठति ।\n\nभुव इति वायौ ।\n\nसुवरित्यादित्ये ।\n\nमह इति ब्रह्मणि ।\n\nआप्नोति स्वाराज्यम् ।\n\nआप्नोति मनसस्पतिम् ।\n\nवाक्पतिश्चक्षुष्पतिः ।\n\nश्रोत्रपतिर्विज्ञानपतिः ।\n\nएतत्ततो भवति ।\n\nआकाशशरीरं ब्रह्म ।\n\nसत्यात्म प्राणारामं मन आनन्दम् ।\n\nशान्तिसमृद्धममृतम् ।\n\nइति प्राचीन योग्योपास्व",
+   "iast": "sa ya eṣo'ntahṛdaya ākāśaḥ |\n\ntasminnayaṃ puruṣo manomayaḥ |\n\namṛto hiraṇmayaḥ |\n\nantareṇa tāluke |\n\nya eṣastana ivāvalambate |\n\nsendrayoniḥ |\n\nyatrāsau keśānto vivartate |\n\nvyapohya śīrṣakapāle |\n\nbhūrityagnau pratitiṣṭhati |\n\nbhuva iti vāyau |\n\nsuvarityāditye |\n\nmaha iti brahmaṇi |\n\nāpnoti svārājyam |\n\nāpnoti manasaspatim |\n\nvākpatiścakṣuṣpatiḥ |\n\nśrotrapatirvijñānapatiḥ |\n\netattato bhavati |\n\nākāśaśarīraṃ brahma |\n\nsatyātma prāṇārāmaṃ mana ānandam |\n\nśāntisamṛddhamamṛtam |\n\niti prācīna yogyopāsva"
+  },
+  {
+   "id": "mantra-1.7",
+   "no": "Verse 1.7",
+   "deva": "पृथिव्यन्तरिक्षं द्यौर्दिशोऽवान्तरदिशाः ।\n\nअग्निर्वायुरादित्यश्चन्द्रमा नक्षत्राणि ।\n\nआप ओषधयो वनस्पतय आकाश आत्मा ।\n\nइत्यधिभूतम् ।\n\nअथाध्यात्मम् ।\n\nप्राणो व्यानोऽपान उदानः समानः ।\n\nचक्षुः श्रोत्रं मनो वाक् त्वक् ।\n\nचर्ममांस स्नावास्थि मज्जा ।\n\nएतदधिविधाय ऋषिरवोचत् ।\n\nपाङ्क्तं वा इदंसर्वम् ।\n\nपाङ्क्तेनैव पाङ्क्तग् स्पृणोतीति",
+   "iast": "pṛthivyantarikṣaṃ dyaurdiśo'vāntaradiśāḥ |\n\nagnirvāyurādityaścandramā nakṣatrāṇi |\n\nāpa oṣadhayo vanaspataya ākāśa ātmā |\n\nityadhibhūtam |\n\nathādhyātmam |\n\nprāṇo vyāno'pāna udānaḥ samānaḥ |\n\ncakṣuḥ śrotraṃ mano vāk tvak |\n\ncarmamāṃsa snāvāsthi majjā |\n\netadadhividhāya ṛṣiravocat |\n\npāṅktaṃ vā idaṃsarvam |\n\npāṅktenaiva pāṅktag spṛṇotīti"
+  },
+  {
+   "id": "mantra-1.8",
+   "no": "Verse 1.8",
+   "deva": "ओमिति ब्रह्म ।\n\nओमितीदंसर्वम् ।\n\nओमित्येतदनुकृतिर्हस्म वा अप्योश्रावयेत्याश्रावयन्ति ।\n\nओमिति सामानि गायन्ति ।\n\nॐंशोमिति शस्त्राणि शंसन्ति ।\n\nओमित्यध्वर्युः प्रतिगरं प्रतिगृणाति ।\n\nओमिति ब्रह्मा प्रसौति ।\n\nओमित्यग्निहोत्रमनुजानाति ।\n\nओमिति ब्राह्मणः प्रवक्ष्यन्नाह ब्रह्मोपाप्नवानीति ।\n\nब्रह्मैवोपाप्नोति",
+   "iast": "omiti brahma |\n\nomitīdaṃsarvam |\n\nomityetadanukṛtirhasma vā apyośrāvayetyāśrāvayanti |\n\nomiti sāmāni gāyanti |\n\noṃṃśomiti śastrāṇi śaṃsanti |\n\nomityadhvaryuḥ pratigaraṃ pratigṛṇāti |\n\nomiti brahmā prasauti |\n\nomityagnihotramanujānāti |\n\nomiti brāhmaṇaḥ pravakṣyannāha brahmopāpnavānīti |\n\nbrahmaivopāpnoti"
+  },
+  {
+   "id": "mantra-1.9",
+   "no": "Verse 1.9",
+   "deva": "ऋतं च स्वाध्यायप्रवचने च ।\n\nसत्यं च स्वाध्यायप्रवचने च ।\n\nतपश्च स्वाध्यायप्रवचने च ।\n\nदमश्च स्वाध्यायप्रवचने च ।\n\nशमश्च स्वाध्यायप्रवचने च ।\n\nअग्नयश्च स्वाध्यायप्रवचने च ।\n\nअग्निहोत्रं च स्वाध्यायप्रवचने च ।\n\nअतिथयश्च स्वाध्यायप्रवचने च ।\n\nमानुषं च स्वाध्यायप्रवचने च ।\n\nप्रजा च स्वाध्यायप्रवचने च ।\n\nप्रजनश्च स्वाध्यायप्रवचने च ।\n\nप्रजातिश्च स्वाध्यायप्रवचने च ।\n\nसत्यमिति सत्यवचा राथी तरः ।\n\nतप इति तपोनित्यः पौरुशिष्टिः ।\n\nस्वाध्यायप्रवचने एवेति नाको मौद्गल्यः ।\n\nतद्धि तपस्तद्धि तपः",
+   "iast": "ṛtaṃ ca svādhyāyapravacane ca |\n\nsatyaṃ ca svādhyāyapravacane ca |\n\ntapaśca svādhyāyapravacane ca |\n\ndamaśca svādhyāyapravacane ca |\n\nśamaśca svādhyāyapravacane ca |\n\nagnayaśca svādhyāyapravacane ca |\n\nagnihotraṃ ca svādhyāyapravacane ca |\n\natithayaśca svādhyāyapravacane ca |\n\nmānuṣaṃ ca svādhyāyapravacane ca |\n\nprajā ca svādhyāyapravacane ca |\n\nprajanaśca svādhyāyapravacane ca |\n\nprajātiśca svādhyāyapravacane ca |\n\nsatyamiti satyavacā rāthī taraḥ |\n\ntapa iti taponityaḥ pauruśiṣṭiḥ |\n\nsvādhyāyapravacane eveti nāko maudgalyaḥ |\n\ntaddhi tapastaddhi tapaḥ"
+  },
+  {
+   "id": "mantra-1.10",
+   "no": "Verse 1.10",
+   "deva": "अहं वृक्षस्य रेरिवा ।\n\nकीर्तिः पृष्ठं गिरेरिव ।\n\nऊर्ध्वपवित्रो वाजिनीव स्वमृतमस्मि ।\n\nद्रविणंसवर्चसम् ।\n\nसुमेध अमृतोक्षितः ।\n\nइति त्रिशङ्कोर्वेदानुवचनम्",
+   "iast": "ahaṃ vṛkṣasya rerivā |\n\nkīrtiḥ pṛṣṭhaṃ gireriva |\n\nūrdhvapavitro vājinīva svamṛtamasmi |\n\ndraviṇaṃsavarcasam |\n\nsumedha amṛtokṣitaḥ |\n\niti triśaṅkorvedānuvacanam"
+  },
+  {
+   "id": "mantra-1.11",
+   "no": "Verse 1.11",
+   "deva": "वेदमनूच्याचार्योन्तेवासिनमनुशास्ति ।\n\nसत्यं वद ।\n\nधर्मं चर ।\n\nस्वाध्यायान्मा प्रमदः ।\n\nआचार्याय प्रियं धनमाहृत्य प्रजातन्तुं मा व्यवच्छेत्सीः ।\n\nसत्यान्न प्रमदितव्यम् ।\n\nधर्मान्न प्रमदितव्यम् ।\n\nकुशलान्न प्रमदितव्यम् ।\n\nभूत्यै न प्रमदितव्यम् ।\n\nस्वाध्यायप्रवचनाभ्यां न प्रमदितव्यम् ॥ देवपितृकार्याभ्यां न प्रमदितव्यम् ।\n\nमातृदेवो भव ।\n\nपितृदेवो भव ।\n\nआचार्यदेवो भव ।\n\nअतिथिदेवो भव ।\n\nयान्यनवद्यानि कर्माणि ।\n\nतानि सेवितव्यानि ।\n\nनो इतराणि ।\n\nयान्यस्माकंसुचरितानि ।\n\nतानि त्वयोपास्यानि ॥ नो इतराणि ।\n\nये के चास्मच्छ्रेयांसो ब्राह्मणाः ।\n\nतेषां त्वयाऽऽसनेन प्रश्वसितव्यम् ।\n\nश्रद्धया देयम् ।\n\nअश्रद्धयाऽदेयम् ।\n\nश्रिया देयम् ।\n\nह्रिया देयम् ।\n\nभिया देयम् ।\n\nसंविदा देयम् ।\n\nअथ यदि ते कर्मविचिकित्सा वा वृत्तविचिकित्सा वा स्यात् ॥ ये तत्र ब्राह्मणाः संमर्शिनः ।\n\nयुक्ता आयुक्ताः ।\n\nअलूक्षा धर्मकामाः स्युः ।\n\nयथा ते तत्र वर्तेरन् ।\n\nतथा तत्र वर्तेथाः ।\n\nअथाभ्याख्यातेषु ।\n\nये तत्र ब्राह्मणाः संमर्शिनः ।\n\nयुक्ता आयुक्ताः ।\n\nअलूक्षा धर्मकामाः स्युः ।\n\nयथा ते तेषु वर्तेरन् ।\n\nतथा तेषु वर्तेथाः ।\n\nएष आदेशः ।\n\nएष उपदेशः ।\n\nएषा वेदोपनिषत् ।\n\nएतदनुशासनम् ।\n\nएवमुपासितव्यम् ।\n\nएवमु चैतदुपास्यम्",
+   "iast": "vedamanūcyācāryontevāsinamanuśāsti |\n\nsatyaṃ vada |\n\ndharmaṃ cara |\n\nsvādhyāyānmā pramadaḥ |\n\nācāryāya priyaṃ dhanamāhṛtya prajātantuṃ mā vyavacchetsīḥ |\n\nsatyānna pramaditavyam |\n\ndharmānna pramaditavyam |\n\nkuśalānna pramaditavyam |\n\nbhūtyai na pramaditavyam |\n\nsvādhyāyapravacanābhyāṃ na pramaditavyam ||\n\ndevapitṛkāryābhyāṃ na pramaditavyam |\n\nmātṛdevo bhava |\n\npitṛdevo bhava |\n\nācāryadevo bhava |\n\natithidevo bhava |\n\nyānyanavadyāni karmāṇi |\n\ntāni sevitavyāni |\n\nno itarāṇi |\n\nyānyasmākaṃsucaritāni |\n\ntāni tvayopāsyāni ||\n\nno itarāṇi |\n\nye ke cāsmacchreyāṃso brāhmaṇāḥ |\n\nteṣāṃ tvayā''sanena praśvasitavyam |\n\nśraddhayā deyam |\n\naśraddhayā'deyam |\n\nśriyā deyam |\n\nhriyā deyam |\n\nbhiyā deyam |\n\nsaṃvidā deyam |\n\natha yadi te karmavicikitsā vā vṛttavicikitsā vā syāt ||\n\nye tatra brāhmaṇāḥ saṃmarśinaḥ |\n\nyuktā āyuktāḥ |\n\nalūkṣā dharmakāmāḥ syuḥ |\n\nyathā te tatra varteran |\n\ntathā tatra vartethāḥ |\n\nathābhyākhyāteṣu |\n\nye tatra brāhmaṇāḥ saṃmarśinaḥ |\n\nyuktā āyuktāḥ |\n\nalūkṣā dharmakāmāḥ syuḥ |\n\nyathā te teṣu varteran |\n\ntathā teṣu vartethāḥ |\n\neṣa ādeśaḥ |\n\neṣa upadeśaḥ |\n\neṣā vedopaniṣat |\n\netadanuśāsanam |\n\nevamupāsitavyam |\n\nevamu caitadupāsyam"
+  },
+  {
+   "id": "mantra-1.12",
+   "no": "Verse 1.12",
+   "deva": "शं नो मित्रः शं वरुणः ।\n\nशं नो भवत्वर्यमा ।\n\nशं न इन्द्रो बृहस्पतिः ।\n\nशं नो विष्णुरुरुक्रमः ।\n\nनमो ब्रह्मणे ।\n\nनमस्ते वायो ।\n\nत्वमेव प्रत्यक्षं ब्रह्मासि ।\n\nत्वामेव प्रत्यक्षं ब्रह्मावादिषम् ।\n\nऋतमवादिषम् ।\n\nसत्यमवादिषम् ।\n\nतन्मामावीत् ।\n\nतद्वक्तारमावीत् ।\n\nआवीन्माम् ।\n\nआवीद्वक्तारम् ।\n\nॐ शान्तिः शान्तिः शान्तिः",
+   "iast": "śaṃ no mitraḥ śaṃ varuṇaḥ |\n\nśaṃ no bhavatvaryamā |\n\nśaṃ na indro bṛhaspatiḥ |\n\nśaṃ no viṣṇururukramaḥ |\n\nnamo brahmaṇe |\n\nnamaste vāyo |\n\ntvameva pratyakṣaṃ brahmāsi |\n\ntvāmeva pratyakṣaṃ brahmāvādiṣam |\n\nṛtamavādiṣam |\n\nsatyamavādiṣam |\n\ntanmāmāvīt |\n\ntadvaktāramāvīt |\n\nāvīnmām |\n\nāvīdvaktāram |\n\noṃ śāntiḥ śāntiḥ śāntiḥ"
+  },
+  {
+   "id": "mantra-2.1",
+   "no": "Verse 2.1",
+   "deva": "ॐ सह नाववतु ।\n\nसह नौ भुनक्तु ।\n\nसह वीर्यं करवावहै ।\n\nतेजस्विनावधीतमस्तु मा विद्विषावहै ।\n\nॐ शान्तिः शान्तिः शान्तिः ॥ ॐ ब्रह्मविदाप्नोति परम् ।\n\nतदेषाऽभ्युक्ता ।\n\nसत्यं ज्ञानमनन्तं ब्रह्म ।\n\nयो वेद निहितं गुहायां परमे व्योमन् ।\n\nसोऽश्नुते सर्वान् कामान्सह ।\n\nब्रह्मणा विपश्चितेति ॥ तस्माद्वा एतस्मादात्मन आकाशः सम्भूतः ।\n\nआकाशाद्वायुः ।\n\nवायोरग्निः ।\n\nअग्नेरापः ।\n\nअद्भ्यः पृथिवी ।\n\nपृथिव्या ओषधयः ।\n\nओषधीभ्योन्नम् ।\n\nअन्नात्पुरुषः ।\n\nस वा एष पुरुषोऽन्नरसमयः ।\n\nतस्येदमेव शिरः ।\n\nअयं दक्षिणः पक्षः ।\n\nअयमुत्तरः पक्षः ।\n\nअयमात्मा ।\n\nइदं पुच्छं प्रतिष्ठा ।\n\nतदप्येष श्लोको भवति",
+   "iast": "oṃ saha nāvavatu |\n\nsaha nau bhunaktu |\n\nsaha vīryaṃ karavāvahai |\n\ntejasvināvadhītamastu mā vidviṣāvahai |\n\noṃ śāntiḥ śāntiḥ śāntiḥ ||\n\noṃ brahmavidāpnoti param |\n\ntadeṣā'bhyuktā |\n\nsatyaṃ jñānamanantaṃ brahma |\n\nyo veda nihitaṃ guhāyāṃ parame vyoman |\n\nso'śnute sarvān kāmānsaha |\n\nbrahmaṇā vipaściteti ||\n\ntasmādvā etasmādātmana ākāśaḥ sambhūtaḥ |\n\nākāśādvāyuḥ |\n\nvāyoragniḥ |\n\nagnerāpaḥ |\n\nadbhyaḥ pṛthivī |\n\npṛthivyā oṣadhayaḥ |\n\noṣadhībhyonnam |\n\nannātpuruṣaḥ |\n\nsa vā eṣa puruṣo'nnarasamayaḥ |\n\ntasyedameva śiraḥ |\n\nayaṃ dakṣiṇaḥ pakṣaḥ |\n\nayamuttaraḥ pakṣaḥ |\n\nayamātmā |\n\nidaṃ pucchaṃ pratiṣṭhā |\n\ntadapyeṣa śloko bhavati"
+  },
+  {
+   "id": "mantra-2.2",
+   "no": "Verse 2.2",
+   "deva": "अन्नाद्वै प्रजाः प्रजायन्ते ।\n\nयाः काश्च पृथिवींश्रिताः ।\n\nअथो अन्नेनैव जीवन्ति ।\n\nअथैनदपि यन्त्यन्ततः ।\n\nअन्नंहि भूतानां ज्येष्ठम् ।\n\nतस्मात् सर्वौषधमुच्यते ।\n\nसर्वं वै तेऽन्नमाप्नुवन्ति ।\n\nयेऽन्नं ब्रह्मोपासते ।\n\nअन्नंहि भूतानां ज्येष्ठम् ।\n\nतस्मात् सर्वौषधमुच्यते ।\n\nअन्नाद् भूतानि जायन्ते ।\n\nजातान्यन्नेन वर्धन्ते ।\n\nअद्यतेऽत्ति च भूतानि ।\n\nतस्मादन्नं तदुच्यत इति ।\n\nतस्माद्वा एतस्मादन्नरसमयात् ।\n\nअन्योऽन्तर आत्मा प्राणमयः ।\n\nतेनैष पूर्णः ।\n\nस वा एष पुरुषविध एव ।\n\nतस्य पुरुषविधताम् ।\n\nअन्वयं पुरुषविधः ।\n\nतस्य प्राण एव शिरः ।\n\nव्यानो दक्षिणः पक्षः ।\n\nअपान उत्तरः पक्षः ।\n\nआकाश आत्मा ।\n\nपृथिवी पुच्छं प्रतिष्ठा ।\n\nतदप्येष श्लोको भवति",
+   "iast": "annādvai prajāḥ prajāyante |\n\nyāḥ kāśca pṛthivīṃśritāḥ |\n\natho annenaiva jīvanti |\n\nathainadapi yantyantataḥ |\n\nannaṃhi bhūtānāṃ jyeṣṭham |\n\ntasmāt sarvauṣadhamucyate |\n\nsarvaṃ vai te'nnamāpnuvanti |\n\nye'nnaṃ brahmopāsate |\n\nannaṃhi bhūtānāṃ jyeṣṭham |\n\ntasmāt sarvauṣadhamucyate |\n\nannād bhūtāni jāyante |\n\njātānyannena vardhante |\n\nadyate'tti ca bhūtāni |\n\ntasmādannaṃ taducyata iti |\n\ntasmādvā etasmādannarasamayāt |\n\nanyo'ntara ātmā prāṇamayaḥ |\n\ntenaiṣa pūrṇaḥ |\n\nsa vā eṣa puruṣavidha eva |\n\ntasya puruṣavidhatām |\n\nanvayaṃ puruṣavidhaḥ |\n\ntasya prāṇa eva śiraḥ |\n\nvyāno dakṣiṇaḥ pakṣaḥ |\n\napāna uttaraḥ pakṣaḥ |\n\nākāśa ātmā |\n\npṛthivī pucchaṃ pratiṣṭhā |\n\ntadapyeṣa śloko bhavati"
+  },
+  {
+   "id": "mantra-2.3",
+   "no": "Verse 2.3",
+   "deva": "प्राणं देवा अनु प्राणन्ति ।\n\nमनुष्याः पशवश्च ये ।\n\nप्राणो हि भूतानामायुः ।\n\nतस्मात् सर्वायुषमुच्यते ।\n\nसर्वमेव त आयुर्यन्ति ।\n\nये प्राणं ब्रह्मोपासते ।\n\nप्राणो हि भूतानामायुः ।\n\nतस्मात् सर्वायुषमुच्यत इति ।\n\nतस्यैष एव शारीर आत्मा ।\n\nयः पूर्वस्य ।\n\nतस्माद्वा एतस्मात् प्राणमयात् ।\n\nअन्योऽन्तर आत्मा मनोमयः ।\n\nतेनैष पूर्णः ।\n\nस वा एष पुरुषविध एव ।\n\nतस्य पुरुषविधताम् ।\n\nअन्वयं पुरुषविधः ।\n\nतस्य यजुरेव शिरः ।\n\nऋग्दक्षिणः पक्षः ।\n\nसामोत्तरः पक्षः ।\n\nआदेश आत्मा ।\n\nअथर्वाङ्गिरसः पुच्छं प्रतिष्ठा ।\n\nतदप्येष श्लोको भवति",
+   "iast": "prāṇaṃ devā anu prāṇanti |\n\nmanuṣyāḥ paśavaśca ye |\n\nprāṇo hi bhūtānāmāyuḥ |\n\ntasmāt sarvāyuṣamucyate |\n\nsarvameva ta āyuryanti |\n\nye prāṇaṃ brahmopāsate |\n\nprāṇo hi bhūtānāmāyuḥ |\n\ntasmāt sarvāyuṣamucyata iti |\n\ntasyaiṣa eva śārīra ātmā |\n\nyaḥ pūrvasya |\n\ntasmādvā etasmāt prāṇamayāt |\n\nanyo'ntara ātmā manomayaḥ |\n\ntenaiṣa pūrṇaḥ |\n\nsa vā eṣa puruṣavidha eva |\n\ntasya puruṣavidhatām |\n\nanvayaṃ puruṣavidhaḥ |\n\ntasya yajureva śiraḥ |\n\nṛgdakṣiṇaḥ pakṣaḥ |\n\nsāmottaraḥ pakṣaḥ |\n\nādeśa ātmā |\n\natharvāṅgirasaḥ pucchaṃ pratiṣṭhā |\n\ntadapyeṣa śloko bhavati"
+  },
+  {
+   "id": "mantra-2.4",
+   "no": "Verse 2.4",
+   "deva": "यतो वाचो निवर्तन्ते ।\n\nअप्राप्य मनसा सह ।\n\nआनन्दं ब्रह्मणो विद्वान् ।\n\nन बिभेति कदाचनेति ।\n\nतस्यैष एव शारीर आत्मा ।\n\nयः पूर्वस्य ।\n\nतस्माद्वा एतस्मान्मनोमयात् ।\n\nअन्योऽन्तर आत्मा विज्ञानमयः ।\n\nतेनैष पूर्णः ।\n\nस वा एष पुरुषविध एव ।\n\nतस्य पुरुषविधताम् ।\n\nअन्वयं पुरुषविधः ।\n\nतस्य श्रद्धैव शिरः ।\n\nऋतं दक्षिणः पक्षः ।\n\nसत्यमुत्तरः पक्षः ।\n\nयोग आत्मा ।\n\nमहः पुच्छं प्रतिष्ठा ।\n\nतदप्येष श्लोको भवति",
+   "iast": "yato vāco nivartante |\n\naprāpya manasā saha |\n\nānandaṃ brahmaṇo vidvān |\n\nna bibheti kadācaneti |\n\ntasyaiṣa eva śārīra ātmā |\n\nyaḥ pūrvasya |\n\ntasmādvā etasmānmanomayāt |\n\nanyo'ntara ātmā vijñānamayaḥ |\n\ntenaiṣa pūrṇaḥ |\n\nsa vā eṣa puruṣavidha eva |\n\ntasya puruṣavidhatām |\n\nanvayaṃ puruṣavidhaḥ |\n\ntasya śraddhaiva śiraḥ |\n\nṛtaṃ dakṣiṇaḥ pakṣaḥ |\n\nsatyamuttaraḥ pakṣaḥ |\n\nyoga ātmā |\n\nmahaḥ pucchaṃ pratiṣṭhā |\n\ntadapyeṣa śloko bhavati"
+  },
+  {
+   "id": "mantra-2.5",
+   "no": "Verse 2.5",
+   "deva": "विज्ञानं यज्ञं तनुते ।\n\nकर्माणि तनुतेऽपि च ।\n\nविज्ञानं देवाः सर्वे ।\n\nब्रह्म ज्येष्ठमुपासते ।\n\nविज्ञानं ब्रह्म चेद्वेद ।\n\nतस्माच्चेन्न प्रमाद्यति ।\n\nशरीरे पाप्मनो हित्वा ।\n\nसर्वान्कामान् समश्नुत इति ।\n\nतस्यैष एव शारीर आत्मा ।\n\nयः पूर्वस्य ।\n\nतस्माद्वा एतस्माद्विज्ञानमयात् ।\n\nअन्योऽन्तर आत्माऽऽनन्दमयः ।\n\nतेनैष पूर्णः ।\n\nस वा एष पुरुषविध एव ।\n\nतस्य पुरुषविधताम् ।\n\nअन्वयं पुरुषविधः ।\n\nतस्य प्रियमेव शिरः ।\n\nमोदो दक्षिणः पक्षः ।\n\nप्रमोद उत्तरः पक्षः ।\n\nआनन्द आत्मा ।\n\nब्रह्म पुच्छं प्रतिष्ठा ।\n\nतदप्येष श्लोको भवति",
+   "iast": "vijñānaṃ yajñaṃ tanute |\n\nkarmāṇi tanute'pi ca |\n\nvijñānaṃ devāḥ sarve |\n\nbrahma jyeṣṭhamupāsate |\n\nvijñānaṃ brahma cedveda |\n\ntasmāccenna pramādyati |\n\nśarīre pāpmano hitvā |\n\nsarvānkāmān samaśnuta iti |\n\ntasyaiṣa eva śārīra ātmā |\n\nyaḥ pūrvasya |\n\ntasmādvā etasmādvijñānamayāt |\n\nanyo'ntara ātmā''nandamayaḥ |\n\ntenaiṣa pūrṇaḥ |\n\nsa vā eṣa puruṣavidha eva |\n\ntasya puruṣavidhatām |\n\nanvayaṃ puruṣavidhaḥ |\n\ntasya priyameva śiraḥ |\n\nmodo dakṣiṇaḥ pakṣaḥ |\n\npramoda uttaraḥ pakṣaḥ |\n\nānanda ātmā |\n\nbrahma pucchaṃ pratiṣṭhā |\n\ntadapyeṣa śloko bhavati"
+  },
+  {
+   "id": "mantra-2.6",
+   "no": "Verse 2.6",
+   "deva": "असन्नेव स भवति ।\n\nअसद्ब्रह्मेति वेद चेत् ।\n\nअस्ति ब्रह्मेति चेद्वेद ।\n\nसन्तमेनं ततो विदुरिति ।\n\nतस्यैष एव शारीर आत्मा ।\n\nयः पूर्वस्य ।\n\nअथातोऽनुप्रश्नाः ।\n\nउताविद्वानमुं लोकं प्रेत्य ।\n\nकश्चन गच्छती३ ।\n\nआहो विद्वानमुं लोकं प्रेत्य ।\n\nकश्चित्समश्नुता३ ।\n\nसोऽकामयत ।\n\nबहुस्यां प्रजायेयेति ।\n\nस तपोऽतप्यत ।\n\nस तपस्तप्त्वा ।\n\nइदंसर्वमसृजत ।\n\nयदिदं किञ्च ।\n\nतत्सृष्ट्वा ।\n\nतदेवानुप्राविशत् ।\n\nतदनु प्रविश्य ।\n\nसच्च त्यच्चाभवत् ।\n\nनिरुक्तं चानिरुक्तं च ।\n\nनिलयनं चानिलयनं च ।\n\nविज्ञानं चाविज्ञानं च ।\n\nसत्यं चानृतं च सत्यमभवत् ।\n\nयदिदं किञ्च ।\n\nतत्सत्यमित्याचक्षते ।\n\nतदप्येष श्लोको भवति",
+   "iast": "asanneva sa bhavati |\n\nasadbrahmeti veda cet |\n\nasti brahmeti cedveda |\n\nsantamenaṃ tato viduriti |\n\ntasyaiṣa eva śārīra ātmā |\n\nyaḥ pūrvasya |\n\nathāto'nupraśnāḥ |\n\nutāvidvānamuṃ lokaṃ pretya |\n\nkaścana gacchatī3 |\n\nāho vidvānamuṃ lokaṃ pretya |\n\nkaścitsamaśnutā3 |\n\nso'kāmayata |\n\nbahusyāṃ prajāyeyeti |\n\nsa tapo'tapyata |\n\nsa tapastaptvā |\n\nidaṃsarvamasṛjata |\n\nyadidaṃ kiñca |\n\ntatsṛṣṭvā |\n\ntadevānuprāviśat |\n\ntadanu praviśya |\n\nsacca tyaccābhavat |\n\nniruktaṃ cāniruktaṃ ca |\n\nnilayanaṃ cānilayanaṃ ca |\n\nvijñānaṃ cāvijñānaṃ ca |\n\nsatyaṃ cānṛtaṃ ca satyamabhavat |\n\nyadidaṃ kiñca |\n\ntatsatyamityācakṣate |\n\ntadapyeṣa śloko bhavati"
+  },
+  {
+   "id": "mantra-2.7",
+   "no": "Verse 2.7",
+   "deva": "असद्वा इदमग्र आसीत् ।\n\nततो वै सदजायत ।\n\nतदात्मान स्वयमकुरुत ।\n\nतस्मात्तत्सुकृतमुच्यत इति ।\n\nयद्वै तत् सुकृतम् ।\n\nरसो वै सः ।\n\nरसंह्येवायं लब्ध्वाऽऽनन्दी भवति ।\n\nको ह्येवान्यात्कः प्राण्यात् ।\n\nयदेष आकाश आनन्दो न स्यात् ।\n\nएष ह्येवाऽऽनन्दयाति ।\n\nयदा ह्येवैष एतस्मिन्नदृश्येऽनात्म्येऽनिरुक्तेऽनिलयनेऽभयं प्रतिष्ठां विन्दते ।\n\nअथ सोऽभयं गतो भवति ।\n\nयदा ह्येवैष एतस्मिन्नुदरमन्तरं कुरुते ।\n\nअथ तस्य भयं भवति ।\n\nतत्त्वेव भयं विदुषोऽमन्वानस्य ।\n\nतदप्येष श्लोको भवति",
+   "iast": "asadvā idamagra āsīt |\n\ntato vai sadajāyata |\n\ntadātmāna svayamakuruta |\n\ntasmāttatsukṛtamucyata iti |\n\nyadvai tat sukṛtam |\n\nraso vai saḥ |\n\nrasaṃhyevāyaṃ labdhvā''nandī bhavati |\n\nko hyevānyātkaḥ prāṇyāt |\n\nyadeṣa ākāśa ānando na syāt |\n\neṣa hyevā''nandayāti |\n\nyadā hyevaiṣa etasminnadṛśye'nātmye'nirukte'nilayane'bhayaṃ pratiṣṭhāṃ vindate |\n\natha so'bhayaṃ gato bhavati |\n\nyadā hyevaiṣa etasminnudaramantaraṃ kurute |\n\natha tasya bhayaṃ bhavati |\n\ntattveva bhayaṃ viduṣo'manvānasya |\n\ntadapyeṣa śloko bhavati"
+  },
+  {
+   "id": "mantra-2.8",
+   "no": "Verse 2.8",
+   "deva": "भीषाऽस्माद्वातः पवते ।\n\nभीषोदेति सूर्यः ।\n\nभीषाऽस्मादग्निश्चेन्द्रश्च ।\n\nमृत्युर्धावति पञ्चम इति ।\n\nसैषाऽऽनन्दस्य मीमांसा भवति ।\n\nयुवा स्यात्साधुयुवाऽध्यायकः ।\n\nआशिष्ठो दृढिष्ठो बलिष्ठः ।\n\nतस्येयं पृथिवी सर्वा वित्तस्य पूर्णा स्यात् ।\n\nस एको मानुष आनन्दः ।\n\nते ये शतं मानुषा आनन्दाः",
+   "iast": "bhīṣā'smādvātaḥ pavate |\n\nbhīṣodeti sūryaḥ |\n\nbhīṣā'smādagniścendraśca |\n\nmṛtyurdhāvati pañcama iti |\n\nsaiṣā''nandasya mīmāṃsā bhavati |\n\nyuvā syātsādhuyuvā'dhyāyakaḥ |\n\nāśiṣṭho dṛḍhiṣṭho baliṣṭhaḥ |\n\ntasyeyaṃ pṛthivī sarvā vittasya pūrṇā syāt |\n\nsa eko mānuṣa ānandaḥ |\n\nte ye śataṃ mānuṣā ānandāḥ"
+  },
+  {
+   "id": "mantra-2.9",
+   "no": "Verse 2.9",
+   "deva": "स एको मनुष्यगन्धर्वाणामानन्दः ।\n\nश्रोत्रियस्य चाकामहतस्य ।\n\nते ये शतं मनुष्यगन्धर्वाणामानन्दाः ।\n\nस एको देवगन्धर्वाणामानन्दः ।\n\nश्रोत्रियस्य चाकामहतस्य ।\n\nते ये शतं देवगन्धर्वाणामानन्दाः ।\n\nस एकः पितृणां चिरलोकलोकानामानन्दः ।\n\nश्रोत्रियस्य चाकामहतस्य ।\n\nते ये शतं पितृणां चिरलोकलोकानामानन्दाः ।\n\nस एक आजानजानां देवानामानन्दः ।\n\nश्रोत्रियस्य चाकामहतस्य ।\n\nते ये शतं आजानजानां देवानामानन्दाः ।\n\nस एकः कर्मदेवानां देवानामानन्दः ।\n\nये कर्मणा देवानपियन्ति ।\n\nश्रोत्रियस्य चाकामहतस्य ।\n\nते ये शतं कर्मदेवानां देवानामानन्दाः ।\n\nस एको देवानामानन्दः ।\n\nश्रोत्रियस्य चाकामहतस्य ।\n\nते ये शतं देवानामानन्दाः ।\n\nस एक इन्द्रस्याऽऽनन्दः ।\n\nश्रोत्रियस्य चाकामहतस्य ।\n\nते ये शतमिन्द्रस्याऽऽनन्दाः ।\n\nस एको बृहस्पतेरानन्दः ।\n\nश्रोत्रियस्य चाकामहतस्य ।\n\nते ये शतं बृहस्पतेरानन्दाः ।\n\nस एकः प्रजापतेरानन्दः ।\n\nश्रोत्रियस्य चाकामहतस्य ।\n\nते ये शतं प्रजापतेरानन्दाः ।\n\nस एको ब्रह्मण आनन्दः ।\n\nश्रोत्रियस्य चाकामहतस्य ।\n\nस यश्चायं पुरुषे ।\n\nयश्चासावादित्ये ।\n\nस एकः ।\n\nस य एवंवित् ।\n\nअस्माल्लोकात्प्रेत्य ।\n\nएतमन्नमयमात्मानमुपसङ्क्रामति ।\n\nएतं प्राणमयमात्मानमुपसङ्क्रामति ।\n\nएतं मनोमयमात्मानमुपसङ्क्रामति ।\n\nएतं विज्ञानमयमात्मानमुपसङ्क्रामति ।\n\nएतमानन्दमयमात्मानमुपसङ्क्रामति ।\n\nतदप्येष श्लोको भवति ।\n\nयतो वाचो निवर्तन्ते ।\n\nअप्राप्य मनसा सह ।\n\nआनन्दं ब्रह्मणो विद्वान् ।\n\nन बिभेति कुतश्चनेति ।\n\nएतंह वाव न तपति ।\n\nकिमहंसाधु नाकरवम् ।\n\nकिमहं पापमकरवमिति ।\n\nस य एवं विद्वानेते आत्मान स्पृणुते ।\n\nउभे ह्येवैष एते आत्मान स्पृणुते ।\n\nय एवं वेद ।\n\nइत्युपनिषत्",
+   "iast": "sa eko manuṣyagandharvāṇāmānandaḥ |\n\nśrotriyasya cākāmahatasya |\n\nte ye śataṃ manuṣyagandharvāṇāmānandāḥ |\n\nsa eko devagandharvāṇāmānandaḥ |\n\nśrotriyasya cākāmahatasya |\n\nte ye śataṃ devagandharvāṇāmānandāḥ |\n\nsa ekaḥ pitṛṇāṃ ciralokalokānāmānandaḥ |\n\nśrotriyasya cākāmahatasya |\n\nte ye śataṃ pitṛṇāṃ ciralokalokānāmānandāḥ |\n\nsa eka ājānajānāṃ devānāmānandaḥ |\n\nśrotriyasya cākāmahatasya |\n\nte ye śataṃ ājānajānāṃ devānāmānandāḥ |\n\nsa ekaḥ karmadevānāṃ devānāmānandaḥ |\n\nye karmaṇā devānapiyanti |\n\nśrotriyasya cākāmahatasya |\n\nte ye śataṃ karmadevānāṃ devānāmānandāḥ |\n\nsa eko devānāmānandaḥ |\n\nśrotriyasya cākāmahatasya |\n\nte ye śataṃ devānāmānandāḥ |\n\nsa eka indrasyā''nandaḥ |\n\nśrotriyasya cākāmahatasya |\n\nte ye śatamindrasyā''nandāḥ |\n\nsa eko bṛhaspaterānandaḥ |\n\nśrotriyasya cākāmahatasya |\n\nte ye śataṃ bṛhaspaterānandāḥ |\n\nsa ekaḥ prajāpaterānandaḥ |\n\nśrotriyasya cākāmahatasya |\n\nte ye śataṃ prajāpaterānandāḥ |\n\nsa eko brahmaṇa ānandaḥ |\n\nśrotriyasya cākāmahatasya |\n\nsa yaścāyaṃ puruṣe |\n\nyaścāsāvāditye |\n\nsa ekaḥ |\n\nsa ya evaṃvit |\n\nasmāllokātpretya |\n\netamannamayamātmānamupasaṅkrāmati |\n\netaṃ prāṇamayamātmānamupasaṅkrāmati |\n\netaṃ manomayamātmānamupasaṅkrāmati |\n\netaṃ vijñānamayamātmānamupasaṅkrāmati |\n\netamānandamayamātmānamupasaṅkrāmati |\n\ntadapyeṣa śloko bhavati |\n\nyato vāco nivartante |\n\naprāpya manasā saha |\n\nānandaṃ brahmaṇo vidvān |\n\nna bibheti kutaścaneti |\n\netaṃha vāva na tapati |\n\nkimahaṃsādhu nākaravam |\n\nkimahaṃ pāpamakaravamiti |\n\nsa ya evaṃ vidvānete ātmāna spṛṇute |\n\nubhe hyevaiṣa ete ātmāna spṛṇute |\n\nya evaṃ veda |\n\nityupaniṣat"
+  },
+  {
+   "id": "mantra-3.1",
+   "no": "Verse 3.1",
+   "deva": "ॐ सह नाववतु ।\n\nसह नौ भुनक्तु ।\n\nसह वीर्यं करवावहै ।\n\nतेजस्विनावधीतमस्तु मा विद्विषावहै ।\n\nॐ शान्तिः शान्तिः शान्तिः ॥ भृगुर्वै वारुणिः ।\n\nवरुणं पितरमुपससार ।\n\nअधीहि भगवो ब्रह्मेति ।\n\nतस्मा एतत्प्रोवाच ।\n\nअन्नं प्राणं चक्षुः श्रोत्रं मनो वाचमिति ।\n\nतंहोवाच ।\n\nयतो वा इमानि भूतानि जायन्ते ।\n\nयेन जातानि जीवन्ति ।\n\nयत्प्रयन्त्यभिसंविशन्ति ।\n\nतद्विजिज्ञासस्व ।\n\nतद्ब्रह्मेति ।\n\nस तपोऽतप्यत ।\n\nस तपस्तप्त्वा",
+   "iast": "oṃ saha nāvavatu |\n\nsaha nau bhunaktu |\n\nsaha vīryaṃ karavāvahai |\n\ntejasvināvadhītamastu mā vidviṣāvahai |\n\noṃ śāntiḥ śāntiḥ śāntiḥ ||\n\nbhṛgurvai vāruṇiḥ |\n\nvaruṇaṃ pitaramupasasāra |\n\nadhīhi bhagavo brahmeti |\n\ntasmā etatprovāca |\n\nannaṃ prāṇaṃ cakṣuḥ śrotraṃ mano vācamiti |\n\ntaṃhovāca |\n\nyato vā imāni bhūtāni jāyante |\n\nyena jātāni jīvanti |\n\nyatprayantyabhisaṃviśanti |\n\ntadvijijñāsasva |\n\ntadbrahmeti |\n\nsa tapo'tapyata |\n\nsa tapastaptvā"
+  },
+  {
+   "id": "mantra-3.2",
+   "no": "Verse 3.2",
+   "deva": "अन्नं ब्रह्मेति व्यजानात् ।\n\nअन्नाद्ध्येव खल्विमानि भुतानि जायन्ते ।\n\nअन्नेन जातानि जीवन्ति ।\n\nअन्नं प्रयन्त्यभिसंविशन्तीति ।\n\nतद्विज्ञाय ।\n\nपुनरेव वरुणं पितरमुपससार ।\n\nअधीहि भगवो ब्रह्मेति ।\n\nतंहोवाच ।\n\nतपसा ब्रह्म विजिज्ञासस्व ।\n\nतपो ब्रह्मेति ।\n\nस तपोऽतप्यत ।\n\nस तपस्तप्त्वा",
+   "iast": "annaṃ brahmeti vyajānāt |\n\nannāddhyeva khalvimāni bhutāni jāyante |\n\nannena jātāni jīvanti |\n\nannaṃ prayantyabhisaṃviśantīti |\n\ntadvijñāya |\n\npunareva varuṇaṃ pitaramupasasāra |\n\nadhīhi bhagavo brahmeti |\n\ntaṃhovāca |\n\ntapasā brahma vijijñāsasva |\n\ntapo brahmeti |\n\nsa tapo'tapyata |\n\nsa tapastaptvā"
+  },
+  {
+   "id": "mantra-3.3",
+   "no": "Verse 3.3",
+   "deva": "प्राणो ब्रह्मेति व्यजानात् ।\n\nप्राणाद्ध्येव खल्विमानि भूतानि जायन्ते ।\n\nप्राणेन जातानि जीवन्ति ।\n\nप्राणं प्रयन्त्यभिसंविशन्तीति ।\n\nतद्विज्ञाय ।\n\nपुनरेव वरुणं पितरमुपससार ।\n\nअधीहि भगवो ब्रह्मेति ।\n\nतंहोवाच ।\n\nतपसा ब्रह्म विजिज्ञासस्व ।\n\nतपो ब्रह्मेति ।\n\nस तपोऽतप्यत ।\n\nस तपस्तप्त्वा",
+   "iast": "prāṇo brahmeti vyajānāt |\n\nprāṇāddhyeva khalvimāni bhūtāni jāyante |\n\nprāṇena jātāni jīvanti |\n\nprāṇaṃ prayantyabhisaṃviśantīti |\n\ntadvijñāya |\n\npunareva varuṇaṃ pitaramupasasāra |\n\nadhīhi bhagavo brahmeti |\n\ntaṃhovāca |\n\ntapasā brahma vijijñāsasva |\n\ntapo brahmeti |\n\nsa tapo'tapyata |\n\nsa tapastaptvā"
+  },
+  {
+   "id": "mantra-3.4",
+   "no": "Verse 3.4",
+   "deva": "मनो ब्रह्मेति व्यजानात् ।\n\nमनसो ह्येव खल्विमानि भूतानि जायन्ते ।\n\nमनसा जातानि जीवन्ति ।\n\nमनः प्रयन्त्यभिसंविशन्तीति ।\n\nतद्विज्ञाय ।\n\nपुनरेव वरुणं पितरमुपससार ।\n\nअधीहि भगवो ब्रह्मेति ।\n\nतंहोवाच ।\n\nतपसा ब्रह्म विजिज्ञासस्व ।\n\nतपो ब्रह्मेति ।\n\nस तपोऽतप्यत ।\n\nस तपस्तप्त्वा",
+   "iast": "mano brahmeti vyajānāt |\n\nmanaso hyeva khalvimāni bhūtāni jāyante |\n\nmanasā jātāni jīvanti |\n\nmanaḥ prayantyabhisaṃviśantīti |\n\ntadvijñāya |\n\npunareva varuṇaṃ pitaramupasasāra |\n\nadhīhi bhagavo brahmeti |\n\ntaṃhovāca |\n\ntapasā brahma vijijñāsasva |\n\ntapo brahmeti |\n\nsa tapo'tapyata |\n\nsa tapastaptvā"
+  },
+  {
+   "id": "mantra-3.5",
+   "no": "Verse 3.5",
+   "deva": "विज्ञानं ब्रह्मेति व्यजानात् ।\n\nविज्ञानाद्ध्येव खल्विमानि भूतानि जायन्ते ।\n\nविज्ञानेन जातानि जीवन्ति ।\n\nविज्ञानं प्रयन्त्यभिसंविशन्तीति ।\n\nतद्विज्ञाय ।\n\nपुनरेव वरुणं पितरमुपससार ।\n\nअधीहि भगवो ब्रह्मेति ।\n\nतंहोवाच ।\n\nतपसा ब्रह्म विजिज्ञासस्व ।\n\nतपो ब्रह्मेति ।\n\nस तपोऽतप्यत ।\n\nस तपस्तप्त्वा",
+   "iast": "vijñānaṃ brahmeti vyajānāt |\n\nvijñānāddhyeva khalvimāni bhūtāni jāyante |\n\nvijñānena jātāni jīvanti |\n\nvijñānaṃ prayantyabhisaṃviśantīti |\n\ntadvijñāya |\n\npunareva varuṇaṃ pitaramupasasāra |\n\nadhīhi bhagavo brahmeti |\n\ntaṃhovāca |\n\ntapasā brahma vijijñāsasva |\n\ntapo brahmeti |\n\nsa tapo'tapyata |\n\nsa tapastaptvā"
+  },
+  {
+   "id": "mantra-3.6",
+   "no": "Verse 3.6",
+   "deva": "आनन्दो ब्रह्मेति व्यजानात् ।\n\nआनन्दाध्येव खल्विमानि भूतानि जायन्ते ।\n\nआनन्देन जातानि जीवन्ति ।\n\nआनन्दं प्रयन्त्यभिसंविशन्तीति ।\n\nसैषा भार्गवी वारुणी विद्या ।\n\nपरमे व्योमन्प्रतिष्ठिता ।\n\nस य एवं वेद प्रतितिष्ठति ।\n\nअन्नवानन्नादो भवति ।\n\nमहान्भवति प्रजया पशुभिर्ब्रह्मवर्चसेन ।\n\nमहान् कीर्त्या",
+   "iast": "ānando brahmeti vyajānāt |\n\nānandādhyeva khalvimāni bhūtāni jāyante |\n\nānandena jātāni jīvanti |\n\nānandaṃ prayantyabhisaṃviśantīti |\n\nsaiṣā bhārgavī vāruṇī vidyā |\n\nparame vyomanpratiṣṭhitā |\n\nsa ya evaṃ veda pratitiṣṭhati |\n\nannavānannādo bhavati |\n\nmahānbhavati prajayā paśubhirbrahmavarcasena |\n\nmahān kīrtyā"
+  },
+  {
+   "id": "mantra-3.7",
+   "no": "Verse 3.7",
+   "deva": "अन्नं न निन्द्यात् ।\n\nतद्व्रतम् ।\n\nप्राणो वा अन्नम् ।\n\nशरीरमन्नादम् ।\n\nप्राणे शरीरं प्रतिष्ठितम् ।\n\nशरीरे प्राणः प्रतिष्ठितः ।\n\nतदेतदन्नमन्ने प्रतिष्ठितम् ।\n\nस य एतदन्नमन्ने प्रतिष्ठितं वेद प्रतितिष्ठति ।\n\nअन्नवानन्नादो भवति ।\n\nमहान्भवति प्रजया पशुभिर्ब्रह्मवर्चसेन ।\n\nमहान् कीर्त्या",
+   "iast": "annaṃ na nindyāt |\n\ntadvratam |\n\nprāṇo vā annam |\n\nśarīramannādam |\n\nprāṇe śarīraṃ pratiṣṭhitam |\n\nśarīre prāṇaḥ pratiṣṭhitaḥ |\n\ntadetadannamanne pratiṣṭhitam |\n\nsa ya etadannamanne pratiṣṭhitaṃ veda pratitiṣṭhati |\n\nannavānannādo bhavati |\n\nmahānbhavati prajayā paśubhirbrahmavarcasena |\n\nmahān kīrtyā"
+  },
+  {
+   "id": "mantra-3.8",
+   "no": "Verse 3.8",
+   "deva": "अन्नं न परिचक्षीत ।\n\nतद्व्रतम् ।\n\nआपो वा अन्नम् ।\n\nज्योतिरन्नादम् ।\n\nअप्सु ज्योतिः प्रतिष्ठितम् ।\n\nज्योतिष्यापः प्रतिष्ठिताः ।\n\nतदेतदन्नमन्ने प्रतिष्ठितम् ।\n\nस य एतदन्नमन्ने प्रतिष्ठितं वेद प्रतितिष्ठति ।\n\nअन्नवानन्नादो भवति ।\n\nमहान्भवति प्रजया पशुभिर्ब्रह्मवर्चसेन ।\n\nमहान् कीर्त्या",
+   "iast": "annaṃ na paricakṣīta |\n\ntadvratam |\n\nāpo vā annam |\n\njyotirannādam |\n\napsu jyotiḥ pratiṣṭhitam |\n\njyotiṣyāpaḥ pratiṣṭhitāḥ |\n\ntadetadannamanne pratiṣṭhitam |\n\nsa ya etadannamanne pratiṣṭhitaṃ veda pratitiṣṭhati |\n\nannavānannādo bhavati |\n\nmahānbhavati prajayā paśubhirbrahmavarcasena |\n\nmahān kīrtyā"
+  },
+  {
+   "id": "mantra-3.9",
+   "no": "Verse 3.9",
+   "deva": "अन्नं बहु कुर्वीत ।\n\nतद्व्रतम् ।\n\nपृथिवी वा अन्नम् ।\n\nआकाशोऽन्नादः ।\n\nपृथिव्यामाकाशः प्रतिष्ठितः ।\n\nआकाशे पृथिवी प्रतिष्ठिता ।\n\nतदेतदन्नमन्ने प्रतिष्ठितम् ।\n\nस य एतदन्नमन्ने प्रतिष्ठितं वेद प्रतितिष्ठति ।\n\nअन्नवानन्नादो भवति ।\n\nमहान्भवति प्रजया पशुभिर्ब्रह्मवर्चसेन ।\n\nमहान् कीर्त्या",
+   "iast": "annaṃ bahu kurvīta |\n\ntadvratam |\n\npṛthivī vā annam |\n\nākāśo'nnādaḥ |\n\npṛthivyāmākāśaḥ pratiṣṭhitaḥ |\n\nākāśe pṛthivī pratiṣṭhitā |\n\ntadetadannamanne pratiṣṭhitam |\n\nsa ya etadannamanne pratiṣṭhitaṃ veda pratitiṣṭhati |\n\nannavānannādo bhavati |\n\nmahānbhavati prajayā paśubhirbrahmavarcasena |\n\nmahān kīrtyā"
+  },
+  {
+   "id": "mantra-3.10",
+   "no": "Verse 3.10",
+   "deva": "न कञ्चन वसतौ प्रत्याचक्षीत ।\n\nतद्व्रतम् ।\n\nतस्माद्यया कया च विधया बह्वन्नं प्राप्नुयात् ।\n\nअराध्यस्मा अन्नमित्याचक्षते ।\n\nएतद्वै मुखतोऽन्नंराद्धम् ।\n\nमुखतोऽस्मा अन्नंराध्यते ।\n\nएतद्वै मध्यतोऽन्नंराद्धम् ।\n\nमध्यतोऽस्मा अन्नंराध्यते ।\n\nएदद्वा अन्ततोऽन्नंराद्धम् ।\n\nअन्ततोऽस्मा अन्न राध्यते ।\n\nय एवं वेद ।\n\nक्षेम इति वाचि ।\n\nयोगक्षेम इति प्राणापानयोः ।\n\nकर्मेति हस्तयोः ।\n\nगतिरिति पादयोः ।\n\nविमुक्तिरिति पायौ ।\n\nइति मानुषीः समाज्ञाः ।\n\nअथ दैवीः ।\n\nतृप्तिरिति वृष्टौ ।\n\nबलमिति विद्युति ।\n\nयश इति पशुषु ।\n\nज्योतिरिति नक्षत्रेषु ।\n\nप्रजातिरमृतमानन्द इत्युपस्थे ।\n\nसर्वमित्याकाशे ।\n\nतत्प्रतिष्ठेत्युपासीत ।\n\nप्रतिष्ठावान् भवति ।\n\nतन्मह इत्युपासीत ।\n\nमहान्भवति ।\n\nतन्मन इत्युपासीत ।\n\nमानवान्भवति ।\n\nतन्नम इत्युपासीत ।\n\nनम्यन्तेऽस्मै कामाः ।\n\nतद्ब्रह्मेत्युपासीत ।\n\nब्रह्मवान्भवति ।\n\nतद्ब्रह्मणः परिमर इत्युपासीत ।\n\nपर्येणं म्रियन्ते द्विषन्तः सपत्नाः ।\n\nपरि येऽप्रिया भ्रातृव्याः ।\n\nस यश्चायं पुरुषे ।\n\nयश्चासावादित्ये ।\n\nस एकः ।\n\nस य एवंवित् ।\n\nअस्माल्लोकात्प्रेत्य ।\n\nएतमन्नमयमात्मानमुपसङ्क्रम्य ।\n\nएतं प्राणमयमात्मानमुपसङ्क्रम्य ।\n\nएतं मनोमयमात्मानमुपसङ्क्रम्य ।\n\nएतं विज्ञानमयमात्मानमुपसङ्क्रम्य ।\n\nएतमानन्दमयमात्मानमुपसङ्क्रम्य ।\n\nइमाँल्लोकन्कामान्नी कामरूप्यनुसञ्चरन् ।\n\nएतत् साम गायन्नास्ते ।\n\nहा ३ वु हा ३ वु हा ३ वु ॥ अहमन्नमहमन्नमहमन्नम् ।\n\nअहमन्नादोऽ३हमन्नादोऽ३अहमन्नादः ।\n\nअहंश्लोककृदहंश्लोककृदहंश्लोककृत् ।\n\nअहमस्मि प्रथमजा ऋता३स्य ।\n\nपूर्वं देवेभ्योऽमृतस्य ना३भाइ ।\n\nयो मा ददाति स इदेव मा३अऽवाः ।\n\nअहमन्नमन्नमदन्तमा३द्मि ।\n\nअहं विश्वं भुवनमभ्यभवा३म् ।\n\nसुवर्न ज्योतीः ।\n\nय एवं वेद ।\n\nइत्युपनिषत्",
+   "iast": "na kañcana vasatau pratyācakṣīta |\n\ntadvratam |\n\ntasmādyayā kayā ca vidhayā bahvannaṃ prāpnuyāt |\n\narādhyasmā annamityācakṣate |\n\netadvai mukhato'nnaṃrāddham |\n\nmukhato'smā annaṃrādhyate |\n\netadvai madhyato'nnaṃrāddham |\n\nmadhyato'smā annaṃrādhyate |\n\nedadvā antato'nnaṃrāddham |\n\nantato'smā anna rādhyate |\n\nya evaṃ veda |\n\nkṣema iti vāci |\n\nyogakṣema iti prāṇāpānayoḥ |\n\nkarmeti hastayoḥ |\n\ngatiriti pādayoḥ |\n\nvimuktiriti pāyau |\n\niti mānuṣīḥ samājñāḥ |\n\natha daivīḥ |\n\ntṛptiriti vṛṣṭau |\n\nbalamiti vidyuti |\n\nyaśa iti paśuṣu |\n\njyotiriti nakṣatreṣu |\n\nprajātiramṛtamānanda ityupasthe |\n\nsarvamityākāśe |\n\ntatpratiṣṭhetyupāsīta |\n\npratiṣṭhāvān bhavati |\n\ntanmaha ityupāsīta |\n\nmahānbhavati |\n\ntanmana ityupāsīta |\n\nmānavānbhavati |\n\ntannama ityupāsīta |\n\nnamyante'smai kāmāḥ |\n\ntadbrahmetyupāsīta |\n\nbrahmavānbhavati |\n\ntadbrahmaṇaḥ parimara ityupāsīta |\n\nparyeṇaṃ mriyante dviṣantaḥ sapatnāḥ |\n\npari ye'priyā bhrātṛvyāḥ |\n\nsa yaścāyaṃ puruṣe |\n\nyaścāsāvāditye |\n\nsa ekaḥ |\n\nsa ya evaṃvit |\n\nasmāllokātpretya |\n\netamannamayamātmānamupasaṅkramya |\n\netaṃ prāṇamayamātmānamupasaṅkramya |\n\netaṃ manomayamātmānamupasaṅkramya |\n\netaṃ vijñānamayamātmānamupasaṅkramya |\n\netamānandamayamātmānamupasaṅkramya |\n\nimā~llokankāmānnī kāmarūpyanusañcaran |\n\netat sāma gāyannāste |\n\nhā 3 vu hā 3 vu hā 3 vu ||\n\nahamannamahamannamahamannam |\n\nahamannādo'3hamannādo'3ahamannādaḥ |\n\nahaṃślokakṛdahaṃślokakṛdahaṃślokakṛt |\n\nahamasmi prathamajā ṛtā3sya |\n\npūrvaṃ devebhyo'mṛtasya nā3bhāi |\n\nyo mā dadāti sa ideva mā3a'vāḥ |\n\nahamannamannamadantamā3dmi |\n\nahaṃ viśvaṃ bhuvanamabhyabhavā3m |\n\nsuvarna jyotīḥ |\n\nya evaṃ veda |\n\nityupaniṣat"
+  }
+ ]
+}
