@@ -27,7 +27,7 @@ window.UG_L = Object.assign(window.UG_L||{}, {
 "Both scripts":"दोनों लिपियाँ", "Shruti only":"केवल श्रुति", "IAST only":"केवल IAST",
 "Copy visible text":"दृश्य पाठ की प्रतिलिपि", "Share verse":"मंत्र साझा करें",
 "Copy this text":"यह पाठ स्वयं प्रतिलिपि करें", "Close":"बंद करें",
-"Share this verse":"यह मंत्र साझा करें", "Copy text":"पाठ प्रतिलिपि", "Copy link":"लिंक प्रतिलिपि", "Copied":"प्रतिलिपि हो गई",
+"Share this verse":"यह मंत्र साझा करें", "Copy text":"पाठ प्रतिलिपि", "Copy link":"लिंक प्रतिलिपि", "Copied":"प्रतिलिपि हो गई", "Share on WhatsApp":"व्हाट्सऐप पर साझा करें",
 "Traditional readings":"पारंपरिक पाठ", "Shri Maharajji perspective →":"श्री महाराजजी दृष्टि →",
 "Translation — study rendering":"अनुवाद — अध्ययन हेतु", "Traditional readings (named)":"पारंपरिक व्याख्याएँ (नाम सहित)",
 "Shri Maharajji perspective on this verse →":"इस मंत्र पर श्री महाराजजी दृष्टि →",

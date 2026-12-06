@@ -169,7 +169,7 @@ function showShareFallback(art, txt){
     const link=shareLinkFor(art);
     const ov=document.createElement("div"); ov.className="ug-copyov"; ov.id="ugCopyOv";
     ov.innerHTML='<div class="ug-copybox" role="dialog" aria-modal="true" aria-label="'+esc(L("Share this verse"))+'"><p>'+esc(L("Share this verse"))+'</p><textarea readonly></textarea>'
-    +'<div class="ug-sharerow"><input readonly value="'+esc(link)+'" aria-label="'+esc(L("Copy link"))+'"><button type="button" class="ug-btn ghost" data-shcopy="text">'+L("Copy text")+'</button><button type="button" class="ug-btn ghost" data-shcopy="link">'+L("Copy link")+'</button></div>'
+    +'<div class="ug-sharerow"><input readonly value="'+esc(link)+'" aria-label="'+esc(L("Copy link"))+'"><button type="button" class="ug-btn ghost" data-shcopy="text">'+L("Copy text")+'</button><button type="button" class="ug-btn ghost" data-shcopy="link">'+L("Copy link")+'</button><a class="ug-btn ghost" target="_blank" rel="noopener" href="https://wa.me/?text='+encodeURIComponent(txt+"\n"+link)+'">'+L("Share on WhatsApp")+'</a></div>'
     +'<div class="ug-copyrow"><button type="button" class="ug-btn" data-copyclose>'+L("Close")+'</button></div></div>';
     ov.querySelector("textarea").value=txt;
     document.body.appendChild(ov);
