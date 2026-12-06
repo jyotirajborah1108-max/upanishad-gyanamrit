@@ -4,8 +4,8 @@ Study platform for the thirteen principal Upanishads (see `scratch/CURRENT_TASK.
 
 ## Layout
 - `main.pjs` — `$meta` only (title, description, tags).
-- `index.html` — SPA shell: header/nav (Home Library Basics Concepts Pathways **14 Days** Kripalu Glossary About)/search, `#ugApp`, footer.
-- `src/app.js` — hash router, verse renderer, search, glossary filter, reading tools. **Kripalu tab (`#/kripalu`, `#/kripalu/<article>`, `#/kripalu/verse/<upa>/<vid>`) holds ALL Kripalu-Ji/Devi-Ji–specific material; `#/purpose` and `#/bhakti` redirect there. Study pages (verses, concepts) link out to it — zero inline devotional layers.** Verse pages use a sticky side panel (desktop) / slide-in drawer (mobile) grouped by chapter — Khanda/Valli/Adhyaya/Prapathaka/Praśna with verse counts, first group open, rest expandable — with click-highlight and scroll-spy (IO + scroll fallback) that auto-opens the active group (buttons, not href="#" — the engine hijacks bare-hash anchor clicks; smooth-scroll with auto fallback).
+- `index.html` — SPA shell: header/nav (Home Library Basics Concepts Pathways **14 Days** Shri Maharajji Glossary About)/search, `#ugApp`, footer.
+- `src/app.js` — hash router, verse renderer, search, glossary filter, reading tools. **Shri Maharajji tab (`#/kripalu`, `#/kripalu/<article>`, `#/kripalu/verse/<upa>/<vid>`) holds ALL Shri Maharajji/Devi-Ji–specific material; `#/purpose` and `#/bhakti` redirect there. Study pages (verses, concepts) link out to it — zero inline devotional layers.** Verse pages use a sticky side panel (desktop) / slide-in drawer (mobile) grouped by chapter — Khanda/Valli/Adhyaya/Prapathaka/Praśna with verse counts, first group open, rest expandable — with click-highlight and scroll-spy (IO + scroll fallback) that auto-opens the active group (buttons, not href="#" — the engine hijacks bare-hash anchor clicks; smooth-scroll with auto fallback).
 - `src/styles.css` — theme.
 - `src/app.js` — hash router (`#/...`), verse renderer, search, glossary filter, reading tools. Imports content files as side-effect modules.
 - `src/data/*.json` — preserved Sanskrit + IAST for all 13 texts (~1,500 verses), extracted verbatim from the audited site repo.
@@ -19,7 +19,7 @@ Study platform for the thirteen principal Upanishads (see `scratch/CURRENT_TASK.
 - 14-days content is discourse material by Raseshwari Devi Ji: kept as its own clearly-attributed section (AI-distillation disclaimer preserved on `#/days`); verse translations stay free of devotional layers per editorial rules.
 
 ## Editorial rules (enforced in UI)
-Shruti / Transliteration / Translation / Explanation / Traditional readings / Devotional reflection (Kripalu tradition) are separate labelled layers. Kripalu material is paraphrase with verification notices — never quotation, never merged into translation. Missing translations labelled "in progress", never machine-filled.
+Shruti / Transliteration / Translation / Explanation / Traditional readings / Devotional reflection (Shri Maharajji tradition) are separate labelled layers. Shri Maharajji material is paraphrase with verification notices — never quotation, never merged into translation. Missing translations labelled "in progress", never machine-filled.
 
 ## Test
 After edits: `page_refresh`, then exercise `#/`, `#/upanishad/isha`, `#/concept/atman`, `#/purpose`, `#/days`, `#/days/day-1`, `#/days/transcripts/1` (V1 tab, search राधे), search "bliss", phone + desktop viewports.

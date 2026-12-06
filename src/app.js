@@ -1,13 +1,46 @@
+import { ugLang, ugSetLang, L, LP, ugApplyStatic, ugTranslateDOM, hiNum, hiRef, ugTranslateDigits } from "./content-i18n.js";
 import "./content-trans1.js";
 import "./content-trans2.js";
 import "./content-trans3.js";
 import "./content-concepts.js";
 import "./content-guides.js";
 import "./content-days.js";
+import "./i18n-chrome.js";
+import "./content-hi-a.js";
+import "./content-hi-b.js";
+import "./content-hi-c.js";
 
-const T = () => Object.assign({}, window.UG_T1 || {}, window.UG_T2 || {}, window.UG_T3 || {});
-const CONCEPTS = () => window.UG_CONCEPTS || [];
-const GLOSS_EXTRA = () => window.UG_GLOSS_EXTRA || [];
+const T = () => {
+  const base = Object.assign({}, window.UG_T1 || {}, window.UG_T2 || {}, window.UG_T3 || {});
+  if(ugLang()!=='hi') return base;
+  const H = window.UG_TH || {}, out = {};
+  for(const k of Object.keys(base)) out[k] = Object.assign({}, base[k], H[k]);
+  return out;
+};
+const CONCEPTS = () => (ugLang()==='hi'&&window.UG_CONCEPTS_HI)||window.UG_CONCEPTS || [];
+const BASICS = () => (ugLang()==='hi'&&window.UG_BASICS_HI)||window.UG_BASICS || [];
+const PURPOSE = () => (ugLang()==='hi'&&window.UG_PURPOSE_HI)||window.UG_PURPOSE || [];
+const BHAKTI = () => (ugLang()==='hi'&&window.UG_BHAKTI_HI)||window.UG_BHAKTI || [];
+const PATHWAYS = () => (ugLang()==='hi'&&window.UG_PATHWAYS_HI)||window.UG_PATHWAYS || [];
+const MAHAVAKYAS = () => (ugLang()==='hi'&&window.UG_MAHAVAKYAS_HI)||window.UG_MAHAVAKYAS || [];
+const ABOUTD = () => (ugLang()==='hi'&&window.UG_ABOUT_HI)||window.UG_ABOUT || {};
+const GLOSSEXTRA = () => (ugLang()==='hi'&&window.UG_GLOSS_EXTRA_HI)||window.UG_GLOSS_EXTRA || [];
+const SUMMARIES = () => (ugLang()==='hi'&&window.UG_SUMMARIES_HI)||window.UG_SUMMARIES || {};
+const DIAGRAMS = () => (ugLang()==='hi'&&window.UG_DIAGRAMS_HI)||window.UG_DIAGRAMS || {};
+const UPAM = () => {
+  if(ugLang()==='hi' && window.UG_UPA_META_HI_MAP){
+    const M = window.UG_UPA_META_HI_MAP;
+    return UPA_META.map(u=>{
+      const o = Object.assign({}, u, M[u.id]||{});
+      if(!M[u.id] || !M[u.id].name) o.name = u.sa; // display name in Devanagari
+      return o;
+    });
+  }
+  return UPA_META;
+};
+let UPA_BY_ID = {};
+function refreshUpaById(){ UPA_BY_ID = Object.fromEntries(UPAM().map(u=>[u.id,u])); }
+const GLOSS_EXTRA = () => (ugLang()==='hi'&&window.UG_GLOSS_EXTRA_HI)||window.UG_GLOSS_EXTRA || [];
 const App = document.getElementById("ugApp");
 
 /* routing: clean History-API URLs when standalone (own hosting),
@@ -33,7 +66,7 @@ function navReplace(path){
 }
 
 const UPA_META = [
-{id:"isha", name:"Isha", sa:"ईश", iast:"Īśa", veda:"Shukla Yajurveda", form:"18 mantras · one chapter", len:"18", q:"How to live in the world without being possessed by it", intro:"The shortest principal Upanishad and the tradition's first text. Vision and action held together: the world pervaded by the Lord, acts offered without clinging, prayer at the end."},
+{id:"isha", name:"Isha", sa:"ईश", iast:"Īśa", veda:"Shukla Yajurveda", form:"18 mantras · one chapter", len:"18", q:"How to live in the world without being possessed by it", intro:"Also called the Īśāvāsya, after its opening words. The shortest principal Upanishad and the tradition's first text. Vision and action held together: the world pervaded by the Lord, acts offered without clinging, prayer at the end."},
 {id:"kena", name:"Kena", sa:"केन", iast:"Kena", veda:"Samaveda", form:"4 khandas · 35 mantras", len:"35", q:"By whom are the senses empowered?", intro:"The question of the empowerer: the faculty of faculties, the gods humbled, Uma reveals. Philosophy then myth then method."},
 {id:"katha", name:"Katha", sa:"कठ", iast:"Kaṭha", veda:"Krishna Yajurveda", form:"2 adhyayas · 6 vallis · 119 mantras", len:"119", q:"What survives death — and what is worth refusing heavens for?", intro:"Nachiketa, given to Death, refuses kingdoms for one answer. The most human Upanishad: chariot, razor's edge, the inward turn."},
 {id:"prashna", name:"Prashna", sa:"प्रश्न", iast:"Praśna", veda:"Atharvaveda", form:"6 questions · 67 mantras", len:"67", q:"Six seekers, six answers: what holds life together?", intro:"Catechism-like and systematic: creation's pairs, prana, states of the self, Om, the sixteen-part person. Read after Kena."},
@@ -47,7 +80,6 @@ const UPA_META = [
 {id:"kaushitaki", name:"Kaushitaki", sa:"कौषीतकि", iast:"Kauṣītaki", veda:"Rigveda", form:"4 adhyayas · 49 mantras", len:"49", q:"What is prana — and what happens at departure?", intro:"Ascent of the knower, prana as Brahman, Indra to Pratardana, Ajatashatru and the sleeping man. Prana-vidya's great source."},
 {id:"maitri", name:"Maitri", sa:"मैत्री", iast:"Maitrī", veda:"Krishna Yajurveda", form:"7 prapathakas · 99 mantras", len:"99", q:"What remains when the body disgusts the king?", intro:"King Brihadratha's disgust, the self in the heart, breath-control and early yoga, time, Om. Latest of the thirteen; bridge to later yoga."}
 ];
-const UPA_BY_ID = Object.fromEntries(UPA_META.map(u=>[u.id,u]));
 
 const dataCache = {};
 async function getUpa(id){
@@ -58,31 +90,41 @@ async function getUpa(id){
 }
 
 function esc(s){ return String(s==null?"":s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
+// Verse mantra text: one pada per line — breaks fall after each danda (। / ॥,
+// | / || in IAST), never mid-phrase. Data newlines are source-formatting
+// artefacts, so the text is reflowed from scratch.
+function br(t, iast){
+  let s = esc(t).replace(/\s+/g," ").trim();
+  if(iast) s = s.replace(/(\|\||\|)\s*/g,"$1<br>");
+  else s = s.replace(/(॥|।)\s*/g,"$1<br>");
+  return s.replace(/(?:<br>)+$/,"");
+}
+function saDeva(u){ if(ugLang()==='hi' && u.name===u.sa) return ""; return '<div class="ug-deva">'+esc(u.sa)+'</div>'; }
 function crumbs(items){
-  return '<div class="ug-crumbs">'+items.map((it,i)=> i<items.length-1 ? '<a href="'+it[1]+'">'+esc(it[0])+'</a><span> / </span>' : '<span>'+esc(it[0])+'</span>').join("")+'</div>';
+  return '<div class="ug-crumbs">'+items.map((it,i)=> i<items.length-1 ? '<a href="'+it[1]+'">'+esc(L(it[0]))+'</a><span> / </span>' : '<span>'+esc(L(it[0]))+'</span>').join("")+'</div>';
 }
 function badgeRow(has){ 
-  const b=['<span class="ug-badge shruti">Shruti</span>','<span class="ug-badge">IAST</span>'];
-  if(has.en) b.push('<span class="ug-badge trans">Translation</span>');
-  if(has.expl) b.push('<span class="ug-badge">Explanation</span>');
-  if(has.trad) b.push('<span class="ug-badge">Traditional readings</span>');
-  if(has.bhakti) b.push('<span class="ug-badge">Kripalu perspective →</span>');
+  const b=['<span class="ug-badge shruti">'+L('Shruti')+'</span>','<span class="ug-badge">IAST</span>'];
+  if(has.en) b.push('<span class="ug-badge trans">'+L('Translation')+'</span>');
+  if(has.expl) b.push('<span class="ug-badge">'+L('Explanation')+'</span>');
+  if(has.trad) b.push('<span class="ug-badge">'+L('Traditional readings')+'</span>');
+  if(has.bhakti) b.push('<span class="ug-badge">'+L('Shri Maharajji perspective →')+'</span>');
   return '<div class="ug-badges">'+b.join("")+'</div>';
 }
 function verseCard(upaId, v, tr){
-  const deva = esc(v.deva).replace(/\n/g,"<br>");
-  const iast = esc(v.iast).replace(/\n/g,"<br>");
-  let inner = '<div class="ug-verse-no">'+esc(v.no)+' · '+esc(upaId)+' <span class="ug-kicker">'+esc(v.id)+'</span></div>'
+  const deva = br(v.deva);
+  const iast = br(v.iast, true);
+  let inner = '<div class="ug-verse-no">'+esc(LP(v.no))+' · '+esc(upaId)+' <span class="ug-kicker">'+esc(hiRef(v.id))+'</span></div>'
     + '<div class="ug-deva" lang="sa">'+deva+'</div>'
     + '<div class="ug-iast">'+iast+'</div>' + badgeRow(tr||{});
-  if(tr && tr.en) inner += '<div class="ug-layer translation"><h4>Translation — study rendering</h4><p>'+esc(tr.en)+'</p></div>';
-  if(tr && tr.expl) inner += '<div class="ug-layer explanation"><h4>Explanation</h4><p>'+esc(tr.expl)+'</p></div>';
-  if(tr && tr.trad) inner += '<div class="ug-layer tradition"><h4>Traditional readings (named)</h4><p>'+esc(tr.trad)+'</p></div>';
-  if(tr && tr.bhakti) inner += '<div class="ug-kripalu-link"><a href="#/kripalu/verse/'+upaId+'/'+v.id+'">Kripalu perspective on this verse →</a></div>';
-  if(!tr || !tr.en) inner += '<div class="ug-layer missing">English rendering in progress for this verse. The Sanskrit + IAST above are complete and citable; read with the chapter summary and a teacher. Machine translation is deliberately not substituted.</div>';
+  if(tr && tr.en) inner += '<div class="ug-layer translation"><h4>'+L('Translation — study rendering')+'</h4><p>'+esc(tr.en)+'</p></div>';
+  if(tr && tr.expl) inner += '<div class="ug-layer explanation"><h4>'+L('Explanation')+'</h4><p>'+esc(tr.expl)+'</p></div>';
+  if(tr && tr.trad) inner += '<div class="ug-layer tradition"><h4>'+L('Traditional readings (named)')+'</h4><p>'+esc(tr.trad)+'</p></div>';
+
+  if(!tr || !tr.en) inner += '<div class="ug-layer missing">'+L('English rendering in progress for this verse. The Sanskrit + IAST above are complete and citable; read with the chapter summary and a teacher. Machine translation is deliberately not substituted.')+'</div>';
   return '<article class="ug-verse" id="v-'+esc(v.id)+'">'+inner+'</article>';
 }
-function relLinks(list){ if(!list||!list.length) return ""; return '<div class="ug-related">'+list.map(l=>'<a href="'+l[1]+'">'+esc(l[0])+'</a>').join("")+'</div>'; }
+function relLinks(list){ if(!list||!list.length) return ""; return '<div class="ug-related">'+list.map(l=>'<a href="'+l[1]+'">'+esc(L(l[0]))+'</a>').join("")+'</div>'; }
 function setNav(route){
   document.querySelectorAll(".ug-nav a").forEach(a=>a.classList.toggle("on", a.getAttribute("data-nav")===route));
 }
@@ -91,47 +133,46 @@ function setNav(route){
 function pHome(){
   setNav("home");
   const routes = [
-    ["Shortest · 20 min","The Isha Upanishad","Eighteen mantras, one sitting. The traditional first text — vision, action, prayer.","#/upanishad/isha","Read all 18 mantras"],
-    ["Best story · one evening","The Katha Upanishad","A boy refuses kingdoms from Death for one answer. The most human text.","#/upanishad/katha","Read the Katha"],
-    ["Densest · 12 verses","The Mandukya","Om and the four states of consciousness. Short enough to memorise, deep enough for a year.","#/upanishad/mandukya","Read all 12"],
-    ["Devotion","The Shvetashvatara","Where the absolute is addressed as God — grace, yoga, guru-bhakti.","#/upanishad/svetasvatara","Read Shvetashvatara"]
+    [L("Shortest · 20 min"),L("The Isha Upanishad"),L("Eighteen mantras, one sitting. The traditional first text — vision, action, prayer."),"#/upanishad/isha",L("Read all 18 mantras")],
+    [L("Best story · one evening"),L("The Katha Upanishad"),L("A boy refuses kingdoms from Death for one answer. The most human text."),"#/upanishad/katha",L("Read the Katha")],
+    [L("Densest · 12 verses"),L("The Mandukya"),L("Om and the four states of consciousness. Short enough to memorise, deep enough for a year."),"#/upanishad/mandukya",L("Read all 12")],
+    [L("Devotion"),L("The Shvetashvatara"),L("Where the absolute is addressed as God — grace, yoga, guru-bhakti."),"#/upanishad/svetasvatara",L("Read Shvetashvatara")]
   ].map(r=>'<a class="ug-card route" href="'+r[3]+'"><span class="ug-route-k">'+esc(r[0])+'</span><h3>'+esc(r[1])+'</h3><p>'+esc(r[2])+'</p><span class="ug-route-go">'+esc(r[4])+' →</span></a>').join("");
-  const lib = UPA_META.map(u=>'<tr><td><a href="#/upanishad/'+u.id+'">'+esc(u.name)+'</a></td><td>'+esc(u.veda)+'</td><td>'+esc(u.form)+'</td><td>'+esc(u.q)+'</td></tr>').join("");
-  const mvs = (window.UG_MAHAVAKYAS||[]).map(m=>'<a class="ug-card" href="#/mahavakyas"><div class="ug-deva">'+esc(m.sa)+'</div><div class="ug-iast">'+esc(m.iast)+'</div><p><b>'+esc(m.en)+'</b><br><span class="ug-kicker">'+esc(m.src)+'</span></p></a>').join("");
+  const lib = UPAM().map(u=>'<tr><td><a href="#/upanishad/'+u.id+'">'+esc(u.name)+'</a></td><td>'+esc(u.veda)+'</td><td>'+esc(u.form)+'</td><td>'+esc(u.q)+'</td></tr>').join("");
+  const mvs = MAHAVAKYAS().map(m=>'<a class="ug-card" href="#/mahavakyas"><div class="ug-deva">'+esc(m.sa)+'</div><div class="ug-iast">'+esc(m.iast)+'</div><p><b>'+esc(m.en)+'</b><br><span class="ug-kicker">'+esc(m.src)+'</span></p></a>').join("");
   return crumbs([["Home","#/"]])
-  +'<div class="ug-eyebrow">The principal Upanishads · study edition</div><div class="ug-hero"><h1>The Upanishads, verse by verse — and what they are for</h1>'
+  +'<div class="ug-eyebrow">'+L('The principal Upanishads · study edition')+'</div><div class="ug-hero"><h1>'+L('The Upanishads, verse by verse — and what they are for')+'</h1>'
   +'<p class="ug-lead">Thirteen Sanskrit teachings that close the Vedas. Read them here in Devanagari with IAST transliteration, accurate English renderings, and explanations that keep <b>shruti, translation, interpretation and devotion</b> strictly separate.</p>'
   +'<p class="ug-standfirst">These are not one book. They are thirteen separate teachings — one eighteen verses, another longer than the Gospel of Mark — held together by one question: what is the self, and what underlies the world? And a second, deeper one this site follows to its end: what is human life <i>for</i>?</p>'
-  +'<div class="ug-answer"><p class="ug-answer-label">The larger aim</p><p>In the teaching of Shri Kripalu Ji Maharaj, the goal is <b>Bhagwat Prapti</b> — God-realisation in this very human life. This site is the study companion to that aim: full Upanishadic education (texts, concepts, pathways) whose devotional perspective is always labelled as such. See <a href="#/kripalu">Kripalu: purpose of human life</a> and <a href="#/about">editorial method</a>.</p></div>'
-  +'<div class="ug-grid2"><a class="ug-btn" href="#/upanishad/isha">Start with Isha · 18 mantras</a><a class="ug-btn ghost" href="#/pathways">Choose a learning pathway</a></div></div>'
-  +'<h2>Where to begin</h2><div class="ug-grid2">'+routes+'</div>'
-  +'<h2>The thirteen principal Upanishads</h2><p>Tradition counts 108 Upanishads. Thirteen are <i>mukhya</i> (principal) — oldest, longest, most debated. Sanskrit + IAST are published for all; English renderings are complete for the short texts and key-verse for the long ones (status shown on each page).</p><div class="ug-table-scroll"><table class="ug-table"><thead><tr><th>Upanishad</th><th>Veda</th><th>Form</th><th>Central question</th></tr></thead><tbody>'+lib+'</tbody></table></div>'
-  +'<h2>The four great sayings</h2><div class="ug-grid2">'+mvs+'</div>'
-  +'<h2>Fourteen evenings of discourse</h2><div class="ug-grid2"><a class="ug-card route" href="#/days"><span class="ug-route-k">Janjgir · 25 Sept – 8 Oct 2026</span><h3>14 Days of Upanishad Gyanamrit</h3><p>Raseshwari Devi Ji unfolds the Upanishads as a living path — human birth, surrender to the Guru, selfless love of Shri Krishna — with day-by-day conclusions, diagrams and full Hindi transcripts.</p><span class="ug-route-go">Enter the 14 days →</span></a><a class="ug-card route" href="#/days/transcripts/1"><span class="ug-route-k">35+ hours · Hindi, searchable</span><h3>Full transcripts of every discourse</h3><p>Verbatim transcripts with section filters and in-text search — plus a lightly formatted reading version with pictures.</p><span class="ug-route-go">Read transcripts →</span></a></div>'
-  +'<h2>Three doors into depth</h2><div class="ug-grid3">'
+  +'<div class="ug-answer"><p class="ug-answer-label">'+L('The larger aim')+'</p><p>In the teaching of Shri Maharajji, the goal is <b>Bhagwat Prapti</b> — God-realisation in this very human life. This site is the study companion to that aim: full Upanishadic education (texts, concepts, pathways) whose devotional perspective is always labelled as such. See <a href="#/about">editorial method</a>.</p></div>'
+  +'<div class="ug-grid2"><a class="ug-btn" href="#/upanishad/isha">'+L('Start with Isha · 18 mantras')+'</a><a class="ug-btn ghost" href="#/pathways">'+L('Choose a learning pathway')+'</a></div></div>'
+  +'<h2>'+L('Where to begin')+'</h2><div class="ug-grid2">'+routes+'</div>'
+  +'<h2>'+L('The thirteen principal Upanishads')+'</h2><p>Tradition counts 108 Upanishads. Thirteen are <i>mukhya</i> (principal) — oldest, longest, most debated. Sanskrit + IAST are published for all; English renderings are complete for the short texts and key-verse for the long ones (status shown on each page).</p><div class="ug-table-scroll"><table class="ug-table"><thead><tr><th>'+L('Upanishad')+'</th><th>'+L('Veda')+'</th><th>'+L('Form')+'</th><th>'+L('Central question')+'</th></tr></thead><tbody>'+lib+'</tbody></table></div>'
+  +'<h2>'+L('The four great sayings')+'</h2><div class="ug-grid2">'+mvs+'</div>'
+  +'<h2>'+L('Fourteen evenings of discourse')+'</h2><div class="ug-grid2"><a class="ug-card route" href="#/days"><span class="ug-route-k">Janjgir · 25 Sept – 8 Oct 2026</span><h3>'+L('14 Days of Upanishad Gyanamrit')+'</h3><p>'+L('Raseshwari Devi Ji unfolds the Upanishads as a living path — human birth, surrender to the Guru, selfless love of Shri Krishna — with day-by-day conclusions, diagrams and full Hindi transcripts.')+'</p><span class="ug-route-go">'+L('Enter the 14 days →')+'</span></a><a class="ug-card route" href="#/days/transcripts/1"><span class="ug-route-k">35+ hours · Hindi, searchable</span><h3>'+L('Full transcripts of every discourse')+'</h3><p>'+L('Verbatim transcripts with section filters and in-text search — plus a lightly formatted reading version with pictures.')+'</p><span class="ug-route-go">'+L('Read transcripts →')+'</span></a></div>'
+  +'<h2>'+L('Three doors into depth')+'</h2><div class="ug-grid3">'
   +'<a class="ug-card route" href="#/concepts"><span class="ug-route-k">16 concepts</span><h3>Atman · Brahman · Maya · Turiya…</h3><p>Each with sources, named interpretations, and devotional reflection kept separate.</p></a>'
-  +'<a class="ug-card route" href="#/kripalu"><span class="ug-route-k">Purpose</span><h3>Why human birth? What is bliss?</h3><p>Seven articles on the ultimate purpose — shruti continuities first, devotional specification second.</p></a>'
   +'<a class="ug-card route" href="#/glossary"><span class="ug-route-k">Reference</span><h3>Searchable glossary + search</h3><p>Every term, every translated verse, every concept — searchable from the header.</p></a></div>'
-  +'<div class="ug-answer"><p class="ug-answer-label">How to read a mantra here</p><p><b>1.</b> Read the transliteration aloud. <b>2.</b> Restate the claim in your own words. <b>3.</b> Find the question it answers. <b>4.</b> Leave it a day. Then hear → reflect → meditate (Brihadaranyaka 2.4.5). Read alongside a teacher (Mundaka 1.2.12). The <a href="#/plan">development plan &amp; audit</a> shows what exists, what was added, and what is still in progress.</p></div>';
+  +'<div class="ug-answer"><p class="ug-answer-label">'+L('How to read a mantra here')+'</p><p><b>1.</b> Read the transliteration aloud. <b>2.</b> Restate the claim in your own words. <b>3.</b> Find the question it answers. <b>4.</b> Leave it a day. Then hear → reflect → meditate (Brihadaranyaka 2.4.5). Read alongside a teacher (Mundaka 1.2.12). The <a href="#/plan">development plan &amp; audit</a> shows what exists, what was added, and what is still in progress.</p></div>';
 }
 function pLibrary(){
   setNav("library");
   return crumbs([["Home","#/"],["Library","#/library"]])
-  +'<div class="ug-eyebrow">Library</div><h1>The Upanishads Library</h1>'
+  +'<div class="ug-eyebrow">Library</div><h1>'+L('The Upanishads Library')+'</h1>'
   +'<p class="ug-lead">Thirteen principal texts. Preserved Sanskrit + IAST for all; translations complete for short texts, key-verse + summaries for long ones. No machine translation, ever.</p>'
-  +'<div class="ug-grid2">'+UPA_META.map(u=>'<a class="ug-card" href="#/upanishad/'+u.id+'"><span class="ug-route-k">'+esc(u.veda)+' · '+esc(u.form)+'</span><h3>'+esc(u.name)+' <span class="ug-iast">'+esc(u.iast)+'</span></h3><div class="ug-deva">'+esc(u.sa)+'</div><p>'+esc(u.intro)+'</p><p class="ug-kicker">Central question: '+esc(u.q)+'</p></a>').join("")+'</div>';
+  +'<div class="ug-grid2">'+UPAM().map(u=>'<a class="ug-card" href="#/upanishad/'+u.id+'"><span class="ug-route-k">'+esc(u.veda)+' · '+esc(u.form)+'</span><h3>'+esc(u.name)+' <span class="ug-iast">'+esc(u.iast)+'</span></h3>'+saDeva(u)+'<p>'+esc(u.intro)+'</p><p class="ug-kicker">Central question: '+esc(u.q)+'</p></a>').join("")+'</div>';
 }
 function railBtn(v){ return '<button class="ug-rail-link" data-scroll="v-'+esc(v.id)+'" data-verse-link="'+esc(v.id)+'">'+esc(v.no)+'</button>'; }
 const TAI_NAMES={1:"Śikṣā",2:"Brahmānanda",3:"Bhṛgu"};
 function railGroupLabel(id, key){
   const A=key.split(".");
-  if(id==="kena") return "Khaṇḍa "+A[0];
-  if(id==="katha") return "Adhyāya "+A[0]+" · Vallī "+A[1];
-  if(id==="mundaka") return "Muṇḍaka "+A[0]+" · Khaṇḍa "+A[1];
-  if(id==="prashna") return "Question "+A[0];
-  if(id==="taittiriya") return "Vallī "+A[0]+(TAI_NAMES[A[0]]?" · "+TAI_NAMES[A[0]]:"");
-  if(id==="maitri") return "Prapāṭhaka "+A[0];
-  return "Adhyāya "+A[0];
+  if(id==="kena") return L('Khaṇḍa')+" "+A[0];
+  if(id==="katha") return L('Adhyāya')+" "+A[0]+" · "+L('Vallī')+" "+A[1];
+  if(id==="mundaka") return L('Muṇḍaka')+" "+A[0]+" · "+L('Khaṇḍa')+" "+A[1];
+  if(id==="prashna") return L('Question')+" "+A[0];
+  if(id==="taittiriya") return L('Vallī')+" "+A[0]+(TAI_NAMES[A[0]]?" · "+TAI_NAMES[A[0]]:"");
+  if(id==="maitri") return L('Prapāṭhaka')+" "+A[0];
+  return L('Adhyāya')+" "+A[0];
 }
 function railGroups(id, verses){
   const segs=v=>v.id.replace(/^mantra-/,"").split(".");
@@ -145,13 +186,13 @@ function railGroups(id, verses){
 async function pUpanishad(id){
   setNav("library");
   const meta = UPA_BY_ID[id];
-  if(!meta) return "<h1>Not found</h1><p>No such Upanishad. <a href='#/library'>Back to library</a>.</p>";
+  if(!meta) return '<h1>'+L("Not found")+'</h1><p>'+L("No such Upanishad.")+' <a href="#/library">'+L("Back to library")+'</a>.</p>';
   const data = await getUpa(id);
   const tr = (T()[id]||{});
   const nTr = Object.keys(tr).length;
   const total = data.verses.length;
-  const status = nTr>=total ? "Full translation + explanation" : (nTr>0 ? nTr+" key verses translated · full translation in progress" : "Sanskrit + IAST · translation in progress");
-  const sum = (window.UG_SUMMARIES||{})[id] || "";
+  const status = nTr>=total ? L("Full translation + explanation") : (nTr>0 ? LP(nTr+" key verses translated · full translation in progress") : L("Sanskrit + IAST · translation in progress"));
+  const sum = SUMMARIES()[id] || "";
   const groups = railGroups(id, data.verses);
   const rail = groups
     ? groups.map((gr,i)=>'<details class="ug-rail-group"'+(i===0?" open":"")+ '><summary>'+esc(railGroupLabel(id,gr.key))+' <span class="ug-kicker">'+gr.verses.length+'</span></summary>'+gr.verses.map(railBtn).join("")+'</details>').join("")
@@ -159,22 +200,22 @@ async function pUpanishad(id){
   const verses = data.verses.map(v=>verseCard(id, v, tr[v.id])).join("");
   const rel = relatedForUpa(id);
   return crumbs([["Home","#/"],["Library","#/library"],[meta.name+" Upanishad","#/upanishad/"+id]])
-  +'<div class="ug-eyebrow">One of the 13 principal Upanishads · '+esc(meta.veda)+'</div>'
-  +'<h1>'+esc(meta.name)+' Upanishad <span class="ug-iast">· '+esc(meta.iast)+'</span></h1><div class="ug-deva">'+esc(meta.sa)+'</div>'
+  +'<div class="ug-eyebrow">'+L('One of the 13 principal Upanishads · ')+esc(meta.veda)+'</div>'
+  +'<h1>'+esc(LP(meta.name+' Upanishad'))+' <span class="ug-iast">· '+esc(meta.iast)+'</span></h1>'+saDeva(meta)
   +'<p class="ug-lead">'+esc(meta.intro)+'</p>'
-  +'<div class="ug-chips"><span class="ug-chip"><b>'+esc(String(total))+'</b>&nbsp;mantras here</span><span class="ug-chip">'+esc(meta.veda)+'</span><span class="ug-chip">'+esc(status)+'</span></div>'
-  +(sum?'<div class="ug-answer"><p class="ug-answer-label">Reading guide</p><p>'+esc(sum)+'</p></div>':"")
-  +'<div class="ug-tools"><span>Display:</span><button data-view="all">All layers</button><button data-view="sa">Sanskrit only</button><button data-view="satr">Sanskrit + translation</button><span style="margin-left:8px">Text size:</span><button data-font="dec">A−</button><button data-font="inc">A+</button></div>'
+  +'<div class="ug-chips"><span class="ug-chip"><b>'+esc(String(total))+'</b>&nbsp;'+L('mantras here')+'</span><span class="ug-chip">'+esc(meta.veda)+'</span><span class="ug-chip">'+esc(status)+'</span></div>'
+  +(sum?'<div class="ug-answer"><p class="ug-answer-label">'+L('Reading guide')+'</p><p>'+esc(sum)+'</p></div>':"")
+  +'<div class="ug-tools"><span>'+L('Display:')+'</span><button data-view="all">'+L('All layers')+'</button><button data-view="sa">'+L('Sanskrit only')+'</button><button data-view="satr">'+L('Sanskrit + translation')+'</button><span style="margin-left:8px">'+L('Text size:')+'</span><button data-font="dec">A−</button><button data-font="inc">A+</button></div>'
   +'<button class="ug-rail-toggle" data-rail-toggle>☰ Verses · '+total+'</button>'
   +'<div class="ug-reader"><aside class="ug-verse-rail" aria-label="Verse navigation"><div class="ug-rail-h">Verses · '+total+'</div>'+rail+'</aside>'
-  +'<div class="ug-reader-main"><h2>The verses</h2>'+verses
-  +'<div class="ug-verse-nav"><a class="ug-btn ghost" href="#/library">← Library</a><a class="ug-btn" href="#/pathways">Continue in a pathway →</a></div>'
-  +'<h2>Related</h2>'+relLinks(rel)+'</div></div>';
+  +'<div class="ug-reader-main"><h2>'+L('The verses')+'</h2>'+verses
+  +'<div class="ug-verse-nav"><a class="ug-btn ghost" href="#/library">← Library</a><a class="ug-btn" href="#/pathways">'+L('Continue in a pathway →')+'</a></div>'
+  +'<h2>'+L('Related')+'</h2>'+relLinks(rel)+'</div></div>';
 }
 function relatedForUpa(id){
   const map = {
-    isha:[["Isha 1 · pervaded by the Lord","#/concept/brahman"],["Action without binding","#/concept/karma"],["Purpose of life","#/kripalu/ultimate-purpose"],["Karmayog Bhakti","#/kripalu/karmayog-sanyas"]],
-    kena:[["Consciousness","#/concept/consciousness"],["Guru reveals (Uma)","#/concept/guru-tattva"],["Purpose: here or loss","#/kripalu/why-now"]],
+    isha:[["Isha 1 · pervaded by the Lord","#/concept/brahman"],["Action without binding","#/concept/karma"]],
+    kena:[["Consciousness","#/concept/consciousness"],["Guru reveals (Uma)","#/concept/guru-tattva"]],
     katha:[["Atman","#/concept/atman"],["Moksha","#/concept/moksha"],["Beginner pathway","#/pathways"]],
     mundaka:[["Vidya (two knowledges)","#/concept/vidya"],["Grace","#/concept/moksha"]],
     mandukya:[["Turiya","#/concept/turiya"],["AUM","#/concept/aum"],["Consciousness pathway","#/pathways"]],
@@ -182,7 +223,7 @@ function relatedForUpa(id){
     aitareya:[["Consciousness is Brahman","#/mahavakyas"]],
     chandogya:[["Tat Tvam Asi","#/mahavakyas"],["Brahman","#/concept/brahman"]],
     brihadaranyaka:[["Aham Brahmasmi","#/mahavakyas"],["Atman","#/concept/atman"]],
-    svetasvatara:[["Bhagwan","#/concept/bhagwan"],["Guru-bhakti","#/concept/guru-tattva"],["Kripalu: devotion","#/kripalu/guru-bhakti"]],
+    svetasvatara:[["Bhagwan","#/concept/bhagwan"],["Guru-bhakti","#/concept/guru-tattva"]],
     prashna:[["Prana / Koshas","#/concept/pancha-kosha"]],
     kaushitaki:[["Prana-vidya","#/concept/pancha-kosha"]],
     maitri:[["Advanced pathway","#/pathways"]]
@@ -191,35 +232,35 @@ function relatedForUpa(id){
 }
 function pBasics(){
   setNav("basics");
-  const items = (window.UG_BASICS||[]).map(b=>'<div class="ug-card" id="b-'+b.slug+'"><h3>'+esc(b.q)+'</h3>'+b.a+'</div>').join("");
-  return crumbs([["Home","#/"],["Understanding","#/basics"]])+'<div class="ug-eyebrow">Understanding the Upanishads</div><h1>First questions, answered straight</h1><p class="ug-lead">Nine answers for the sincere beginner — no Sanskrit assumed, no depth sacrificed.</p>'+items;
+  const items = BASICS().map(b=>'<div class="ug-card" id="b-'+b.slug+'"><h3>'+esc(b.q)+'</h3>'+b.a+'</div>').join("");
+  return crumbs([["Home","#/"],["Understanding","#/basics"]])+'<div class="ug-eyebrow">Understanding the Upanishads</div><h1>'+L('First questions, answered straight')+'</h1><p class="ug-lead">Nine answers for the sincere beginner — no Sanskrit assumed, no depth sacrificed.</p>'+items;
 }
 function pConcepts(){
   setNav("concepts");
-  return crumbs([["Home","#/"],["Concepts","#/concepts"]])+'<div class="ug-eyebrow">Philosophical concepts · 16 hubs</div><h1>One idea at a time, with sources</h1><p class="ug-lead">Each page: definition, Upanishadic evidence, named traditional interpretations, and separately-labelled devotional reflection. Related verses included.</p><div class="ug-grid2">'+CONCEPTS().map(c=>'<a class="ug-card" href="#/concept/'+c.slug+'"><span class="ug-route-k">'+esc(c.iast)+'</span><h3>'+esc(c.title)+'</h3><div class="ug-deva">'+esc(c.sa)+'</div><p>'+esc(c.def)+'</p></a>').join("")+'</div>';
+  return crumbs([["Home","#/"],["Concepts","#/concepts"]])+'<div class="ug-eyebrow">'+L('Philosophical concepts · 16 hubs')+'</div><h1>'+L('One idea at a time, with sources')+'</h1><p class="ug-lead">Each page: definition, Upanishadic evidence, named traditional interpretations, and separately-labelled devotional reflection. Related verses included.</p><div class="ug-grid2">'+CONCEPTS().map(c=>'<a class="ug-card" href="#/concept/'+c.slug+'"><span class="ug-route-k">'+esc(c.iast)+'</span><h3>'+esc(c.title)+'</h3><div class="ug-deva">'+esc(c.sa)+'</div><p>'+esc(c.def)+'</p></a>').join("")+'</div>';
 }
 function pConcept(slug){
   setNav("concepts");
   const c = CONCEPTS().find(x=>x.slug===slug);
-  if(!c) return "<h1>Not found</h1>";
-  const verses = (c.verses||[]).map(v=>{const tr=(T()[v[0]]||{})[v[1]];return '<div class="ug-card"><b><a href="#/upanishad/'+v[0]+'">'+esc(UPA_BY_ID[v[0]]?UPA_BY_ID[v[0]].name:v[0])+' · '+esc(v[1])+'</a></b>'+(tr&&tr.en?'<p>'+esc(tr.en)+'</p>':'<p class="ug-kicker">Sanskrit + IAST on the text page; translation in progress.</p>')+'</div>';}).join("");
+  if(!c) return '<h1>'+L("Not found")+'</h1>';
+  const verses = (c.verses||[]).map(v=>{const tr=(T()[v[0]]||{})[v[1]];return '<div class="ug-card"><b><a href="#/upanishad/'+v[0]+'">'+esc(UPA_BY_ID[v[0]]?UPA_BY_ID[v[0]].name:v[0])+' · '+esc(hiRef(v[1]))+'</a></b>'+(tr&&tr.en?'<p>'+esc(tr.en)+'</p>':'<p class="ug-kicker">Sanskrit + IAST on the text page; translation in progress.</p>')+'</div>';}).join("");
   const rel = (c.related||[]).map(r=>{const t=CONCEPTS().find(x=>x.slug===r);return t?[""+t.title,"#/concept/"+t.slug]:null;}).filter(Boolean);
   return crumbs([["Home","#/"],["Concepts","#/concepts"],[c.title,"#/concept/"+c.slug]])
   +'<div class="ug-eyebrow">'+esc(c.iast)+' · '+esc(c.sa)+'</div><h1>'+esc(c.title)+'</h1><p class="ug-lead">'+esc(c.def)+'</p>'
   +'<div class="ug-card">'+c.body+'</div>'
-  +'<h2>Scripture references</h2><ul>'+c.sources.map(s=>'<li>'+esc(s)+'</li>').join("")+'</ul>'
-  +'<div class="ug-layer tradition"><h4>Traditional interpretations (named)</h4><p>'+esc(c.trad)+'</p></div>'
-  +kripaluBox(c.slug)
-  +(verses?'<h2>Key verses</h2><div class="ug-grid2">'+verses+'</div>':"")
-  +'<h2>Related</h2>'+relLinks(rel.concat([["Glossary","#/glossary"],["All concepts","#/concepts"]]))
+  +'<h2>'+L('Scripture references')+'</h2><ul>'+c.sources.map(s=>'<li>'+esc(s)+'</li>').join("")+'</ul>'
+  +'<div class="ug-layer tradition"><h4>'+L('Traditional interpretations (named)')+'</h4><p>'+esc(c.trad)+'</p></div>'
+
+  +(verses?'<h2>'+L('Key verses')+'</h2><div class="ug-grid2">'+verses+'</div>':"")
+  +'<h2>'+L('Related')+'</h2>'+relLinks(rel.concat([["Glossary","#/glossary"],["All concepts","#/concepts"]]))
   +'<p class="ug-kicker">Further: '+esc(c.further||"")+'</p>';
 }
-/* ---------- Kripalu section: separate tab for all Kripalu-Ji–specific material ---------- */
+/* ---------- Shri Maharajji section: separate tab for all Shri Maharajji–specific material ---------- */
 function kripaluFind(slug){
-  return (window.UG_PURPOSE||[]).concat(window.UG_BHAKTI||[]).find(x=>x.slug===slug);
+  return PURPOSE().concat(BHAKTI()).find(x=>x.slug===slug);
 }
 function kripaluGroup(slug){
-  return (window.UG_PURPOSE||[]).some(x=>x.slug===slug) ? "Purpose of human life" : "Scripture and Bhakti";
+  return PURPOSE().some(x=>x.slug===slug) ? "Purpose of human life" : "Scripture and Bhakti";
 }
 const CONCEPT_KRIPALU = {
 "atman":["ultimate-purpose"],"brahman":["ultimate-purpose"],
@@ -232,169 +273,170 @@ const CONCEPT_KRIPALU = {
 function kripaluBox(conceptSlug){
   const slugs = CONCEPT_KRIPALU[conceptSlug]||[];
   const links = slugs.map(s=>{const a=kripaluFind(s);return a?'<a href="#/kripalu/'+s+'">'+esc(a.title)+'</a>':"";}).filter(Boolean).join("");
-  return '<div class="ug-kripalu-link"><span class="ug-kicker">In the Kripalu section (separate tab): </span>'+(links||'<a href="#/kripalu">Open the Kripalu section →</a>')+'</div>';
+  return '<div class="ug-kripalu-link"><span class="ug-kicker">In the Shri Maharajji section (separate tab): </span>'+(links||'<a href="#/kripalu">Open the Shri Maharajji section →</a>')+'</div>';
 }
 function upaLinkForRef(ref){
   const rl=ref.toLowerCase();
-  for(const u of UPA_META){ if(rl.includes(u.name.toLowerCase())) return '<a href="#/upanishad/'+u.id+'">'+esc(ref)+'</a>'; }
-  if(rl.includes("brihad")||rl.includes("brhad")) return '<a href="#/upanishad/brihadaranyaka">'+esc(ref)+'</a>';
-  if(rl.includes("shvet")||rl.includes("svet")) return '<a href="#/upanishad/svetasvatara">'+esc(ref)+'</a>';
+  const HI_N = {isha:"ईश",kena:"केन",katha:"कठ",prashna:"प्रश्न",mundaka:"मुण्डक",mandukya:"माण्डूक्य",taittiriya:"तैत्तिरीय",aitareya:"ऐतरेय",chandogya:"छान्दोग्य",brihadaranyaka:"बृह",svetasvatara:"श्वेत",kaushitaki:"कौषीतकि",maitri:"मैत्री"};
+  for(const u of UPA_META){ if(rl.includes(u.name.toLowerCase())||(HI_N[u.id]&&rl.includes(HI_N[u.id]))) return '<a href="#/upanishad/'+u.id+'">'+esc(ref)+'</a>'; }
+  if(rl.includes("brihad")||rl.includes("brhad")||rl.includes("बृह")) return '<a href="#/upanishad/brihadaranyaka">'+esc(ref)+'</a>';
+  if(rl.includes("shvet")||rl.includes("svet")||rl.includes("श्वेत")) return '<a href="#/upanishad/svetasvatara">'+esc(ref)+'</a>';
   return esc(ref);
 }
 function pKripalu(){
   setNav("kripalu");
-  const keyTeachings=[["Nar Tanu · the rare human birth","human-birth"],["Guru Sang · the authentic Guru","guru-knowledge-realisation"],["Prem Pipasa · longing for God","ultimate-purpose"],["Bhagwat Prapti · the goal","what-is-bhagwat-prapti"],["Bhakti Yog · the path","knowledge-bhakti"],["Roopdhyan & Sankirtan · practice","scripture-practice"],["Karmayog & Karmasanyas · action","karmayog-sanyas"],["Kripa · divine grace","guru-bhakti"]];
-  const plist=(window.UG_PURPOSE||[]).map(p=>'<a class="ug-card route" href="#/kripalu/'+p.slug+'"><span class="ug-route-k">Purpose · Kripalu</span><h3>'+esc(p.title)+'</h3></a>').join("");
-  const blist=(window.UG_BHAKTI||[]).map(p=>'<a class="ug-card route" href="#/kripalu/'+p.slug+'"><span class="ug-route-k">Bhakti · Kripalu</span><h3>'+esc(p.title)+'</h3></a>').join("");
-  return crumbs([["Home","#/"],["Kripalu","#/kripalu"]])
-  +'<div class="ug-eyebrow">Devotional perspective · separate section</div><h1>Kripalu</h1>'
-  +'<p class="ug-lead">Everything specific to the teaching of Jagadguru Shri Kripalu Ji Maharaj — and to the discourses of Pujaniya Raseshwari Devi Ji — lives in this section, on its own tab. The study pages (texts, concepts, pathways) carry no Kripalu material; they link here instead.</p>'
-  +'<div class="ug-answer"><p class="ug-answer-label">The separation rule</p><p>Study pages present shruti, translation, explanation and named traditional readings. This section presents the devotional reading — paraphrase with verification notices, never quotation, never merged into translation. Read the verse first, then come here.</p></div>'
-  +'<h2>Key teachings</h2><div class="ug-grid2">'+keyTeachings.map(k=>'<a class="ug-card route" href="#/kripalu/'+k[1]+'"><h3>'+esc(k[0])+'</h3></a>').join("")+'</div>'
-  +'<h2>Purpose of human life · 7 articles</h2><div class="ug-grid2">'+plist+'</div>'
-  +'<h2>Scripture and Bhakti · 7 articles</h2><div class="ug-grid2">'+blist+'</div>'
-  +'<h2>The teacher</h2><div class="ug-card"><p>Pujaniya Raseshwari Devi Ji — teacher of the Upanishads in the Sanatan Vedic tradition. Her discourses explain these subjects in full; this site links topics to her explanations without duplicating them.</p><p><a class="ug-btn" href="https://www.raseshwarideviji.org" target="_blank" rel="noopener">RaseshwariDeviJi.org ↗</a></p></div>';
+  const keyTeachings=[[L("Nar Tanu · the rare human birth"),"human-birth"],[L("Guru Sang · the authentic Guru"),"guru-knowledge-realisation"],[L("Prem Pipasa · longing for God"),"ultimate-purpose"],[L("Bhagwat Prapti · the goal"),"what-is-bhagwat-prapti"],[L("Bhakti Yog · the path"),"knowledge-bhakti"],[L("Roopdhyan & Sankirtan · practice"),"scripture-practice"],[L("Karmayog & Karmasanyas · action"),"karmayog-sanyas"],[L("Kripa · divine grace"),"guru-bhakti"]];
+  const plist=PURPOSE().map(p=>'<a class="ug-card route" href="#/kripalu/'+p.slug+'"><span class="ug-route-k">'+L('Purpose · Shri Maharajji')+'</span><h3>'+esc(p.title)+'</h3></a>').join("");
+  const blist=BHAKTI().map(p=>'<a class="ug-card route" href="#/kripalu/'+p.slug+'"><span class="ug-route-k">'+L('Bhakti · Shri Maharajji')+'</span><h3>'+esc(p.title)+'</h3></a>').join("");
+  return crumbs([["Home","#/"],["Shri Maharajji","#/kripalu"]])
+  +'<div class="ug-eyebrow">'+L('Devotional perspective · separate section')+'</div><h1>'+L('Shri Maharajji')+'</h1>'
+  +'<p class="ug-lead">Everything specific to the teaching of Shri Maharajji — and to the discourses of Pujaniya Raseshwari Devi Ji — lives in this section, on its own tab. The study pages (texts, concepts, pathways) carry no Shri Maharajji material; they link here instead.</p>'
+  +'<div class="ug-answer"><p class="ug-answer-label">'+L('The separation rule')+'</p><p>Study pages present shruti, translation, explanation and named traditional readings. This section presents the devotional reading — paraphrase with verification notices, never quotation, never merged into translation. Read the verse first, then come here.</p></div>'
+  +'<h2>'+L('Key teachings')+'</h2><div class="ug-grid2">'+keyTeachings.map(k=>'<a class="ug-card route" href="#/kripalu/'+k[1]+'"><h3>'+esc(k[0])+'</h3></a>').join("")+'</div>'
+  +'<h2>'+L('Purpose of human life · 7 articles')+'</h2><div class="ug-grid2">'+plist+'</div>'
+  +'<h2>'+L('Scripture and Bhakti · 7 articles')+'</h2><div class="ug-grid2">'+blist+'</div>'
+  +'<h2>'+L('The teacher')+'</h2><div class="ug-card"><p>Pujaniya Raseshwari Devi Ji — teacher of the Upanishads in the Sanatan Vedic tradition. Her discourses explain these subjects in full; this site links topics to her explanations without duplicating them.</p><p><a class="ug-btn" href="https://www.raseshwarideviji.org" target="_blank" rel="noopener">RaseshwariDeviJi.org ↗</a></p></div>';
 }
 function pKripaluArticle(slug){
   setNav("kripalu");
   const it=kripaluFind(slug);
-  if(!it) return "<h1>Not found</h1><p><a href='#/kripalu'>Back to the Kripalu section</a>.</p>";
-  return crumbs([["Home","#/"],["Kripalu","#/kripalu"],[it.title,"#/kripalu/"+slug]])
-  +'<div class="ug-eyebrow">'+esc(kripaluGroup(slug))+' · Kripalu</div><h1>'+esc(it.title)+'</h1>'
+  if(!it) return '<h1>'+L("Not found")+'</h1><p><a href="#/kripalu">'+L("Back to the Shri Maharajji section")+'</a>.</p>';
+  return crumbs([["Home","#/"],["Shri Maharajji","#/kripalu"],[it.title,"#/kripalu/"+slug]])
+  +'<div class="ug-eyebrow">'+L(kripaluGroup(slug))+' · '+L('Shri Maharajji')+'</div><h1>'+esc(it.title)+'</h1>'
   +'<div class="ug-card">'+(it.body||"")+'</div>'
-  +(it.sources?'<h2>Shruti roots (study pages)</h2><ul>'+it.sources.map(s=>'<li>'+upaLinkForRef(s)+'</li>').join("")+'</ul>':"")
-  +(it.kripalu?'<div class="ug-layer bhakti"><h4>Kripalu teaching (paraphrase — verify in authorised sources)</h4><p>'+esc(it.kripalu)+'</p></div>':"")
+  +(it.sources?'<h2>'+L('Shruti roots (study pages)')+'</h2><ul>'+it.sources.map(s=>'<li>'+upaLinkForRef(s)+'</li>').join("")+'</ul>':"")
+  +(it.kripalu?'<div class="ug-layer bhakti"><h4>Shri Maharajji teaching (paraphrase — verify in authorised sources)</h4><p>'+esc(it.kripalu)+'</p></div>':"")
   +(it.links?'<p class="ug-kicker">Study pages: '+it.links.map(l=>{const t=CONCEPTS().find(x=>x.slug===l);return t?'<a href="#/concept/'+t.slug+'">'+esc(t.title)+'</a>':esc(l);}).join(" · ")+'</p>':"")
-  +'<div class="ug-verse-nav"><a class="ug-btn ghost" href="#/kripalu">← Kripalu section</a></div>';
+  +'<div class="ug-verse-nav"><a class="ug-btn ghost" href="#/kripalu">'+L('← Shri Maharajji section')+'</a></div>';
 }
 async function pKripaluVerse(upa, vid){
   setNav("kripalu");
   const meta=UPA_BY_ID[upa];
   const tr=(T()[upa]||{})[vid];
-  if(!meta||!tr) return "<h1>Not found</h1><p><a href='#/kripalu'>Back to the Kripalu section</a>.</p>";
+  if(!meta||!tr) return '<h1>'+L("Not found")+'</h1><p><a href="#/kripalu">'+L("Back to the Shri Maharajji section")+'</a>.</p>';
   const data=await getUpa(upa);
   const v=data.verses.find(x=>x.id===vid);
-  if(!v) return "<h1>Not found</h1><p><a href='#/kripalu'>Back to the Kripalu section</a>.</p>";
-  const deva=esc(v.deva).replace(/\n/g,"<br>");
-  const iast=esc(v.iast).replace(/\n/g,"<br>");
-  return crumbs([["Home","#/"],["Kripalu","#/kripalu"],[meta.name+" · "+v.no,"#/kripalu/verse/"+upa+"/"+vid]])
-  +'<div class="ug-eyebrow">Kripalu perspective on one verse</div><h1>'+esc(meta.name)+' · '+esc(v.no)+'</h1>'
+  if(!v) return '<h1>'+L("Not found")+'</h1><p><a href="#/kripalu">'+L("Back to the Shri Maharajji section")+'</a>.</p>';
+  const deva=br(v.deva);
+  const iast=br(v.iast, true);
+  return crumbs([["Home","#/"],["Shri Maharajji","#/kripalu"],[meta.name+" · "+v.no,"#/kripalu/verse/"+upa+"/"+vid]])
+  +'<div class="ug-eyebrow">'+L('Shri Maharajji perspective on one verse')+'</div><h1>'+esc(meta.name)+' · '+esc(LP(v.no))+'</h1>'
   +'<article class="ug-verse"><div class="ug-deva" lang="sa">'+deva+'</div><div class="ug-iast">'+iast+'</div>'
   +'<div class="ug-layer translation"><h4>Translation — study rendering</h4><p>'+esc(tr.en||"")+'</p></div>'
   +(tr.expl?'<div class="ug-layer explanation"><h4>Explanation</h4><p>'+esc(tr.expl)+'</p></div>':"")
-  +'<div class="ug-layer bhakti"><h4>Kripalu teaching (paraphrase — verify in authorised sources)</h4><p>'+esc(tr.bhakti)+'</p></div></article>'
-  +'<div class="ug-verse-nav"><a class="ug-btn ghost" href="#/upanishad/'+upa+'">← Study page (no devotional material)</a><a class="ug-btn" href="#/kripalu">Kripalu section →</a></div>';
+  +'<div class="ug-layer bhakti"><h4>Shri Maharajji teaching (paraphrase — verify in authorised sources)</h4><p>'+esc(tr.bhakti)+'</p></div></article>'
+  +'<div class="ug-verse-nav"><a class="ug-btn ghost" href="#/upanishad/'+upa+'">'+L('← Study page (no devotional material)')+'</a><a class="ug-btn" href="#/kripalu">'+L('Shri Maharajji section →')+'</a></div>';
 }
 function pPathways(){
   setNav("pathways");
-  return crumbs([["Home","#/"],["Pathways","#/pathways"]])+'<div class="ug-eyebrow">Structured learning · 8 journeys</div><h1>Learning pathways</h1><p class="ug-lead">Ordered lessons for different seekers — beginner to advanced. Each step links to the exact page to read.</p><div class="ug-grid2">'
-  +(window.UG_PATHWAYS||[]).map(p=>'<a class="ug-card route" href="#/pathway/'+p.slug+'"><span class="ug-route-k">'+esc(p.duration)+'</span><h3>'+esc(p.title)+'</h3><p>'+esc(p.desc)+'</p><span class="ug-route-go">'+p.steps.length+' steps →</span></a>').join("")+'</div>';
+  return crumbs([["Home","#/"],["Pathways","#/pathways"]])+'<div class="ug-eyebrow">'+L('Structured learning · 8 journeys')+'</div><h1>'+L('Learning pathways')+'</h1><p class="ug-lead">Ordered lessons for different seekers — beginner to advanced. Each step links to the exact page to read.</p><div class="ug-grid2">'
+  +PATHWAYS().map(p=>'<a class="ug-card route" href="#/pathway/'+p.slug+'"><span class="ug-route-k">'+esc(p.duration)+'</span><h3>'+esc(p.title)+'</h3><p>'+esc(p.desc)+'</p><span class="ug-route-go">'+p.steps.length+' steps →</span></a>').join("")+'</div>';
 }
 function pPathway(slug){
   setNav("pathways");
-  const p = (window.UG_PATHWAYS||[]).find(x=>x.slug===slug);
-  if(!p) return "<h1>Not found</h1>";
+  const p = PATHWAYS().find(x=>x.slug===slug);
+  if(!p) return '<h1>'+L("Not found")+'</h1>';
   return crumbs([["Home","#/"],["Pathways","#/pathways"],[p.title,"#/pathway/"+p.slug]])+'<div class="ug-eyebrow">'+esc(p.duration)+'</div><h1>'+esc(p.title)+'</h1><p class="ug-lead">'+esc(p.desc)+'</p>'
-  + p.steps.map((s,i)=>'<div class="ug-card"><h3>Step '+(i+1)+': '+esc(s.t)+'</h3><p>'+esc(s.d)+'</p><a class="ug-btn ghost" href="'+s.link+'">Open →</a></div>').join("")
-  +'<div class="ug-verse-nav"><a class="ug-btn ghost" href="#/pathways">← All pathways</a></div>';
+  + p.steps.map((s,i)=>'<div class="ug-card"><h3>Step '+(i+1)+': '+esc(s.t)+'</h3><p>'+esc(s.d)+'</p><a class="ug-btn ghost" href="'+s.link+'">'+L('Open →')+'</a></div>').join("")
+  +'<div class="ug-verse-nav"><a class="ug-btn ghost" href="#/pathways">'+L('← All pathways')+'</a></div>';
 }
 function pMahavakyas(){
   setNav("concepts");
-  return crumbs([["Home","#/"],["Mahavakyas","#/mahavakyas"]])+'<div class="ug-eyebrow">Four great sayings · four Vedas</div><h1>The Mahavakyas</h1><p class="ug-lead">Four lines later tradition treats as the whole teaching in miniature. Each is a full sentence about self and ground — presented first, debated second.</p>'
-  +(window.UG_MAHAVAKYAS||[]).map(m=>'<div class="ug-card" id="mv-'+m.slug+'"><div class="ug-deva ug-mv-lg">'+esc(m.sa)+'</div><div class="ug-iast">'+esc(m.iast)+' — '+esc(m.src)+'</div><h3>'+esc(m.en)+'</h3><p>'+esc(m.meaning)+'</p><div class="ug-layer tradition"><h4>The debate (named)</h4><p>'+esc(m.debate)+'</p></div></div>').join("")
-  +'<h2>Enter through the texts</h2>'+relLinks([[UPA_BY_ID.aitareya.name+" · Prajnanam","#/upanishad/aitareya"],[UPA_BY_ID.chandogya.name+" · Tat Tvam Asi","#/upanishad/chandogya"],[UPA_BY_ID.mandukya.name+" · Ayam Atma","#/upanishad/mandukya"],[UPA_BY_ID.brihadaranyaka.name+" · Aham Brahmasmi","#/upanishad/brihadaranyaka"]]);
+  return crumbs([["Home","#/"],["Mahavakyas","#/mahavakyas"]])+'<div class="ug-eyebrow">'+L('Four great sayings · four Vedas')+'</div><h1>'+L('The Mahavakyas')+'</h1><p class="ug-lead">Four lines later tradition treats as the whole teaching in miniature. Each is a full sentence about self and ground — presented first, debated second.</p>'
+  +(MAHAVAKYAS().map(m=>'<div class="ug-card" id="mv-'+m.slug+'"><div class="ug-deva ug-mv-lg">'+esc(m.sa)+'</div><div class="ug-iast">'+esc(m.iast)+' — '+esc(m.src)+'</div><h3>'+esc(m.en)+'</h3><p>'+esc(m.meaning)+'</p><div class="ug-layer tradition"><h4>'+L('The debate (named)')+'</h4><p>'+esc(m.debate)+'</p></div></div>').join("")
+  +'<h2>'+L('Enter through the texts')+'</h2>'+relLinks([[UPA_BY_ID.aitareya.name+" · Prajnanam","#/upanishad/aitareya"],[UPA_BY_ID.chandogya.name+" · Tat Tvam Asi","#/upanishad/chandogya"],[UPA_BY_ID.mandukya.name+" · Ayam Atma","#/upanishad/mandukya"],[UPA_BY_ID.brihadaranyaka.name+" · Aham Brahmasmi","#/upanishad/brihadaranyaka"]]));
 }
 function pGlossary(q){
   setNav("glossary");
   q=(q||"").toLowerCase();
   const base = CONCEPTS().map(c=>({t:c.title, sa:c.sa, iast:c.iast, d:c.def, link:"#/concept/"+c.slug}));
-  const extra = GLOSS_EXTRA().map(e=>{const i=e.indexOf("—");const t=e.slice(0,Math.max(0,e.indexOf(" ")));return {t:t, sa:"", iast:"", d:e, link:"#/glossary"};});
+  const extra = GLOSSEXTRA().map(e=>{const i=e.indexOf("—");const t=e.slice(0,Math.max(0,e.indexOf(" ")));return {t:t, sa:"", iast:"", d:e, link:"#/glossary"};});
   const all = base.concat(extra).filter(g=>!q || (g.t+" "+g.d+" "+g.iast).toLowerCase().includes(q));
-  return crumbs([["Home","#/"],["Glossary","#/glossary"]])+'<div class="ug-eyebrow">Reference · searchable</div><h1>Glossary</h1><p class="ug-lead">Working definitions — to be used, not merely admired. '+(CONCEPTS().length+GLOSS_EXTRA().length)+' terms.</p>'
-  +'<input id="ugGlossQ" class="ug-search" style="width:100%;max-width:480px" placeholder="Filter terms… (e.g. maya, guru, bliss)" value="'+esc(q)+'" />'
+  return crumbs([["Home","#/"],["Glossary","#/glossary"]])+'<div class="ug-eyebrow">'+L('Reference · searchable')+'</div><h1>'+L('Glossary')+'</h1><p class="ug-lead">Working definitions — to be used, not merely admired. '+(CONCEPTS().length+GLOSSEXTRA().length)+' terms.</p>'
+  +'<input id="ugGlossQ" class="ug-search" style="width:100%;max-width:480px" placeholder="'+L('Filter terms… (e.g. maya, guru, bliss)')+'" value="'+esc(q)+'" />'
   +'<dl class="ug-gloss">'+all.map(g=>'<dt>'+esc(g.t)+(g.sa?' <span class="ug-iast">'+esc(g.sa)+' · '+esc(g.iast)+'</span>':"")+'</dt><dd>'+esc(g.d)+'</dd>').join("")+'</dl>';
 }
 function pAbout(){
   setNav("about");
-  const A = window.UG_ABOUT||{};
-  return crumbs([["Home","#/"],["About","#/about"]])+'<div class="ug-eyebrow">About · method · teacher</div><h1>About this edition</h1>'
-  +'<div class="ug-answer"><p class="ug-answer-label">What this is</p><p>A study edition of the thirteen principal Upanishads: received Sanskrit + IAST for every verse, accurate English renderings (complete for short texts, key-verse for long ones), explanations, concepts, pathways. To be read alongside a teacher. What is not yet translated is labelled — never machine-filled.</p></div>'
-  +'<h2>Editorial method</h2><div class="ug-card"><p>'+esc(A.method||"")+'</p></div>'
-  +'<h2>The teacher</h2><div class="ug-card"><p>'+esc(A.teacher||"")+'</p><p><a class="ug-btn" href="https://www.raseshwarideviji.org" target="_blank" rel="noopener">RaseshwariDeviJi.org ↗</a></p></div>'
-  +'<h2>Relation between the two sites</h2><div class="ug-card"><p>'+esc(A.relation||"")+'</p></div>'
-  +'<h2>On the Kripalu perspective</h2><div class="ug-layer bhakti"><h4>How devotional material is handled</h4><p>'+esc(A.kripaluNote||"")+'</p></div>'
-  +'<h2>Sources &amp; verification</h2><ul><li>Verse numbering follows the standard used in Shankara\u2019s commentaries; recensions as received in the principal-Upanishad collections.</li><li>Sanskrit + IAST preserved from the existing edition (audited repo, Dec 2026) — 13 texts, ~1,500 verses.</li><li>Translations are fresh study renderings; contested lines note the contest. For Kripalu teachings: paraphrase only, with notices to verify in authorised primary sources. No fabricated quotations — by rule.</li></ul>';
+  const A = ABOUTD();
+  return crumbs([["Home","#/"],["About","#/about"]])+'<div class="ug-eyebrow">'+L('About · method · teacher')+'</div><h1>'+L('About this edition')+'</h1>'
+  +'<div class="ug-answer"><p class="ug-answer-label">'+L('What this is')+'</p><p>A study edition of the thirteen principal Upanishads: received Sanskrit + IAST for every verse, accurate English renderings (complete for short texts, key-verse for long ones), explanations, concepts, pathways. To be read alongside a teacher. What is not yet translated is labelled — never machine-filled.</p></div>'
+  +'<h2>'+L('Editorial method')+'</h2><div class="ug-card"><p>'+esc(A.method||"")+'</p></div>'
+  +'<h2>'+L('The teacher')+'</h2><div class="ug-card"><p>'+esc(A.teacher||"")+'</p><p><a class="ug-btn" href="https://www.raseshwarideviji.org" target="_blank" rel="noopener">RaseshwariDeviJi.org ↗</a></p></div>'
+  +'<h2>'+L('Relation between the two sites')+'</h2><div class="ug-card"><p>'+esc(A.relation||"")+'</p></div>'
+  +'<h2>'+L('On the Shri Maharajji perspective')+'</h2><div class="ug-layer bhakti"><h4>'+L('How devotional material is handled')+'</h4><p>'+esc(A.kripaluNote||"")+'</p></div>'
+  +'<h2>'+L('Sources & verification')+'</h2><ul><li>Verse numbering follows the standard used in Shankara\u2019s commentaries; recensions as received in the principal-Upanishad collections.</li><li>Sanskrit + IAST preserved from the existing edition (audited repo, Dec 2026) — 13 texts, ~1,500 verses.</li><li>Translations are fresh study renderings; contested lines note the contest. For Shri Maharajji teachings: paraphrase only, with notices to verify in authorised primary sources. No fabricated quotations — by rule.</li></ul>';
 }
 function pPlan(){
   setNav("about");
-  return crumbs([["Home","#/"],["Plan","#/plan"]])+'<div class="ug-eyebrow">Audit · plan · architecture</div><h1>Development plan &amp; audit</h1>'
+  return crumbs([["Home","#/"],["Plan","#/plan"]])+'<div class="ug-eyebrow">'+L('Audit · plan · architecture')+'</div><h1>'+L('Development plan & audit')+'</h1>'
   +'<p class="ug-lead">The strategic brief asked for an audit first, preservation second, additions third. This page is that record — and the site\u2019s living roadmap.</p>'
-  +'<h2>1. What existed (retained verbatim)</h2><ul><li>13 Upanishads\u2019 Sanskrit + IAST (~1,500 verses), standard numbering — preserved into <span class="mono">src/data/*.json</span> and rendered on every text page.</li><li>Start-here logic (4 routes by temperament), Mahavakyas hub, glossary core (~20 terms), basics (what/are, Vedas, how-many), Hindi mirror awareness, SEO discipline (titles, descriptions, JSON-LD, sitemap-minded slugs).</li><li>Tone: restrained, scholarly, “read alongside a teacher”, honest “translation not yet published”.</li></ul>'
-  +'<h2>2. What needed correction</h2><ul><li>No English at all (“Sanskrit + IAST” only) — the largest gap for beginners. Fixed: full renderings for Isha (18), Mandukya (12), Kena (35), Mundaka selections (16); key-verse for all long texts; missing work explicitly labelled.</li><li>No verse-level explanation, no concepts hub, no pathways beyond start-here, no search, no separate devotional section. Fixed in this build.</li><li>Devotional dimension absent. Added as its own Kripalu tab (never merged into translation), with anti-fabrication rule.</li></ul>'
+  +'<h2>1. What existed (retained verbatim)</h2><ul><li>'+L('13 Upanishads’ Sanskrit + IAST (~1,500 verses), standard numbering — preserved into ')+'<span class="mono">src/data/*.json</span> '+L('and rendered on every text page.')+'</li><li>'+L('Start-here logic (4 routes by temperament), Mahavakyas hub, glossary core (~20 terms), basics (what/are, Vedas, how-many), Hindi mirror awareness, SEO discipline (titles, descriptions, JSON-LD, sitemap-minded slugs).')+'</li><li>Tone: restrained, scholarly, “read alongside a teacher”, honest “translation not yet published”.</li></ul>'
+  +'<h2>2. What needed correction</h2><ul><li>No English at all (“Sanskrit + IAST” only) — the largest gap for beginners. Fixed: full renderings for Isha (18), Mandukya (12), Kena (35), Mundaka selections (16); key-verse for all long texts; missing work explicitly labelled.</li><li>No verse-level explanation, no concepts hub, no pathways beyond start-here, no search, no separate devotional section. Fixed in this build.</li><li>Devotional dimension absent. Added as its own Shri Maharajji tab (never merged into translation), with anti-fabrication rule.</li></ul>'
   +'<h2>3. What is still missing (roadmap)</h2><ul><li>Full English for Chandogya (626), Brihadaranyaka (427), Shvetashvatara remainder, Kaushitaki, Maitri, Taittiriya/Aitareya/Prashna remainders — in progress, key-verse first.</li><li>Hindi renderings (Isha + Mahavakyas begun; full mirror lives on the main domain\u2019s /hi).</li><li>Downloadable study PDFs, audio recitation, verse-audio alignment; Search Console-driven SEO clusters per brief §8.</li></ul>'
   +'<h2>4. Content clusters &amp; SEO</h2><div class="ug-table-scroll"><table class="ug-table"><thead><tr><th>Cluster</th><th>Parent</th><th>Intent</th><th>Priority</th></tr></thead><tbody>'
   +'<tr><td>Individual Upanishads (13)</td><td>Library</td><td>read X Upanishad with meaning</td><td>Highest — Isha/Katha/Mandukya first</td></tr>'
   +'<tr><td>Verses &amp; meanings (Isha 1, Tat Tvam Asi…)</td><td>Text pages</td><td>verse meaning</td><td>Highest</td></tr>'
   +'<tr><td>Atman / Brahman / Turiya / AUM</td><td>Concepts</td><td>understand idea</td><td>High</td></tr>'
   +'<tr><td>Mahavakyas (4)</td><td>Mahavakyas hub</td><td>the four sayings</td><td>High</td></tr>'
-  +'<tr><td>Purpose of life / bliss / Guru</td><td>Kripalu</td><td>existential + devotional</td><td>High</td></tr>'
+  +'<tr><td>Purpose of life / bliss / Guru</td><td>Shri Maharajji</td><td>existential + devotional</td><td>High</td></tr>'
   +'<tr><td>Pathways (8)</td><td>Pathways</td><td>how to study</td><td>Medium-high</td></tr>'
-  +'<tr><td>Bhakti foundations</td><td>Kripalu</td><td>philosophy of devotion</td><td>Medium-high</td></tr>'
+  +'<tr><td>Bhakti foundations</td><td>Shri Maharajji</td><td>philosophy of devotion</td><td>Medium-high</td></tr>'
   +'</tbody></table></div>'
-  +'<h2>5. Interlinking rule</h2><p>Every text → its concepts; every concept → its verses; every verse → chapter summary + related concept; every Kripalu claim → its shruti root. Study pages link out to the Kripalu tab; the Kripalu tab links back. Contextual links only.</p>'
+  +'<h2>5. Interlinking rule</h2><p>Every text → its concepts; every concept → its verses; every verse → chapter summary + related concept; every Shri Maharajji claim → its shruti root. Study pages link out to the Shri Maharajji tab; the Shri Maharajji tab links back. Contextual links only.</p>'
   +'<h2>6. Homepage logic</h2><p>Hero states both aims (education + purpose) in two sentences; routes by temperament (not canon order); library table with honest status; Mahavakyas as four doors; three deeper doors (concepts / purpose / reference). Nothing here duplicates the teacher\u2019s site.</p>';
 }
 function pSearch(q){
   setNav("");
   q=(q||"").trim();
   const ql=q.toLowerCase();
-  let html = crumbs([["Home","#/"],["Search","#/search"]])+'<div class="ug-eyebrow">Search</div><h1>Search</h1>';
-  if(!ql){ return html+'<p class="ug-lead">Type in the header box — verses (translations), concepts, guides.</p>'; }
+  let html = crumbs([["Home","#/"],["Search","#/search"]])+'<div class="ug-eyebrow">'+L('Search')+'</div><h1>'+L('Search')+'</h1>';
+  if(!ql){ return html+'<p class="ug-lead">'+L('Type in the header box — verses (translations), concepts, guides.')+'</p>'; }
   const out=[];
   CONCEPTS().forEach(c=>{ if((c.title+" "+c.def+" "+c.iast+" "+c.body).toLowerCase().includes(ql)) out.push(['Concept: '+c.title,"#/concept/"+c.slug, c.def]); });
-  (window.UG_BASICS||[]).forEach(b=>{ if((b.q+" "+b.a).toLowerCase().includes(ql)) out.push(['Basics: '+b.q,"#/basics", ""]); });
+  BASICS().forEach(b=>{ if((b.q+" "+b.a).toLowerCase().includes(ql)) out.push(['Basics: '+b.q,"#/basics", ""]); });
   (DAYS14()).forEach(d=>{ if(((d.title||"")+" "+(d.theme||"")+" "+(d.saar||"")).toLowerCase().includes(ql)) out.push(["14 Days · Day "+d.day+": "+d.title,"#/days/day-"+d.day, String(d.saar||"").replace(/<[^>]+>/g,"").slice(0,160)]); });
-  (window.UG_PURPOSE||[]).concat(window.UG_BHAKTI||[]).forEach(p=>{ if(((p.title||"")+" "+(p.body||"")).toLowerCase().includes(ql)) out.push(["Kripalu · "+p.title,"#/kripalu/"+p.slug, ""]); });
+
   const tr=T();
   for(const upa of Object.keys(tr)){ for(const vid of Object.keys(tr[upa])){ const e=tr[upa][vid]; const hay=((e.en||"")+" "+(e.expl||"")).toLowerCase(); if(hay.includes(ql)){ out.push([(UPA_BY_ID[upa]?UPA_BY_ID[upa].name:upa)+" "+vid.replace("mantra-","")+" — "+(e.en||"").slice(0,120),"#/upanishad/"+upa, ""]); if(out.length>60) break; } } if(out.length>60) break; }
-  html+='<p class="ug-lead">'+out.length+' result(s) for “'+esc(q)+'”</p>';
-  if(!out.length) html+='<div class="ug-answer"><p class="ug-answer-label">No matches</p><p>Try “atman”, “bliss”, “grace”, “Om”, “Tat Tvam Asi”, “guru”. Sanskrit IAST also works (e.g. “prajnanam”).</p></div>';
-  else html+=out.slice(0,60).map(o=>'<a class="ug-card" style="display:block;margin:8px 0" href="'+o[1]+'"><b>'+esc(o[0])+'</b>'+(o[2]?'<br><span class="ug-kicker">'+esc(String(o[2]).slice(0,160))+'</span>':"")+'</a>').join("");
+  html+=(ugLang()==='hi'?'<p class="ug-lead">“'+esc(q)+'” हेतु '+out.length+' परिणाम</p>':'<p class="ug-lead">'+out.length+' '+L('result(s) for “')+esc(q)+'”</p>');
+  if(!out.length) html+='<div class="ug-answer"><p class="ug-answer-label">'+L('No matches')+'</p><p>Try “atman”, “bliss”, “grace”, “Om”, “Tat Tvam Asi”, “guru”. Sanskrit IAST also works (e.g. “prajnanam”).</p></div>';
+  else html+=out.slice(0,60).map(o=>'<a class="ug-card" style="display:block;margin:8px 0" href="'+o[1]+'"><b>'+esc(LP(o[0]))+'</b>'+(o[2]?'<br><span class="ug-kicker">'+esc(String(o[2]).slice(0,160))+'</span>':"")+'</a>').join("");
   return html;
 }
 
 /* ---------- 14 days: discourses at Janjgir ---------- */
-function DAYS14(){ return window.UG_DAYS || []; }
+function DAYS14(){ return (ugLang()==='hi'&&window.UG_DAYS_HI)||window.UG_DAYS || []; }
 function dayThumb(n){ return "src/images/days/thumb-"+n+".jpg"; }
 function pDays(){
   setNav("days");
-  const cards = DAYS14().map(d=>'<a class="ug-day-card" href="#/days/day-'+d.day+'"><span class="ug-day-thumb"><img src="'+dayThumb(d.day)+'" alt="Day '+d.day+' — '+esc(d.title)+'"><span class="ug-day-badge">DAY '+d.day+'</span></span><span class="ug-day-body"><span class="ug-day-date">'+esc(d.date)+'</span><h3>'+esc(d.title)+'</h3><p class="ug-day-teaser">'+esc(d.themeShort||"")+'</p><span class="ug-day-link">Read conclusion →</span></span></a>').join("");
+  const cards = DAYS14().map(d=>'<a class="ug-day-card" href="#/days/day-'+d.day+'"><span class="ug-day-thumb"><img src="'+dayThumb(d.day)+'" alt="Day '+d.day+' — '+esc(d.title)+'"><span class="ug-day-badge">DAY '+d.day+'</span></span><span class="ug-day-body"><span class="ug-day-date">'+esc(d.date)+'</span><h3>'+esc(d.title)+'</h3><p class="ug-day-teaser">'+esc(d.themeShort||"")+'</p><span class="ug-day-link">'+L('Read conclusion →')+'</span></span></a>').join("");
   return crumbs([["Home","#/"],["14 Days","#/days"]])
-  +'<div class="ug-eyebrow">Raseshwari Devi Ji · Janjgir, Chhattisgarh</div><h1>14 Days of Upanishad Gyanamrit</h1>'
+  +'<div class="ug-eyebrow">'+L('Raseshwari Devi Ji · Janjgir, Chhattisgarh')+'</div><h1>'+L('14 Days of Upanishad Gyanamrit')+'</h1>'
   +'<p class="ug-lead">The nectar of the Upanishads — fourteen evenings of discourse on the human birth, surrender to the Guru, and selfless love of Shri Krishna. Read each day\u2019s essence below, then watch the full satsang.</p>'
-  +'<div class="ug-chips"><span class="ug-chip">25 Sept – 8 Oct 2026</span><span class="ug-chip">14 discourses · 35+ hours</span><span class="ug-chip">Hindi · with English conclusions</span><span class="ug-chip">Lineage of Jagadguru Shri Kripalu Ji Maharaj</span></div>'
-  +'<div class="ug-grid2"><a class="ug-btn" href="#/days/day-1">Begin with Day 1 →</a><a class="ug-btn ghost" href="#/days/transcripts/1">Read full transcripts</a></div>'
-  +'<h2>What are the Upanishads?</h2><p>They are <i>Brahm Vidya</i> — the essence of the Vedas. Across 14 days at Janjgir, Raseshwari Devi Ji unfolds them as a living path: from the rare gift of human birth, through surrender to the Guru, to selfless love of Shri Krishna.</p>'
+  +'<div class="ug-chips"><span class="ug-chip">25 Sept – 8 Oct 2026</span><span class="ug-chip">14 discourses · 35+ hours</span><span class="ug-chip">Hindi · with English conclusions</span><span class="ug-chip">Lineage of Shri Maharajji</span></div>'
+  +'<div class="ug-grid2"><a class="ug-btn" href="#/days/day-1">'+L('Begin with Day 1 →')+'</a><a class="ug-btn ghost" href="#/days/transcripts/1">'+L('Read full transcripts')+'</a></div>'
+  +'<h2>'+L('What are the Upanishads?')+'</h2><p>They are <i>Brahm Vidya</i> — the essence of the Vedas. Across 14 days at Janjgir, Raseshwari Devi Ji unfolds them as a living path: from the rare gift of human birth, through surrender to the Guru, to selfless love of Shri Krishna.</p>'
   +'<div class="ug-grid3">'
-  +'<div class="ug-card"><span class="ug-route-k">Manushya Janma · Days 1–3</span><h3>The rare birth</h3><p>Why this human life is a one-in-a-thousand door: the Kathopanishad\u2019s call to \u201cwake up\u201d (<i>Uttishtha Jagrata</i>), the two birds in the heart (<i>jivatma</i> and <i>Paramatma</i>), and life\u2019s real aim — infinite bliss (<i>parmananda</i>), not temporary relief.</p></div>'
-  +'<div class="ug-card"><span class="ug-route-k">Sharanagati · Days 4–10</span><h3>Surrender and the Guru</h3><p>The intellect cannot grasp the infinite; love can. Dropping ego (<i>ahanta–mamata</i>), abandoning doership (<i>kartapan</i>), purifying the inner faculty (<i>antahkaran shuddhi</i>) — and why a realised Guru is the boat across.</p></div>'
-  +'<div class="ug-card"><span class="ug-route-k">Prem-Bhakti · Days 11–14</span><h3>Love over intellect</h3><p>Karma Yoga amid daily duties, devotion above ritual, <i>Naam Sankirtan</i> and <i>Rupa Dhyana</i> — ending where the series ends: from awe at God\u2019s majesty (<i>aishvarya</i>) to intimacy with His sweetness.</p></div></div>'
-  +'<h2>The 14 days</h2><p>Tap any day to read its conclusion — the central theme, the key teachings and its one-line essence (<i>saar</i>) — with a link to watch the full discourse on YouTube.</p><div class="ug-day-grid">'+cards+'</div>'
-  +'<h2>How to experience the 14 days</h2><ol class="ug-points"><li><b>Begin at Day 1 and go in order</b> — each discourse builds on the last.</li><li><b>Give each day one full listening</b> — with chanting before and contemplation after.</li><li><b>End with the day\u2019s essence</b> — every conclusion closes with its <i>saar</i>; carry one line into your day.</li></ol>'
-  +'<div class="ug-answer"><p class="ug-answer-label">Series arc in one line</p><p>Days 1–3 lay the foundation (why the Upanishads, why this birth, what the aim is) → Days 4–8 dismantle intellectual pride and map the inner enemies → Days 9–10 establish the Guru and surrender → Days 11–14 crown the journey with Karma Yoga, devotion over intellect, and selfless love of Shri Krishna.</p></div>'
-  +'<div class="ug-answer"><p class="ug-answer-label">A note on sources</p><p>Day conclusions were distilled by AI from the YouTube auto-transcripts (Hindi) of each discourse, following the speaker\u2019s own order of thought — for study; they cannot replace the full satsang. Please verify quotations against the original videos. Discourses: Pujaniya Raseshwari Devi Ji · Full series: <a href="https://www.youtube.com/playlist?list=PLOMeJjDCo8" target="_blank" rel="noopener">Upanishad Gyanamrit, Janjgir</a>.</p></div>';
+  +'<div class="ug-card"><span class="ug-route-k">Manushya Janma · Days 1–3</span><h3>'+L('The rare birth')+'</h3><p>Why this human life is a one-in-a-thousand door: the Kathopanishad\u2019s call to \u201cwake up\u201d (<i>Uttishtha Jagrata</i>), the two birds in the heart (<i>jivatma</i> and <i>Paramatma</i>), and life\u2019s real aim — infinite bliss (<i>parmananda</i>), not temporary relief.</p></div>'
+  +'<div class="ug-card"><span class="ug-route-k">Sharanagati · Days 4–10</span><h3>'+L('Surrender and the Guru')+'</h3><p>The intellect cannot grasp the infinite; love can. Dropping ego (<i>ahanta–mamata</i>), abandoning doership (<i>kartapan</i>), purifying the inner faculty (<i>antahkaran shuddhi</i>) — and why a realised Guru is the boat across.</p></div>'
+  +'<div class="ug-card"><span class="ug-route-k">Prem-Bhakti · Days 11–14</span><h3>'+L('Love over intellect')+'</h3><p>Karma Yoga amid daily duties, devotion above ritual, <i>Naam Sankirtan</i> and <i>Rupa Dhyana</i> — ending where the series ends: from awe at God\u2019s majesty (<i>aishvarya</i>) to intimacy with His sweetness.</p></div></div>'
+  +'<h2>'+L('The 14 days')+'</h2><p>Tap any day to read its conclusion — the central theme, the key teachings and its one-line essence (<i>saar</i>) — with a link to watch the full discourse on YouTube.</p><div class="ug-day-grid">'+cards+'</div>'
+  +'<h2>'+L('How to experience the 14 days')+'</h2><ol class="ug-points"><li><b>'+L('Begin at Day 1 and go in order')+'</b> — each discourse builds on the last.</li><li><b>'+L('Give each day one full listening')+'</b> — with chanting before and contemplation after.</li><li><b>End with the day\u2019s essence</b> — every conclusion closes with its <i>saar</i>; carry one line into your day.</li></ol>'
+  +'<div class="ug-answer"><p class="ug-answer-label">'+L('Series arc in one line')+'</p><p>Days 1–3 lay the foundation (why the Upanishads, why this birth, what the aim is) → Days 4–8 dismantle intellectual pride and map the inner enemies → Days 9–10 establish the Guru and surrender → Days 11–14 crown the journey with Karma Yoga, devotion over intellect, and selfless love of Shri Krishna.</p></div>'
+  +'<div class="ug-answer"><p class="ug-answer-label">'+L('A note on sources')+'</p><p>Day conclusions were distilled by AI from the YouTube auto-transcripts (Hindi) of each discourse, following the speaker\u2019s own order of thought — for study; they cannot replace the full satsang. Please verify quotations against the original videos. Discourses: Pujaniya Raseshwari Devi Ji · Full series: <a href="https://www.youtube.com/playlist?list=PLOMeJjDCo8" target="_blank" rel="noopener">Upanishad Gyanamrit, Janjgir</a>.</p></div>';
 }
 async function pDay(n){
   setNav("days");
   n=Math.min(14,Math.max(1,parseInt(n,10)||1));
   const d=DAYS14()[n-1];
-  if(!d) return crumbs([["Home","#/"],["14 Days","#/days"]])+'<h1>Not found</h1><p><a href="#/days">All 14 days</a></p>';
-  const dg=(window.UG_DIAGRAMS||{})[d.day];
+  if(!d) return crumbs([["Home","#/"],["14 Days","#/days"]])+'<h1>'+L("Not found")+'</h1><p><a href="#/days">'+L('All 14 days')+'</a></p>';
+  const dg=DIAGRAMS()[d.day];
   const rail=DAYS14().map(x=>'<a class="ug-rail-link'+(x.day===d.day?' on':'')+'" href="#/days/day-'+x.day+'" title="Day '+x.day+' — '+esc(x.title)+'">'+x.day+'. '+esc(x.title)+'</a>').join("");
   txDay=d.day; txFilter='pravachan_v1';
   let full='';
   try{ const ok=await ensureTranscripts(); if(ok&&UG_TX&&UG_TX[String(d.day)]) full=txBodyHTML(''); }catch(_){}
-  if(!full) full='<p><a class="ug-btn ghost" href="#/days/transcripts/'+d.day+'">Read full text →</a></p>';
+  if(!full) full='<p><a class="ug-btn ghost" href="#/days/transcripts/'+d.day+'">'+L('Read full text →')+'</a></p>';
   else full='<div class="ug-tx-body" lang="hi">'+full+'</div>';
   return crumbs([["Home","#/"],["14 Days","#/days"],["Day "+d.day,"#/days/day-"+d.day]])
   +'<div class="ug-eyebrow">Day '+d.day+' · '+esc(d.date)+'</div><h1>'+esc(d.title)+'</h1>'
@@ -404,14 +446,14 @@ async function pDay(n){
   +'<div class="ug-video"><iframe src="https://www.youtube.com/embed/'+d.yt+'" title="Day '+d.day+' — '+esc(d.title)+'" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>'
   +'<p class="ug-theme">'+esc(d.theme)+'</p>'
   +(dg?'<figure class="ug-diagram">'+dg.svg+'<figcaption>'+esc(dg.cap)+'</figcaption></figure>':"")
-  +'<h2>Key teachings</h2><ul class="ug-points">'+d.points.map(p=>'<li>'+p+'</li>').join("")+'</ul>'
-  +'<div class="ug-saar"><b>Saar — essence</b>'+d.saar+'</div>'
-  +'<h2 id="ug-day-full">Full text</h2>'+full
+  +'<h2>'+L('Key teachings')+'</h2><ul class="ug-points">'+d.points.map(p=>'<li>'+p+'</li>').join("")+'</ul>'
+  +'<div class="ug-saar"><b>'+L('Saar — essence')+'</b>'+d.saar+'</div>'
+  +'<h2 id="ug-day-full">'+L('Full text')+'</h2>'+full
   +'<div class="ug-day-nav">'
   +(n>1?'<a class="ug-btn ghost" href="#/days/day-'+(n-1)+'">← Day '+(n-1)+'</a>':"")
   +'<span class="spacer"></span>'
-  +'<a class="ug-btn ghost" href="#/days/transcripts/'+d.day+'">Search this text →</a>'
-  +'<a class="ug-btn" href="https://www.youtube.com/watch?v='+d.yt+'" target="_blank" rel="noopener">Watch on YouTube</a>'
+  +'<a class="ug-btn ghost" href="#/days/transcripts/'+d.day+'">'+L('Search this text →')+'</a>'
+  +'<a class="ug-btn" href="https://www.youtube.com/watch?v='+d.yt+'" target="_blank" rel="noopener">'+L('Watch on YouTube')+'</a>'
   +(n<14?'<a class="ug-btn ghost" href="#/days/day-'+(n+1)+'">Day '+(n+1)+' →</a>':"")
   +'</div></div></div>';
 }
@@ -529,13 +571,13 @@ function txV1Paras(dayNum){
 function txBodyHTML(q){
   if(txFilter==='pravachan_v1'){
     const v=txV1Paras(txDay);
-    if(!v.length) return '<p>No pravachan paragraphs yet.</p>';
+    if(!v.length) return '<p>'+L('No pravachan paragraphs yet.')+'</p>';
     const seen={}, PHM=(window.UG_DAY_PHOTOS||{})[txDay]||{}, PAM=(window.UG_DAY_PHOTO_ALT||{})[txDay]||{};
-    return '<div class="ug-tx-v1head">पठनीय संस्करण — the pravachan lightly formatted for reading: tidier paragraphs, stage directions removed, songs and verses in italics. Words unchanged from the YouTube auto-generated transcript.</div>'+v.map(o=>{ let im=''; const ph=PHM[o.src]; if(ph&&!seen[o.src]){ seen[o.src]=1; const paths=Array.isArray(ph)?ph:[ph]; const aa=PAM[o.src]; const alts=Array.isArray(aa)?aa:[aa]; im=paths.map((pp,pi)=>'<figure class="ug-tx-fig"><img src="'+pp+'" alt="'+esc(alts[pi]||alts[0]||'चित्र')+'"></figure>').join(''); } return im+'<p class="'+(o.verse?'v1-verse':'')+'">'+txHi(o.t,q)+'</p>'; }).join('');
+    return '<div class="ug-tx-v1head">'+L('Reading version — the pravachan lightly formatted for reading: tidier paragraphs, stage directions removed, songs and verses in italics. Words unchanged from the YouTube auto-generated transcript.')+'</div>'+v.map(o=>{ let im=''; const ph=PHM[o.src]; if(ph&&!seen[o.src]){ seen[o.src]=1; const paths=Array.isArray(ph)?ph:[ph]; const aa=PAM[o.src]; const alts=Array.isArray(aa)?aa:[aa]; im=paths.map((pp,pi)=>'<figure class="ug-tx-fig"><img src="'+pp+'" alt="'+esc(alts[pi]||alts[0]||'चित्र')+'"></figure>').join(''); } return im+'<p class="'+(o.verse?'v1-verse':'')+'">'+txHi(o.t,q)+'</p>'; }).join('');
   }
   const all=txClassify(txDay).map((o,i)=>(o.i=i,o));
   const list=all.filter(o=>txFilter==='all'?true:o.kind===txFilter);
-  if(!list.length) return '<p>No paragraphs in this section.</p>';
+  if(!list.length) return '<p>'+L('No paragraphs in this section.')+'</p>';
   return list.map(o=>'<p>'+txHi(o.text,q)+'</p>').join('');
 }
 function txTabsHTML(){
@@ -543,16 +585,16 @@ function txTabsHTML(){
   return ['all','intro','kirtan','pravachan','pravachan_v1','outro'].map(k=>{
     const c=k==='all'?seq.length:k==='pravachan_v1'?txV1Paras(txDay).length:seq.filter(o=>o.kind===k).length;
     if(k!=='all'&&!c) return '';
-    return '<button class="ug-tx-tab'+(txFilter===k?' active':'')+'" data-kind="'+k+'"><span>'+TX_KIND_LABEL[k]+'</span><span class="n">'+c+'</span></button>';
+    return '<button class="ug-tx-tab'+(txFilter===k?' active':'')+'" data-kind="'+k+'"><span>'+L(TX_KIND_LABEL[k])+'</span><span class="n">'+c+'</span></button>';
   }).join('');
 }
 function txNoteHTML(){
   if(txFilter==='all') return '';
   const seq=txClassify(txDay);
   const c=txFilter==='pravachan_v1'?txV1Paras(txDay).length:seq.filter(o=>o.kind===txFilter).length;
-  const scope=txFilter==='pravachan_v1'?c+' reading paragraphs from '+seq.filter(o=>o.kind==='pravachan').length+' raw pravachan paragraphs':c+' of '+seq.length+' paragraphs';
-  const label=txFilter==='pravachan_v1'?'Pravachan (V1) — reading version with pictures':TX_KIND_LABEL[txFilter];
-  return 'Showing <b>'+label+'</b> — '+scope+'. <button class="ug-tx-pill" data-kind="all" style="margin-left:8px">Show all</button>';
+  const scope=(ugLang()==='hi')?(txFilter==='pravachan_v1'?c+' पठनीय अनुच्छेद ('+seq.filter(o=>o.kind==='pravachan').length+' मूल प्रवचन अनुच्छेदों से)':c+' / '+seq.length+' अनुच्छेद'):(txFilter==='pravachan_v1'?c+' reading paragraphs from '+seq.filter(o=>o.kind==='pravachan').length+' raw pravachan paragraphs':c+' of '+seq.length+' paragraphs');
+  const label=txFilter==='pravachan_v1'?L('Pravachan (V1)')+' — '+L('Full text'):L(TX_KIND_LABEL[txFilter]);
+  return (ugLang()==='hi'?'दिख रहा है <b>'+label+'</b> — '+scope+'. <button class="ug-tx-pill" data-kind="all" style="margin-left:8px">'+L('Show all')+'</button>':'Showing <b>'+label+'</b> — '+scope+'. <button class="ug-tx-pill" data-kind="all" style="margin-left:8px">Show all</button>');
 }
 async function pTxDay(n){
   setNav("days");
@@ -562,18 +604,18 @@ async function pTxDay(n){
   const d=DAYS14()[txDay-1];
   if(!ok||!UG_TX||!d){
     return crumbs([["Home","#/"],["14 Days","#/days"],["Transcripts","#/days/transcripts/1"]])
-    +'<div class="ug-eyebrow">Transcripts</div><h1>Full transcripts</h1>'
-    +'<div class="ug-answer"><p class="ug-answer-label">Transcript data could not be loaded</p><p>Try opening the page in a full browser (Chrome/Safari), or save the generator and reload.</p></div>'
+    +'<div class="ug-eyebrow">'+L('Transcripts')+'</div><h1>'+L('Full transcripts')+'</h1>'
+    +'<div class="ug-answer"><p class="ug-answer-label">'+L('Transcript data could not be loaded')+'</p><p>Try opening the page in a full browser (Chrome/Safari), or save the generator and reload.</p></div>'
     +'<p><a class="ug-btn ghost" href="#/days">← Back to all 14 days</a></p>';
   }
   const words=UG_TX[String(txDay)].split(/\s+/).length;
   const pills=DAYS14().map(x=>'<a class="ug-tx-pill'+(x.day===txDay?' active':'')+'" href="#/days/transcripts/'+x.day+'" aria-label="Day '+x.day+'">'+x.day+'</a>').join('');
   return crumbs([["Home","#/"],["14 Days","#/days"],["Transcripts · Day "+txDay,"#/days/transcripts/"+txDay]])
-  +'<div class="ug-eyebrow">Transcripts · Hindi verbatim</div><h1>Day '+txDay+' — '+esc(d.title)+'</h1>'
+  +'<div class="ug-eyebrow">'+L('Transcripts · Hindi verbatim')+'</div><h1>Day '+txDay+' — '+esc(d.title)+'</h1>'
   +'<p>Complete Hindi transcript of Day '+txDay+' ('+esc(d.date)+') — presented as a lightly formatted reading version: tidier paragraphs, stage directions removed, songs and verses in italics. Words unchanged from the YouTube auto-generated transcript.</p>'
   +'<div class="ug-tx-pills">'+pills+'</div>'
-  +'<div class="ug-tx-meta"><span><b>DAY '+txDay+'</b> — '+esc(d.date)+' · ~'+words.toLocaleString('en-IN')+' words</span><span style="flex:1"></span><a class="ug-btn ghost" href="#/days/day-'+txDay+'">Read conclusion →</a> <a class="ug-btn" href="https://www.youtube.com/watch?v='+d.yt+'" target="_blank" rel="noopener">Watch</a></div>'
-  +'<div class="ug-tx-search"><input id="ugTxQ" type="search" placeholder="Search this discourse… (e.g. राधे, विवेक, गुरु)" aria-label="Search this discourse"><span class="ug-tx-count" id="ugTxCount"></span><button class="ug-tx-pill" id="ugTxPrev" aria-label="Previous match">↑</button><button class="ug-tx-pill" id="ugTxNext" aria-label="Next match">↓</button></div>'
+  +'<div class="ug-tx-meta"><span><b>DAY '+txDay+'</b> — '+esc(d.date)+' · ~'+words.toLocaleString('en-IN')+' words</span><span style="flex:1"></span><a class="ug-btn ghost" href="#/days/day-'+txDay+'">'+L('Read conclusion →')+'</a> <a class="ug-btn" href="https://www.youtube.com/watch?v='+d.yt+'" target="_blank" rel="noopener">'+L('Watch on YouTube')+'</a></div>'
+  +'<div class="ug-tx-search"><input id="ugTxQ" type="search" placeholder="'+L('Search this discourse… (e.g. Radha, viveka, guru)')+'" aria-label="'+L('Search this discourse')+'"><span class="ug-tx-count" id="ugTxCount"></span><button class="ug-tx-pill" id="ugTxPrev" aria-label="'+L('Previous match')+'">↑</button><button class="ug-tx-pill" id="ugTxNext" aria-label="'+L('Next match')+'">↓</button></div>'
   +'<div class="ug-tx-layout" id="ugTxLayout"><div class="ug-tx-main" id="ugTxMain"><div class="ug-tx-body" id="ugTxBody" lang="hi">'+txBodyHTML('')+'</div></div></div>'
   +'<p style="margin-top:18px"><a class="ug-btn ghost" href="#/days">← Back to all 14 days</a></p>';
 }
@@ -585,8 +627,9 @@ function txRefreshBody(){
   body.innerHTML=txBodyHTML(q);
   if(tabs) tabs.innerHTML=txTabsHTML();
   if(note){ const h=txNoteHTML(); note.innerHTML=h; note.hidden=!h; }
+  if(ugLang()==='hi'){ if(tabs) ugTranslateDigits(tabs); if(note) ugTranslateDigits(note); }
   const marks=[...body.querySelectorAll('mark')];
-  if(cnt) cnt.textContent=q?(marks.length?('1 of '+marks.length):'0 found'):'';
+  if(cnt) cnt.textContent=q?(ugLang()==='hi'?(marks.length?hiNum('1 / '+marks.length):'0 मिले'):(marks.length?('1 of '+marks.length):'0 found')):'';
   marks.forEach(m=>m.classList.remove('cur'));
   if(q&&marks.length){ marks[0].classList.add('cur'); marks[0].scrollIntoView({block:'center'}); }
 }
@@ -599,7 +642,7 @@ function txStep(dir){
   if(idx>=0) marks[idx].classList.remove('cur');
   idx=idx<0?(dir>0?0:marks.length-1):(idx+dir+marks.length)%marks.length;
   marks[idx].classList.add('cur');
-  if(cnt) cnt.textContent=(idx+1)+' of '+marks.length;
+  if(cnt) cnt.textContent=ugLang()==='hi'?hiNum((idx+1)+' / '+marks.length):((idx+1)+' of '+marks.length);
   marks[idx].scrollIntoView({block:'center'});
 }
 function bindTxPage(){
@@ -633,7 +676,16 @@ window.addEventListener("resize",()=>{ clearTimeout(window.__ugHeadT); window.__
   window.addEventListener("scroll",onScroll,{passive:true});
   onScroll();
 })();
+/* language toggle (static header button; survives re-renders) */
+document.addEventListener("click",e=>{
+  const b=e.target&&e.target.closest?e.target.closest("#ugLangBtn"):null;
+  if(!b) return;
+  ugSetLang(ugLang()==='hi'?'en':'hi');
+  ugApplyStatic(); render();
+});
+try{ document.documentElement.lang = ugLang()==='hi'?'hi':'en'; }catch(e){}
 async function render(){
+  refreshUpaById();
   let h = getRoute();
   if(h==="/"||h==="") h="/";
   if(!STANDALONE && h && !h.startsWith("/")){
@@ -644,7 +696,7 @@ async function render(){
   const parts = h.split("?")[0].split("/").filter(Boolean);
   const query = {};
   if(h.includes("?")){ new URLSearchParams(h.split("?")[1]).forEach((v,k)=>query[k]=v); }
-  App.innerHTML = '<div class="ug-loading"><span class="ug-spinner"></span><p>Loading…</p></div>';
+  App.innerHTML = '<div class="ug-loading"><span class="ug-spinner"></span><p>'+L('Loading…')+'</p></div>';
   window.scrollTo(0,0);
   try{
     let html="";
@@ -669,12 +721,15 @@ async function render(){
     else if(parts[0]==="about") html=pAbout();
     else if(parts[0]==="plan") html=pPlan();
     else if(parts[0]==="search") html=pSearch(query.q||"");
-    else html='<h1>Not found</h1><p><a href="#/">Home</a></p>';
+    else html='<h1>'+L("Not found")+'</h1><p><a href="#/">'+L("Home")+'</a></p>';
     App.innerHTML=html;
     bindPage();
     bindTxPage();
+    ugApplyStatic();
+    ugTranslateDOM(App);
+    ugTranslateDOM(document.querySelector(".ug-foot"));
     setHeadH();
-  }catch(e){ App.innerHTML="<h1>Something broke loading this page</h1><p>"+esc(e.message)+"</p>"; console.error(e); }
+  }catch(e){ App.innerHTML='<h1>'+L("Something broke loading this page")+'</h1><p>'+esc(e.message)+'</p>'; console.error(e); }
 }
 function bindPage(){
   const scrollToVerse=el=>{try{const head=document.querySelector(".ug-head");const off=(head?head.offsetHeight:56)+18;const y=el.getBoundingClientRect().top+window.scrollY-off;window.scrollTo({top:y,behavior:"smooth"});}catch(_){el.scrollIntoView({behavior:"smooth",block:"start"});}};
@@ -741,14 +796,15 @@ function doSearch(q){
   q=(q||"").trim().toLowerCase();
   if(q.length<2){ sr.hidden=true; sr.innerHTML=""; return; }
   const out=[];
-  CONCEPTS().forEach(c=>{ if((c.title+" "+c.def).toLowerCase().includes(q)) out.push(['Concept · '+c.title,"#/concept/"+c.slug, c.def.slice(0,100)]); });
+  CONCEPTS().forEach(c=>{ if((c.title+" "+c.def).toLowerCase().includes(q)) out.push(['Concept: '+c.title,"#/concept/"+c.slug, c.def.slice(0,100)]); });
   const tr=T();
   for(const upa of Object.keys(tr)){ for(const vid of Object.keys(tr[upa])){ const e=tr[upa][vid]; if(((e.en||"")+" "+(e.expl||"")).toLowerCase().includes(q)){ out.push([(UPA_BY_ID[upa]?UPA_BY_ID[upa].name:upa)+" · "+vid.replace("mantra-",""),"#/upanishad/"+upa,(e.en||"").slice(0,110)]); if(out.length>12) break; } } if(out.length>12) break; }
-  (window.UG_BASICS||[]).forEach(b=>{ if(b.q.toLowerCase().includes(q)) out.push(["Basics · "+b.q,"#/basics",""]); });
+  BASICS().forEach(b=>{ if(b.q.toLowerCase().includes(q)) out.push(["Basics: "+b.q,"#/basics",""]); });
   (DAYS14()).forEach(d=>{ if(((d.title||"")+" "+(d.theme||"")).toLowerCase().includes(q)) out.push(["14 Days · Day "+d.day+": "+d.title,"#/days/day-"+d.day, (d.theme||"").slice(0,100)]); });
-  sr.innerHTML = out.length? out.slice(0,12).map(o=>'<a href="'+o[1]+'"><b>'+esc(o[0])+'</b><br><small>'+esc(o[2]||"")+'</small></a>').join("")+'<a href="#/search?q='+encodeURIComponent(q)+'"><b>See all results →</b></a>'
-    : '<a href="#/search?q='+encodeURIComponent(q)+'">No quick matches — full search →</a>';
+  sr.innerHTML = out.length? out.slice(0,12).map(o=>'<a href="'+o[1]+'"><b>'+esc(LP(o[0]))+'</b><br><small>'+esc(o[2]||"")+'</small></a>').join("")+'<a href="#/search?q='+encodeURIComponent(q)+'"><b>'+L('See all results →')+'</b></a>'
+    : '<a href="#/search?q='+encodeURIComponent(q)+'">'+L('No quick matches — full search →')+'</a>';
   sr.hidden=false;
+  ugTranslateDOM(sr);
 }
 if(si){
   si.addEventListener("input",()=>{ clearTimeout(sT); sT=setTimeout(()=>doSearch(si.value),200); });

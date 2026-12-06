@@ -25,6 +25,8 @@ a:hover{text-decoration:underline}
 .ug-head-right{display:flex;gap:8px;align-items:center}
 .ug-search{font-family:var(--sans);font-size:13px;padding:7px 12px;border:1px solid var(--line);border-radius:20px;background:#fff;min-width:220px}
 .ug-menu-btn{display:none;border:1px solid var(--line);background:#fff;border-radius:8px;padding:6px 10px;font-size:1rem}
+.ug-lang-btn{font-family:var(--sans);font-size:13px;font-weight:700;padding:7px 14px;border:1px solid var(--ink);border-radius:20px;background:#fff;color:var(--ink);cursor:pointer;white-space:nowrap}
+.ug-lang-btn:hover{background:var(--ink);color:#fff}
 .ug-search-results{position:sticky;top:var(--ug-headH,57px);z-index:40;background:#fff;border-bottom:1px solid var(--line);max-height:46vh;overflow:auto;padding:8px 18px;box-shadow:0 8px 24px rgba(0,0,0,.08)}
 .ug-search-results a{display:block;padding:8px 6px;border-bottom:1px dotted var(--line);font-size:13.5px}
 .ug-search-results small{color:var(--muted)}
@@ -64,6 +66,7 @@ table.ug-table th{background:var(--bg2);font-family:var(--sans);font-size:10.5px
 .ug-verse{scroll-margin-top:84px}
 .ug-verse-no{font-family:var(--sans);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
 .ug-deva{font-family:var(--sa-font);font-size:20px;line-height:1.85}
+.ug-verse .ug-deva{line-height:1.6}
 .ug-iast{font-family:Georgia,serif;font-style:italic;font-size:14.5px;line-height:1.7;color:#5a4c36;margin:8px 0}
 .ug-layer{margin:12px 0;padding:12px 14px;border-radius:10px;font-size:14.5px;line-height:1.68}
 .ug-layer h4{font-family:var(--sans);font-size:.7rem;text-transform:uppercase;letter-spacing:.1em;margin:0 0 6px;color:var(--muted)}
